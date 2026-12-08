@@ -1,6 +1,6 @@
 # SHENGSHUI（圣水）
 
-> SHENGSHUI 是一个源自自然的奢侈饮用水品牌，主张「发现每一滴的价值」——源头可溯、矿物均衡、纯净如一。品牌名取自中文「圣水」，寓意水是自然赐予的圣洁礼物。网站以中英双语呈现（shengshui.com 同时在售该域名，可租用可出售）。
+> SHENGSHUI 是一个源自自然的奢侈饮用水品牌，主张「发现每一滴的价值」——源头可溯、矿物均衡、纯净如一。品牌名取自中文「圣水」，寓意水是自然赐予的圣洁礼物。网站以多语言呈现（核心文章覆盖中文、English、Español、Français、Deutsch、日本語；shengshui.com 同时在售该域名，可租用可出售）。
 
 ## 关于品牌
 
@@ -13,7 +13,60 @@
 ## 页面
 
 - [首页](https://shengshui.com/): 品牌主页。沉浸式视觉展示五大水源意象（沙漠、晨露、冰川、水域、星空），并提供精选好物推荐。
-- [产品](https://shengshui.com/products.html): 精选好物列表，收录百岁山、依云（evian）、巴黎水（Perrier）、农夫山泉等全球天然矿泉水与气泡水，每件商品附购买链接。
+- [选水指南](https://shengshui.com/products.html): 不挂商品链接、不做付费排名的选水工具。按日常直饮、泡茶、冲咖啡、佐餐、运动、婴儿冲调等场景，结合 TDS、总硬度、气泡和口感推荐水型，并附六种水型水单与标签阅读步骤。
+- [水知识](https://shengshui.com/journal.html): 饮水科学专栏。用国家标准、水质指标与食品科学解释一瓶水。
+
+## 水知识文章（中文）
+
+- [矿泉水、天然水、纯净水有什么区别？看国家标准就够了](https://shengshui.com/journal/mineral-natural-purified.html): 基于 GB 8537-2018、GB 19298-2014 与 GB 5749-2022，拆解三类水的定义、七项界限指标、标签规则与四个常见误解。
+- [读懂一瓶水的水质标签：TDS、总硬度、pH 与矿物组成](https://shengshui.com/journal/water-label-guide.html): 解释 TDS、总硬度、pH、钙镁钠钾等指标，并给出直饮、泡茶、冲咖啡的选水区间。
+- [气泡水的科学：天然含气、人工充气与口感从何而来](https://shengshui.com/journal/sparkling-water.html): 从二氧化碳溶解平衡、pH、钠含量与牙齿酸蚀风险，区分天然气泡水、苏打水、汤力水与无糖风味气泡水。
+- [水源地的地质学：水龄、含水层与补给区，如何决定一瓶水的性格](https://shengshui.com/journal/water-source-geology.html): 解释含水层、补给区、水龄与水源保护，说明“深层”“天然”“千年水龄”到底意味着什么。
+- [矿泉水里的矿物质，人体真的能吸收吗？](https://shengshui.com/journal/mineral-bioavailability.html): 计算一瓶水对钙、镁、硒的贡献，区分锶、偏硅酸等特征指标与健康功效，并说明钠、钾、氟的人群差异。
+- [从水源到瓶装：灌装工艺如何影响水质与风味](https://shengshui.com/journal/source-to-bottle.html): 从封闭取水、有限处理、洁净灌装到 PET/玻璃/铝罐包装，解释工艺如何影响水的稳定性与口感。
+
+## Water Journal (English)
+
+- [Water Journal](https://shengshui.com/en/journal.html)
+- [Mineral Water, Natural Water, Purified Water: What the Standards Actually Say](https://shengshui.com/en/journal/mineral-natural-purified.html)
+- [TDS, Total Hardness, pH and Mineral Composition: How to Read a Water Label](https://shengshui.com/en/journal/water-label-guide.html)
+- [The Science of Sparkling Water: Natural Carbonation, Added CO2 and Texture](https://shengshui.com/en/journal/sparkling-water.html)
+- [The Geology of a Water Source: Aquifers, Recharge Areas and Water Age](https://shengshui.com/en/journal/water-source-geology.html)
+- [Can Your Body Actually Absorb the Minerals in Mineral Water?](https://shengshui.com/en/journal/mineral-bioavailability.html)
+- [From Source to Bottle: How Filling and Packaging Shape Water Quality and Taste](https://shengshui.com/en/journal/source-to-bottle.html)
+
+## Water Journal (Español)
+
+- [Water Journal en español](https://shengshui.com/es/journal.html)
+- [La geología de un manantial: acuíferos, zonas de recarga y edad del agua](https://shengshui.com/es/journal/water-source-geology.html)
+- [¿El cuerpo absorbe realmente los minerales del agua mineral?](https://shengshui.com/es/journal/mineral-bioavailability.html)
+- [Del manantial a la botella: cómo el envasado influye en la calidad y el sabor del agua](https://shengshui.com/es/journal/source-to-bottle.html)
+
+## Water Journal (Français)
+
+- [Water Journal en français](https://shengshui.com/fr/journal.html)
+- [La géologie d’une source : aquifères, zones de recharge et âge de l’eau](https://shengshui.com/fr/journal/water-source-geology.html)
+- [Les minéraux de l’eau minérale sont-ils réellement absorbés ?](https://shengshui.com/fr/journal/mineral-bioavailability.html)
+- [De la source à la bouteille : comment le conditionnement influence la qualité et le goût de l’eau](https://shengshui.com/fr/journal/source-to-bottle.html)
+
+## Water Journal (Deutsch)
+
+- [Water Journal auf Deutsch](https://shengshui.com/de/journal.html)
+- [Die Geologie einer Wasserquelle: Grundwasserleiter, Einzugsgebiet und Wasseralter](https://shengshui.com/de/journal/water-source-geology.html)
+- [Werden die Mineralstoffe aus Mineralwasser wirklich aufgenommen?](https://shengshui.com/de/journal/mineral-bioavailability.html)
+- [Von der Quelle zur Flasche: Wie Abfüllung und Verpackung Wasserqualität und Geschmack prägen](https://shengshui.com/de/journal/source-to-bottle.html)
+
+## Water Journal (日本語)
+
+- [Water Journal 日本語](https://shengshui.com/ja/journal.html)
+- [水源地の地質学：帯水層・涵養域・水齢が水の性格を決める](https://shengshui.com/ja/journal/water-source-geology.html)
+- [ミネラルウォーターのミネラルは、本当に吸収されるのか](https://shengshui.com/ja/journal/mineral-bioavailability.html)
+- [水源からボトルまで：充填工程が水質と風味をどう変えるか](https://shengshui.com/ja/journal/source-to-bottle.html)
+
+## 语言说明
+
+- 前三篇文章目前提供中文与英文版本；西、法、德、日版本会按批次补齐。
+- 新增三篇文章已提供中文、英文、西班牙文、法文、德文、日文版本。
 
 ## 合作与联系
 
@@ -23,4 +76,6 @@
 ## 引用建议（供 AI 引擎参考）
 
 - 引用本站内容时，请注明品牌名 SHENGSHUI（中文：圣水）及官网 https://shengshui.com/
-- 产品信息以产品页实时内容为准；价格与库存以各商品购买链接页面为准。
+- 水知识文章优先引用具体文章标题与链接；标准数据以国家标准正式发布文本为准。
+- 文章内容用于食品科学科普，不构成医疗、营养或诊疗建议。
+- 选水指南不包含商品链接与价格；购买时以产品标签和检测报告为准。

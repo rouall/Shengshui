@@ -1,15 +1,382 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://shengshui.com/</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://shengshui.com/products.html</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/es/journal.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/fr/journal.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/de/journal.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/ja/journal.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/mineral-natural-purified.html</loc>
+    <lastmod>2026-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-natural-purified.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/mineral-natural-purified.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-natural-purified.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/mineral-natural-purified.html</loc>
+    <lastmod>2026-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-natural-purified.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/mineral-natural-purified.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-natural-purified.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/water-label-guide.html</loc>
+    <lastmod>2026-02-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-label-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/water-label-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-label-guide.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/water-label-guide.html</loc>
+    <lastmod>2026-02-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-label-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/water-label-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-label-guide.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/sparkling-water.html</loc>
+    <lastmod>2026-04-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sparkling-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/sparkling-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sparkling-water.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/sparkling-water.html</loc>
+    <lastmod>2026-04-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sparkling-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/sparkling-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sparkling-water.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/water-source-geology.html</loc>
+    <lastmod>2026-06-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/water-source-geology.html</loc>
+    <lastmod>2026-06-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/es/journal/water-source-geology.html</loc>
+    <lastmod>2026-06-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/fr/journal/water-source-geology.html</loc>
+    <lastmod>2026-06-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/de/journal/water-source-geology.html</loc>
+    <lastmod>2026-06-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/ja/journal/water-source-geology.html</loc>
+    <lastmod>2026-06-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/mineral-bioavailability.html</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/mineral-bioavailability.html</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/es/journal/mineral-bioavailability.html</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/fr/journal/mineral-bioavailability.html</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/de/journal/mineral-bioavailability.html</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/ja/journal/mineral-bioavailability.html</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/source-to-bottle.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/source-to-bottle.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/es/journal/source-to-bottle.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/fr/journal/source-to-bottle.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/de/journal/source-to-bottle.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/ja/journal/source-to-bottle.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
   </url>
 </urlset>

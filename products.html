@@ -1,261 +1,503 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-i18n-title="meta.products">
+<html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SHENGSHUI | 产品</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>选水指南：按场景找到适合你的水 | SHENGSHUI</title>
 
-  <!-- SEO 基础 -->
-  <meta name="description" content="SHENGSHUI 圣水精选全球好水：百岁山、依云、巴黎水、农夫山泉等天然矿泉水与气泡水精选，点击直达。">
-  <meta name="keywords" content="圣水,SHENGSHUI,矿泉水,气泡水,天然水,依云,巴黎水,百岁山,农夫山泉,精选好物">
-  <link rel="canonical" href="https://shengshui.com/products.html">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#050607">
+    <meta name="description" content="不挂商品链接、不做付费排名。按日常直饮、泡茶、冲咖啡、佐餐、运动、婴儿冲调等场景，结合 TDS、总硬度、气泡和口感，找到适合你的水型。">
+    <meta name="keywords" content="选水指南,矿泉水怎么选,气泡水怎么选,泡茶用水,冲咖啡用水,TDS,总硬度,矿泉水,纯净水">
+    <link rel="canonical" href="https://shengshui.com/products.html">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#07090a">
 
-  <!-- Open Graph（社交分享） -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SHENGSHUI">
-  <meta property="og:url" content="https://shengshui.com/products.html">
-  <meta property="og:title" content="SHENGSHUI | 精选好物">
-  <meta property="og:description" content="圣水精选全球好水：天然矿泉水与气泡水精选，点击直达。">
-  <meta property="og:image" content="https://shengshui.com/og-image.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="SHENGSHUI 圣水精选好物">
-  <meta property="og:locale" content="zh_CN">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="SHENGSHUI">
+    <meta property="og:url" content="https://shengshui.com/products.html">
+    <meta property="og:title" content="选水指南：按场景找到适合你的水">
+    <meta property="og:description" content="不挂商品链接、不做付费排名。按场景、气泡和口感，找到适合你的水型。">
+    <meta property="og:image" content="https://shengshui.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="zh_CN">
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="SHENGSHUI | 精选好物">
-  <meta name="twitter:description" content="圣水精选全球好水：天然矿泉水与气泡水精选，点击直达。">
-  <meta name="twitter:image" content="https://shengshui.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="选水指南：按场景找到适合你的水">
+    <meta name="twitter:description" content="不挂商品链接、不做付费排名。按场景、气泡和口感，找到适合你的水型。">
+    <meta name="twitter:image" content="https://shengshui.com/og-image.jpg">
 
-  <!-- 结构化数据（SEO + GEO） -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "@id": "https://shengshui.com/products.html#webpage",
-    "url": "https://shengshui.com/products.html",
-    "name": "SHENGSHUI 精选好物",
-    "description": "圣水精选全球天然矿泉水与气泡水",
-    "inLanguage": "zh-CN",
-    "isPartOf": { "@id": "https://shengshui.com/#website" },
-    "about": { "@id": "https://shengshui.com/#org" }
-  }
-  </script>
-
-  <!-- 性能提示：预连接第三方资源 -->
-  <link rel="preconnect" href="https://cdn.tailwindcss.com">
-  <link rel="preconnect" href="https://img.alicdn.com">
-
-  <script src="./i18n-locales.js"></script>
-  <script src="./i18n.js"></script>
-  <link href="./i18n.css" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="./fonts/fonts.css" rel="stylesheet">
-  <link rel="icon" type="image/png" href="./favicon.png">
-  <style>
-    body { font-family: 'Noto Sans SC', sans-serif; background:#050607; }
-    .hero-title { font-family:'Cinzel', serif; letter-spacing: 0.18em; }
-    .lux-card {
-      background: rgba(255,255,255,0.02);
-      border: 1px solid rgba(255,255,255,0.06);
-      box-shadow: 0 40px 120px rgba(0,0,0,0.55);
-    }
-    .lux-card:hover { border-color: rgba(255,255,255,0.18); }
-    .img-shell {
-      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0));
-    }
-    .subtle-grid {
-      background-image:
-        radial-gradient(circle at 20% 20%, rgba(255,255,255,0.05), transparent 42%),
-        radial-gradient(circle at 80% 10%, rgba(0, 210, 255, 0.06), transparent 40%),
-        radial-gradient(circle at 60% 80%, rgba(255, 189, 89, 0.05), transparent 48%);
-    }
-    .hairline { border-top: 1px solid rgba(255,255,255,0.06); }
-
-    /* --- 语言切换器（共享样式见 i18n.css） --- */
-  </style>
-</head>
-<body class="min-h-screen text-white">
-  <div class="fixed inset-0 -z-10 subtle-grid"></div>
-
-  <header class="sticky top-0 z-30">
-    <div class="px-6 md:px-10 py-6 flex items-center justify-between">
-      <a href="./index.html" class="hero-title text-sm md:text-base tracking-[0.35em] text-white/90 hover:text-white transition">SHENGSHUI</a>
-      <div class="flex items-center gap-6">
-        <div class="text-[11px] tracking-[0.35em] uppercase text-white/50 hidden md:block" data-i18n="productsPage.tagline">Discover The Value In Every Drop</div>
-        <div class="lang-switch lang-switch--end" data-lang-switch></div>
-        <a href="./index.html" class="text-xs tracking-[0.25em] text-white/60 hover:text-white transition" data-i18n="nav.backHome">返回首页</a>
-      </div>
-    </div>
-    <div class="hairline"></div>
-  </header>
-
-  <main class="px-6 md:px-10 py-14 md:py-16 max-w-7xl mx-auto">
-    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-10">
-      <div>
-        <div class="text-[11px] tracking-[0.55em] uppercase text-white/55 mb-4" data-i18n="productsPage.kicker">Products</div>
-        <h1 class="hero-title text-3xl md:text-5xl leading-tight" data-i18n="productsPage.heading">发现每一滴的价值</h1>
-      </div>
-    </div>
-
-    <section>
-      <div id="status" class="text-sm text-white/60"></div>
-      <div id="grid" class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-    </section>
-  </main>
-
-  <footer class="px-6 md:px-10 py-10 text-center text-xs tracking-widest text-white/35">
-    Copyright ©2027 Shengshui All Rights Reserved.
-  </footer>
-
-  <script>
-    const gridEl = document.getElementById('grid');
-
-    function safeUrl(url) {
-      const u = String(url || '').trim();
-      if (!u) return '';
-      // allow http(s) and relative
-      if (/^(https?:\/\/)/i.test(u) || u.startsWith('./') || u.startsWith('/') ) return u;
-      // if looks like domain, prefix https
-      if (/^[\w.-]+\.[a-z]{2,}/i.test(u)) return 'https://' + u;
-      return u;
-    }
-
-    function render(items) {
-      gridEl.innerHTML = '';
-      const shown = items.slice(0, 9);
-
-
-      for (const item of shown) {
-        const a = document.createElement('a');
-        a.href = item.url || '#';
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-        a.className = 'lux-card group rounded-3xl overflow-hidden transition duration-500 hover:-translate-y-1';
-
-        const img = item.image
-          ? `<img src="${item.image}" alt="${(item.name || '').replace(/\"/g,'')}" class="w-full h-full object-cover opacity-95 group-hover:opacity-100 transition duration-700" loading="lazy" />`
-          : `<div class="w-full h-full flex items-center justify-center text-white/35 text-xs tracking-[0.25em] uppercase" data-i18n="productsPage.noImage">No Image</div>`;
-
-        a.innerHTML = `
-          <div class="relative aspect-[4/3] img-shell">
-            <div class="absolute inset-0">${img}</div>
-            <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent"></div>
-          </div>
-          <div class="p-7">
-            <div class="text-[11px] tracking-[0.45em] uppercase text-white/45" data-i18n="productsPage.collection">Collection</div>
-            <div class="mt-3 text-xl tracking-wide text-white/95">${item.name || 'Untitled'}</div>
-            ${item.desc ? `<div class="mt-3 text-sm text-white/55 leading-relaxed line-clamp-2">${item.desc}</div>` : `<div class="mt-3 text-sm text-white/30">&nbsp;</div>`}
-            <div class="mt-6 flex items-center justify-between">
-              <div class="text-sm tracking-[0.25em] text-white/70">&nbsp;</div>
-              <div class="text-[11px] tracking-[0.35em] uppercase text-white/55 group-hover:text-white/85 transition" data-i18n="productsPage.view">View</div>
-            </div>
-          </div>
-        `;
-
-        if (!item.url) {
-          a.addEventListener('click', (e) => {
-            e.preventDefault();
-          });
-          a.style.cursor = 'default';
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://shengshui.com/products.html#webpage",
+          "url": "https://shengshui.com/products.html",
+          "name": "选水指南：按场景找到适合你的水",
+          "description": "不挂商品链接、不做付费排名。按场景、气泡和口感，找到适合你的水型。",
+          "inLanguage": "zh-CN",
+          "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://shengshui.com/#website",
+            "url": "https://shengshui.com/",
+            "name": "SHENGSHUI"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "饮用水选择"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "低矿化软水" },
+              { "@type": "ListItem", "position": 2, "name": "中等矿化钙镁水" },
+              { "@type": "ListItem", "position": 3, "name": "高矿化水" },
+              { "@type": "ListItem", "position": 4, "name": "天然气泡水" },
+              { "@type": "ListItem", "position": 5, "name": "苏打水 / 充气水" },
+              { "@type": "ListItem", "position": 6, "name": "纯净水" }
+            ]
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://shengshui.com/products.html#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://shengshui.com/" },
+            { "@type": "ListItem", "position": 2, "name": "选水指南", "item": "https://shengshui.com/products.html" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://shengshui.com/products.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "日常喝什么水？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "合格的自来水烧开即可；如果在意口感，可以选低矿化或中等矿化的水。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "泡茶用什么水？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "低硬度、低碱度、TDS 约 50–150 mg/L 的软水通常更适合，能更好地呈现香气和汤色。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "冲咖啡用什么水？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "参考 SCA：TDS 75–250 mg/L、总硬度 50–175 mg/L（以 CaCO3 计）、碱度 40–70 mg/L、pH 6.5–7.5。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "气泡水怎么选？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "配料表只有水和二氧化碳的是纯气泡水；含碳酸氢钠的是苏打水；含柠檬酸、甜味剂的风味气泡水要注意酸蚀和钠。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "婴儿冲调用什么水？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "清洁水煮沸后放凉，按配方说明冲调；不需要刻意选择高矿化矿泉水，留意钠和氟，具体遵医嘱。"
+              }
+            }
+          ]
         }
-
-        gridEl.appendChild(a);
-      }
+      ]
     }
+    </script>
 
-    function isProduct(x) {
-      return x && typeof x === 'object' && ('name' in x || 'image' in x || 'url' in x || 'desc' in x);
-    }
+    <script>
+    try {
+        var saved = localStorage.getItem('shengshui_guide_lang');
+        if (saved === 'en') {
+            document.documentElement.lang = 'en';
+        } else if (!saved && navigator.language && !/^zh/i.test(navigator.language)) {
+            document.documentElement.lang = 'en';
+        }
+    } catch (e) { /* 隐私模式忽略 */ }
+    </script>
 
-    // PRODUCTS_DATA_START
-    const PRODUCTS = [
-      {
-        "name": "百岁山天然矿泉水",
-        "image": "https://img.alicdn.com/i3/725677994/O1CN01zQmuFn28vJ9EJ6d08_!!725677994.jpg",
-        "desc": "1L*30瓶饮用水大瓶家用健康",
-        "url": "https://m.tb.cn/h.7emj0hP"
-      },
-      {
-        "name": "依能锌强化苏打水",
-        "image": "https://img.alicdn.com/i2/6000000001099/O1CN01xA2Wwq1JzO99l06Hg_!!6000000001099-2-at.png",
-        "desc": "饮料整箱0糖0脂0卡非气泡水无糖弱碱",
-        "url": "https://m.tb.cn/h.7edhgIN"
-      },
-      {
-        "name": "泰国进口泰象（Chang）苏打水",
-        "image": "https://img.alicdn.com/i3/725677994/O1CN01cDWAkB28vJ9GqkWtL_!!725677994.jpg",
-        "desc": "无糖强劲气泡水325ml*24瓶整箱",
-        "url": "https://m.tb.cn/h.7VH7BO0"
-      },
-      {
-        "name": "法国进口evian",
-        "image": "https://img.alicdn.com/bao/uploaded/O1CN018Y2BwV1M3dFUkE95N_!!6000000001379-0-yinhe.jpg",
-        "desc": "依云高端纯净水矿泉水330ml*24小瓶整箱",
-        "url": "https://m.tb.cn/h.7VHmS1q"
-      },
-      {
-        "name": "Perrier/巴黎水",
-        "image": "https://img.alicdn.com/bao/uploaded/O1CN015N5CmL1I4JEyy9ldl_!!6000000000839-0-yinhe.jpg",
-        "desc": "法国原装进口气泡水 0糖0卡原味天然矿泉水",
-        "url": "https://m.tb.cn/h.7eDrGOG"
-      },
-      {
-        "name": "怡宝饮用纯净水",
-        "image": "https://img.alicdn.com/i4/6000000003306/O1CN01BOvBzL1aICO6scPyL_!!6000000003306-0-at.jpg",
-        "desc": "非矿泉水桶装水家庭饮用水",
-        "url": "https://m.tb.cn/h.7eDGacY"
-      },
-      {
-        "name": "娃哈哈纯净水",
-        "image": "https://img.alicdn.com/i4/6000000004888/O1CN01WIbFdd1lyl0SYBfbE_!!6000000004888-2-at.png",
-        "desc": "596ml*24瓶整箱装开会出行小瓶饮用非矿泉水哇",
-        "url": "https://m.tb.cn/h.7eMgOfS"
-      },
-      {
-        "name": "三麟苏打水",
-        "image": "https://img.alicdn.com/bao/uploaded/O1CN015AEJsW1xJKaDurtT5_!!6000000006422-0-yinhe.jpg",
-        "desc": "经典原味0糖0卡气泡水整箱",
-        "url": "https://m.tb.cn/h.7edEjrm"
-      },
-      {
-        "name": "农夫山泉天然水",
-        "image": "https://img.alicdn.com/bao/uploaded/O1CN01no9lMq22mFdNuuKky_!!6000000007162-2-yinhe.png",
-        "desc": "5L*4桶*2组纸箱塑膜随机发货",
-        "url": "https://m.tb.cn/h.7ex01L0"
-      }
-    ];
-    // PRODUCTS_DATA_END
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./journal.css">
+    <link rel="stylesheet" href="./water-guide.css">
+</head>
+<body>
+    <a class="skip" href="#main"><span class="lang-zh">跳到正文</span><span class="lang-en">Skip to content</span></a>
 
-    function loadEmbedded() {
-      const data = PRODUCTS;
-      const items = data
-        .filter(isProduct)
-        .map((r) => ({
-          name: String(r.name ?? '').trim(),
-          image: safeUrl(String(r.image ?? '').trim()),
-          desc: String(r.desc ?? '').trim(),
-          url: safeUrl(String(r.url ?? '').trim())
-        }))
-        .filter(x => x.name || x.image || x.url);
+    <header class="site-head">
+        <div class="wrap">
+            <a class="brand" href="./index.html">SHENGSHUI</a>
+            <nav class="head-nav" aria-label="选水指南">
+                <a href="./index.html"><span class="lang-zh">首页</span><span class="lang-en">Home</span></a>
+                <a href="./products.html" aria-current="page"><span class="lang-zh">选水</span><span class="lang-en">Water Guide</span></a>
+                <a href="./journal.html" data-href-zh="./journal.html" data-href-en="./en/journal.html"><span class="lang-zh">文章</span><span class="lang-en">Journal</span></a>
+                <button class="guide-lang-toggle" id="guide-lang-toggle" type="button" aria-label="Switch to English">EN</button>
+            </nav>
+        </div>
+    </header>
 
-      render(items);
+    <main id="main">
+        <div class="wrap">
+            <nav class="crumbs" aria-label="面包屑">
+                <a href="./index.html"><span class="lang-zh">首页</span><span class="lang-en">Home</span></a>
+                <span aria-hidden="true">/</span>
+                <span><span class="lang-zh">选水指南</span><span class="lang-en">Water Guide</span></span>
+            </nav>
 
-      // 统计文案（随语言切换刷新）
-      const statusEl = document.getElementById('status');
-      if (statusEl) {
-        const updateStatus = () => {
-          statusEl.textContent = I18N.t.format('productsPage.status', { n: items.length, m: Math.min(items.length, 9) });
-        };
-        updateStatus();
-        document.addEventListener('languagechange', updateStatus);
-      }
-    }
+            <header class="guide-hero">
+                <div class="guide-hero-copy">
+                    <div class="lang-zh">
+                        <div class="kicker">Water Guide · 选水指南</div>
+                        <h1>不选广告，<br>选适合你的水</h1>
+                        <p class="dek">同样是一瓶水，有的适合直饮，有的适合泡茶，有的只适合佐餐。这个页面不挂商品链接，也不做付费排名；只解释水型、标签和选择逻辑，让你在货架前少花冤枉钱。</p>
+                        <div class="guide-badges">
+                            <span>0 商品链接</span>
+                            <span>0 付费排名</span>
+                            <span>只看水型与标签</span>
+                        </div>
+                    </div>
+                    <div class="lang-en">
+                        <div class="kicker">Water Guide</div>
+                        <h1>Choose water,<br>not advertising</h1>
+                        <p class="dek">Two bottles can look alike and serve different purposes. One is better for drinking, another for tea, another for the table. This page carries no product links and no paid rankings—only water styles, labels and the logic of choice.</p>
+                        <div class="guide-badges">
+                            <span>0 product links</span>
+                            <span>0 paid rankings</span>
+                            <span>Water styles only</span>
+                        </div>
+                    </div>
+                </div>
+                <figure class="guide-hero-fig">
+                    <img src="./resource/images/water/photo-1615529328331-f8917597711f.avif"
+                         width="2340" height="1560" fetchpriority="high"
+                         alt="水面与光斑，选水指南配图">
+                </figure>
+            </header>
 
-    loadEmbedded();
-  </script>
+            <section class="finder" aria-labelledby="finder-title">
+                <div class="finder-head">
+                    <div>
+                        <div class="kicker">Water Finder</div>
+                        <h2 id="finder-title"><span class="lang-zh">30 秒选水</span><span class="lang-en">Find your water in 30 seconds</span></h2>
+                        <p>
+                            <span class="lang-zh">选择场景、气泡和口感，我们给出水型建议。没有品牌，没有购买链接。</span>
+                            <span class="lang-en">Choose an occasion, carbonation and mouthfeel. We suggest a water style—no brands, no purchase links.</span>
+                        </p>
+                    </div>
+                    <div class="finder-note">
+                        <span class="lang-zh">不推荐品牌，只推荐水型</span>
+                        <span class="lang-en">No brands. Just water styles.</span>
+                    </div>
+                </div>
+
+                <form class="finder-form" id="water-finder">
+                    <fieldset>
+                        <legend><span class="lang-zh">场景</span><span class="lang-en">Occasion</span></legend>
+                        <div class="seg">
+                            <label><input type="radio" name="occasion" value="daily" checked><span><span class="lang-zh">日常直饮</span><span class="lang-en">Everyday</span></span></label>
+                            <label><input type="radio" name="occasion" value="tea"><span><span class="lang-zh">泡茶</span><span class="lang-en">Tea</span></span></label>
+                            <label><input type="radio" name="occasion" value="coffee"><span><span class="lang-zh">冲咖啡</span><span class="lang-en">Coffee</span></span></label>
+                            <label><input type="radio" name="occasion" value="table"><span><span class="lang-zh">佐餐</span><span class="lang-en">Table</span></span></label>
+                            <label><input type="radio" name="occasion" value="sport"><span><span class="lang-zh">运动</span><span class="lang-en">Sport</span></span></label>
+                            <label><input type="radio" name="occasion" value="infant"><span><span class="lang-zh">婴儿冲调</span><span class="lang-en">Infant formula</span></span></label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><span class="lang-zh">气泡</span><span class="lang-en">Carbonation</span></legend>
+                        <div class="seg">
+                            <label><input type="radio" name="carbonation" value="still" checked><span><span class="lang-zh">无气</span><span class="lang-en">Still</span></span></label>
+                            <label><input type="radio" name="carbonation" value="sparkling"><span><span class="lang-zh">气泡</span><span class="lang-en">Sparkling</span></span></label>
+                            <label><input type="radio" name="carbonation" value="either"><span><span class="lang-zh">都可以</span><span class="lang-en">Either</span></span></label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><span class="lang-zh">口感</span><span class="lang-en">Mouthfeel</span></legend>
+                        <div class="seg">
+                            <label><input type="radio" name="mouthfeel" value="light"><span><span class="lang-zh">轻盈</span><span class="lang-en">Light</span></span></label>
+                            <label><input type="radio" name="mouthfeel" value="balanced" checked><span><span class="lang-zh">均衡</span><span class="lang-en">Balanced</span></span></label>
+                            <label><input type="radio" name="mouthfeel" value="full"><span><span class="lang-zh">厚重</span><span class="lang-en">Full</span></span></label>
+                        </div>
+                    </fieldset>
+                </form>
+
+                <div class="finder-result" id="finder-result" aria-live="polite">
+                    <div class="lang-zh">
+                        <div class="result-kicker">建议水型</div>
+                        <div class="result-card">
+                            <h3>中等矿化钙镁水</h3>
+                            <p>TDS 约 150–500 mg/L，钙镁带来圆润感和轻微厚度，适合大多数人的日常饮用和佐餐。</p>
+                            <ul>
+                                <li>看标签：TDS 150–500 mg/L，总硬度 60–180 mg/L。</li>
+                                <li>优先选择水源地明确、标注矿物质含量的产品。</li>
+                                <li>如果喜欢更轻盈的口感，可以选 TDS 更低的水。</li>
+                            </ul>
+                            <div class="result-links">
+                                <a href="./journal/water-label-guide.html">读懂水质标签 →</a>
+                                <a href="./journal/mineral-natural-purified.html">矿泉水、天然水、纯净水的区别 →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lang-en">
+                        <div class="result-kicker">Suggested water style</div>
+                        <div class="result-card">
+                            <h3>Medium-mineral calcium-magnesium water</h3>
+                            <p>TDS around 150–500 mg/L. Calcium and magnesium add roundness and a little body, making it easy to accept for everyday drinking and meals.</p>
+                            <ul>
+                                <li>Label check: TDS 150–500 mg/L, total hardness 60–180 mg/L.</li>
+                                <li>Prefer products with a specific source and declared mineral content.</li>
+                                <li>If you want a lighter mouthfeel, choose a lower-TDS water.</li>
+                            </ul>
+                            <div class="result-links">
+                                <a href="./en/journal/water-label-guide.html">How to read a water label →</a>
+                                <a href="./en/journal/mineral-natural-purified.html">Mineral, natural and purified water →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="water-list" aria-labelledby="water-list-title">
+                <div class="section-head">
+                    <div class="kicker">The Water List</div>
+                    <h2 id="water-list-title"><span class="lang-zh">六种水型，一张水单</span><span class="lang-en">Six water styles, one list</span></h2>
+                    <p>
+                        <span class="lang-zh">不按品牌排队，按“水型”理解一瓶水。下面六类覆盖了大多数日常场景；具体产品可能同时属于两类，以标签为准。</span>
+                        <span class="lang-en">Forget brand rankings; understand water by style. These six categories cover most everyday situations. A product may sit between two categories—the label is the final word.</span>
+                    </p>
+                </div>
+
+                <div class="water-grid">
+                    <article class="water-card">
+                        <div class="num">01</div>
+                        <h3><span class="lang-zh">低矿化软水</span><span class="lang-en">Low-mineral soft water</span></h3>
+                        <div class="water-tags">
+                            <span><span class="lang-zh">TDS 30–150</span><span class="lang-en">TDS 30–150</span></span>
+                            <span><span class="lang-zh">硬度 &lt;60</span><span class="lang-en">Hardness &lt;60</span></span>
+                        </div>
+                        <p class="lang-zh">入口轻盈、干净，几乎没有矿物感；泡茶和冲咖啡时不容易压住香气。</p>
+                        <p class="lang-en">Light, clean and almost free of mineral weight; it lets tea and coffee aroma come through.</p>
+                        <p class="best"><span class="lang-zh">适合：日常直饮、泡茶、冲咖啡</span><span class="lang-en">Best for: everyday drinking, tea, coffee</span></p>
+                    </article>
+
+                    <article class="water-card">
+                        <div class="num">02</div>
+                        <h3><span class="lang-zh">中等矿化钙镁水</span><span class="lang-en">Medium-mineral calcium-magnesium water</span></h3>
+                        <div class="water-tags">
+                            <span><span class="lang-zh">TDS 150–500</span><span class="lang-en">TDS 150–500</span></span>
+                            <span><span class="lang-zh">硬度 60–180</span><span class="lang-en">Hardness 60–180</span></span>
+                        </div>
+                        <p class="lang-zh">钙镁带来圆润感和轻微厚度，是大多数人最容易接受的口感。</p>
+                        <p class="lang-en">Calcium and magnesium add roundness and a little body—the easiest profile for most people.</p>
+                        <p class="best"><span class="lang-zh">适合：日常直饮、佐餐、家庭常备</span><span class="lang-en">Best for: everyday drinking, meals, household staple</span></p>
+                    </article>
+
+                    <article class="water-card">
+                        <div class="num">03</div>
+                        <h3><span class="lang-zh">高矿化水</span><span class="lang-en">High-mineral water</span></h3>
+                        <div class="water-tags">
+                            <span><span class="lang-zh">TDS 500–1000+</span><span class="lang-en">TDS 500–1000+</span></span>
+                            <span><span class="lang-zh">硬度 &gt;180</span><span class="lang-en">Hardness &gt;180</span></span>
+                        </div>
+                        <p class="lang-zh">矿物感强、口感厚重，搭配重口味菜肴时更有存在感；不一定适合所有人日常大量饮用。</p>
+                        <p class="lang-en">Strong mineral presence and a heavier body; it stands up to rich food but is not necessarily for heavy daily drinking.</p>
+                        <p class="best"><span class="lang-zh">适合：佐餐、重口味、小口品饮</span><span class="lang-en">Best for: meals, rich dishes, sipping</span></p>
+                    </article>
+
+                    <article class="water-card">
+                        <div class="num">04</div>
+                        <h3><span class="lang-zh">天然气泡水</span><span class="lang-en">Natural sparkling water</span></h3>
+                        <div class="water-tags">
+                            <span><span class="lang-zh">水源自带 CO₂</span><span class="lang-en">CO₂ from the source</span></span>
+                            <span><span class="lang-zh">细气泡</span><span class="lang-en">Fine bubbles</span></span>
+                        </div>
+                        <p class="lang-zh">气泡通常更细，矿物感明显；天然气泡和人工充气在盲测中不一定分得出，关键看矿物组成和充气量。</p>
+                        <p class="lang-en">Often finer bubbles and a clear mineral character. In blind tastings, natural and added carbonation are not always distinguishable; mineral composition and carbonation level matter more.</p>
+                        <p class="best"><span class="lang-zh">适合：佐餐、开胃、替代含糖汽水</span><span class="lang-en">Best for: meals, aperitif, replacing sugary soda</span></p>
+                    </article>
+
+                    <article class="water-card">
+                        <div class="num">05</div>
+                        <h3><span class="lang-zh">苏打水 / 充气水</span><span class="lang-en">Club soda / carbonated water</span></h3>
+                        <div class="water-tags">
+                            <span><span class="lang-zh">添加 CO₂</span><span class="lang-en">Added CO₂</span></span>
+                            <span><span class="lang-zh">可能含钠</span><span class="lang-en">May contain sodium</span></span>
+                        </div>
+                        <p class="lang-zh">气泡强、口感偏“利”；苏打水可能含碳酸氢钠，钠含量高于普通气泡水。</p>
+                        <p class="lang-en">Strong carbonation and a sharper bite. Club soda may contain sodium bicarbonate, so its sodium level can be higher than plain sparkling water.</p>
+                        <p class="best"><span class="lang-zh">适合：佐餐、调饮；控钠人群看配料表</span><span class="lang-en">Best for: meals, mixing; check labels if limiting sodium</span></p>
+                    </article>
+
+                    <article class="water-card">
+                        <div class="num">06</div>
+                        <h3><span class="lang-zh">纯净水</span><span class="lang-en">Purified water</span></h3>
+                        <div class="water-tags">
+                            <span><span class="lang-zh">TDS &lt;50</span><span class="lang-en">TDS &lt;50</span></span>
+                            <span><span class="lang-zh">电导率 ≤10 μS/cm</span><span class="lang-en">Conductivity ≤10 μS/cm</span></span>
+                        </div>
+                        <p class="lang-zh">干净、中性、稳定；几乎没有矿物质，适合冲泡，但不是矿物质来源。</p>
+                        <p class="lang-en">Clean, neutral and stable; it contains almost no minerals, making it good for brewing but not a mineral source.</p>
+                        <p class="best"><span class="lang-zh">适合：冲咖啡、婴儿冲调（煮沸）、对味道敏感的人</span><span class="lang-en">Best for: coffee, infant formula (boiled), taste-sensitive drinkers</span></p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="label-steps" aria-labelledby="steps-title">
+                <div class="section-head">
+                    <div class="kicker">Read the Label</div>
+                    <h2 id="steps-title"><span class="lang-zh">四步，看懂一瓶水</span><span class="lang-en">Four steps to read a bottle</span></h2>
+                </div>
+                <div class="steps">
+                    <div class="step">
+                        <div class="n">01</div>
+                        <h3><span class="lang-zh">看产品类型和执行标准</span><span class="lang-en">Check product type and standard</span></h3>
+                        <p><span class="lang-zh">饮用天然矿泉水看 GB 8537；纯净水和其他饮用水看 GB 19298；自来水看 GB 5749。</span><span class="lang-en">Natural mineral water follows GB 8537; purified and other drinking water follow GB 19298; tap water follows GB 5749.</span></p>
+                    </div>
+                    <div class="step">
+                        <div class="n">02</div>
+                        <h3><span class="lang-zh">看水源地</span><span class="lang-en">Check the source</span></h3>
+                        <p><span class="lang-zh">越具体越好。只写“深山泉水”而不写具体水源地，信息量很低。</span><span class="lang-en">The more specific, the better. “Mountain spring” without a location tells you very little.</span></p>
+                    </div>
+                    <div class="step">
+                        <div class="n">03</div>
+                        <h3><span class="lang-zh">看 TDS、硬度和钠</span><span class="lang-en">Check TDS, hardness and sodium</span></h3>
+                        <p><span class="lang-zh">直饮看 TDS 与钠；泡茶看硬度与碱度；冲咖啡参考 SCA 的 TDS 75–250、硬度 50–175、碱度 40–70、pH 6.5–7.5。</span><span class="lang-en">Drinking: TDS and sodium. Tea: hardness and alkalinity. Coffee: SCA TDS 75–250, hardness 50–175, alkalinity 40–70, pH 6.5–7.5.</span></p>
+                    </div>
+                    <div class="step">
+                        <div class="n">04</div>
+                        <h3><span class="lang-zh">看气泡与配料</span><span class="lang-en">Check carbonation and ingredients</span></h3>
+                        <p><span class="lang-zh">天然气泡、充气、苏打水是不同类别；看二氧化碳、碳酸氢钠、柠檬酸和甜味剂。</span><span class="lang-en">Natural sparkling, carbonated and club soda are different categories; check CO₂, sodium bicarbonate, citric acid and sweeteners.</span></p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="no-sell" aria-labelledby="no-sell-title">
+                <div class="callout-label">No Ads · 不卖货</div>
+                <h2 id="no-sell-title"><span class="lang-zh">这个页面不卖货</span><span class="lang-en">This page does not sell water</span></h2>
+                <p>
+                    <span class="lang-zh">不挂商品链接，也不接受品牌付费排名。水型建议基于公开标准、标签逻辑和感官描述；购买时请以产品标签和检测报告为准。如果你要买水，按上面的“水型”去货架上找，而不是按广告找。</span>
+                    <span class="lang-en">No product links and no paid brand rankings. Water-style suggestions are based on public standards, label logic and sensory description; when buying, rely on the product label and test report. Choose by water style, not by advertising.</span>
+                </p>
+            </section>
+
+            <section class="guide-faq" aria-labelledby="faq-title">
+                <div class="kicker">FAQ</div>
+                <h2 id="faq-title"><span class="lang-zh">常见问题</span><span class="lang-en">Frequently asked questions</span></h2>
+                <div class="faq-list">
+                    <div class="lang-zh">
+                        <details class="faq-item">
+                            <summary>日常喝什么水？</summary>
+                            <p>合格的自来水烧开即可；如果在意口感，可以选低矿化或中等矿化的水。</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>泡茶用什么水？</summary>
+                            <p>低硬度、低碱度、TDS 约 50–150 mg/L 的软水通常更适合，能更好地呈现香气和汤色。</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>冲咖啡用什么水？</summary>
+                            <p>参考 SCA：TDS 75–250 mg/L、总硬度 50–175 mg/L（以 CaCO₃ 计）、碱度 40–70 mg/L、pH 6.5–7.5。</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>气泡水怎么选？</summary>
+                            <p>配料表只有水和二氧化碳的是纯气泡水；含碳酸氢钠的是苏打水；含柠檬酸、甜味剂的风味气泡水要注意酸蚀和钠。</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>婴儿冲调用什么水？</summary>
+                            <p>清洁水煮沸后放凉，按配方说明冲调；不需要刻意选择高矿化矿泉水，留意钠和氟，具体遵医嘱。</p>
+                        </details>
+                    </div>
+                    <div class="lang-en">
+                        <details class="faq-item">
+                            <summary>What water should I drink every day?</summary>
+                            <p>Boiled tap water that meets the standard is enough. If you care about mouthfeel, choose a low- or medium-mineral water.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>What water is best for tea?</summary>
+                            <p>Soft water with low hardness, low alkalinity and TDS around 50–150 mg/L usually brings out aroma and liquor color best.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>What water is best for coffee?</summary>
+                            <p>Refer to SCA: TDS 75–250 mg/L, total hardness 50–175 mg/L as CaCO₃, alkalinity 40–70 mg/L, pH 6.5–7.5.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>How do I choose sparkling water?</summary>
+                            <p>If the ingredients list only water and CO₂, it is plain sparkling water. Sodium bicarbonate means club soda. Citric acid and sweeteners indicate flavored sparkling water—watch erosion and sodium.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>What water should I use for infant formula?</summary>
+                            <p>Use clean water, boiled and cooled, and follow the formula instructions. There is no need to seek highly mineralized water; check sodium and fluoride, and follow medical advice.</p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <section class="related" aria-label="延伸阅读">
+                <div class="related-head">
+                    <h2><span class="lang-zh">继续往深处读</span><span class="lang-en">Go deeper</span></h2>
+                    <a href="./journal.html" data-href-zh="./journal.html" data-href-en="./en/journal.html"><span class="lang-zh">全部文章 →</span><span class="lang-en">All articles →</span></a>
+                </div>
+                <div class="card-grid">
+                    <a class="card" href="./journal/water-label-guide.html" data-href-zh="./journal/water-label-guide.html" data-href-en="./en/journal/water-label-guide.html">
+                        <img src="./resource/images/dew/photo-1591095595140-5d351fde3f1a.avif" width="2340" height="1560" loading="lazy" alt="水滴与光线，水质标签文章配图">
+                        <div class="card-body">
+                            <div class="card-kicker"><span class="lang-zh">标签解读</span><span class="lang-en">Label guide</span></div>
+                            <h3><span class="lang-zh">读懂一瓶水的水质标签</span><span class="lang-en">How to read a water label</span></h3>
+                            <p><span class="lang-zh">TDS、总硬度、pH 与矿物组成，决定了水的口感和用途。</span><span class="lang-en">TDS, hardness, pH and mineral composition shape taste and use.</span></p>
+                            <div class="card-meta"><span class="lang-zh">9 分钟阅读</span><span class="lang-en">9 min read</span></div>
+                        </div>
+                    </a>
+                    <a class="card" href="./journal/mineral-natural-purified.html" data-href-zh="./journal/mineral-natural-purified.html" data-href-en="./en/journal/mineral-natural-purified.html">
+                        <img src="./resource/images/water/photo-1497436072909-60f360e1d4b1.avif" width="2232" height="1256" loading="lazy" alt="清澈水面，水分类文章配图">
+                        <div class="card-body">
+                            <div class="card-kicker"><span class="lang-zh">国家标准</span><span class="lang-en">Standards</span></div>
+                            <h3><span class="lang-zh">矿泉水、天然水、纯净水的区别</span><span class="lang-en">Mineral, natural and purified water</span></h3>
+                            <p><span class="lang-zh">看产品类型和执行标准，比看广告词更快。</span><span class="lang-en">Product type and standard tell you more than the slogan.</span></p>
+                            <div class="card-meta"><span class="lang-zh">10 分钟阅读</span><span class="lang-en">10 min read</span></div>
+                        </div>
+                    </a>
+                    <a class="card" href="./journal/sparkling-water.html" data-href-zh="./journal/sparkling-water.html" data-href-en="./en/journal/sparkling-water.html">
+                        <img src="./resource/images/ice/photo-1494564605686-2e931f77a8e2.avif" width="2340" height="1560" loading="lazy" alt="冰与水，气泡水文章配图">
+                        <div class="card-body">
+                            <div class="card-kicker"><span class="lang-zh">气泡水</span><span class="lang-en">Sparkling water</span></div>
+                            <h3><span class="lang-zh">气泡水的科学</span><span class="lang-en">The science of sparkling water</span></h3>
+                            <p><span class="lang-zh">天然气泡、苏打水、汤力水，到底差在哪。</span><span class="lang-en">Natural sparkling, club soda and tonic are not the same thing.</span></p>
+                            <div class="card-meta"><span class="lang-zh">9 分钟阅读</span><span class="lang-en">9 min read</span></div>
+                        </div>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-foot">
+        <div class="wrap">
+            <span>Copyright ©2027 Shengshui All Rights Reserved.</span>
+            <div class="foot-links">
+                <a href="./index.html"><span class="lang-zh">首页</span><span class="lang-en">Home</span></a>
+                <a href="./products.html"><span class="lang-zh">选水</span><span class="lang-en">Water Guide</span></a>
+                <a href="./journal.html" data-href-zh="./journal.html" data-href-en="./en/journal.html"><span class="lang-zh">文章</span><span class="lang-en">Journal</span></a>
+                <a href="mailto:colintenk@gmail.com"><span class="lang-zh">联系</span><span class="lang-en">Contact</span></a>
+            </div>
+            <div class="foot-note">
+                <span class="lang-zh">本页不包含商品链接，也不接受品牌付费排名。</span>
+                <span class="lang-en">This page contains no product links and no paid brand rankings.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./water-guide.js"></script>
 </body>
 </html>

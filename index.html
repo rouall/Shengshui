@@ -6,8 +6,8 @@
     <title>SHENGSHUI | 发现每一滴的价值</title>
 
     <!-- SEO 基础 -->
-    <meta name="description" content="SHENGSHUI 圣水 —— 源自自然的奢侈饮用水品牌。发现每一滴的价值：源头可溯、矿物均衡、纯净如一。探索圣水精选全球好水。">
-    <meta name="keywords" content="圣水,SHENGSHUI,矿泉水,天然水,奢侈饮用水,高端水,气泡水,精选好物,域名合作">
+    <meta name="description" content="SHENGSHUI 圣水 —— 源自自然的奢侈饮用水品牌。发现每一滴的价值：源头可溯、矿物均衡、纯净如一。阅读水知识文章，按场景找到适合你的水。">
+    <meta name="keywords" content="圣水,SHENGSHUI,矿泉水,天然水,奢侈饮用水,高端水,气泡水,选水指南,水知识,域名合作">
     <link rel="canonical" href="https://shengshui.com/">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#050607">
@@ -61,12 +61,12 @@
 
     <!-- 性能提示：预连接第三方资源 -->
     <link rel="preconnect" href="https://cdn.tailwindcss.com">
-    <link rel="preconnect" href="https://img.alicdn.com">
     <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="apple-touch-icon" href="./favicon.png">
 
     <script src="./i18n-locales.js"></script>
     <script src="./i18n.js"></script>
+    <script src="./journal-nav.js" defer></script>
     <link href="./i18n.css" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="./fonts/fonts.css" rel="stylesheet">
@@ -700,7 +700,7 @@ var _hmt = _hmt || [];
             }
         }
 
-        /* --- 精选好物推广卡片（扁平风格） --- */
+        /* --- 选水指南入口（扁平风格） --- */
         .featured-card {
             display: flex;
             align-items: center;
@@ -709,7 +709,7 @@ var _hmt = _hmt || [];
             padding: 12px 20px 12px 12px;
             background: rgba(0, 0, 0, 0.25);
             border: none;
-            border-radius: 12px;
+            border-radius: 4px;
             text-align: left;
             position: relative;
             overflow: hidden;
@@ -730,7 +730,7 @@ var _hmt = _hmt || [];
             width: 52px;
             height: 52px;
             object-fit: cover;
-            border-radius: 8px;
+            border-radius: 3px;
             flex-shrink: 0;
         }
         .featured-card:hover .fc-cta {
@@ -762,6 +762,8 @@ var _hmt = _hmt || [];
     <nav class="glass-nav flex justify-between items-center px-8 py-6 fixed w-full z-50">
         <div class="text-3xl font-bold tracking-[0.2em] hero-title dynamic-text">SHENGSHUI</div>
         <div class="flex items-center space-x-6 md:space-x-12 text-xs tracking-[0.2em] font-medium">
+            <a href="./products.html" class="hidden sm:inline hover:text-white/70 transition" data-i18n="nav.guide">选水</a>
+            <a href="./journal.html" class="hover:text-white/70 transition" data-i18n="nav.journal">文章</a>
             <a href="#" id="nav-coop" class="hover:text-white/70 transition" data-i18n="nav.coop">合作</a>
             <a href="https://metenk.com/" target="_blank" rel="noopener noreferrer" class="hidden md:inline hover:text-white/70 transition">MeTenk</a>
             <a href="https://www.openelse.com/" target="_blank" rel="noopener noreferrer" class="hidden md:inline hover:text-white/70 transition">OpenElse</a>
@@ -783,13 +785,13 @@ var _hmt = _hmt || [];
             发现每一滴的价值。
         </p>
 
-        <!-- 精选好物推广卡片：TODO 替换为京东联盟推广链接 -->
-        <section id="featured-banner" class="relative z-10 flex flex-col items-center" aria-label="精选好物" data-i18n-aria="featured.aria">
-            <a href="https://m.tb.cn/h.jngO2TQ" target="_blank" rel="noopener noreferrer nofollow" class="featured-card group">
-                <img src="https://img.alicdn.com/i2/725677994/O1CN01EJzUbV28vJ9EUypVm_!!725677994.jpg" alt="百岁山天然矿泉水" data-i18n-alt="featured.name" loading="lazy" />
+        <!-- 选水指南入口（无商品链接、无联盟推广） -->
+        <section id="featured-banner" class="relative z-10 flex flex-col items-center" aria-label="选水指南" data-i18n-aria="featured.aria">
+            <a href="./products.html" class="featured-card group">
+                <img src="./resource/images/water/photo-1615529328331-f8917597711f.avif" alt="选水指南" data-i18n-alt="featured.name" loading="lazy" />
                 <div class="flex-1 min-w-0">
-                    <div class="text-sm text-white/90 tracking-wide truncate" data-i18n="featured.name">百岁山天然矿泉水</div>
-                    <div class="text-xs text-white/50 mt-1.5 truncate" data-i18n="featured.desc">整箱装 · 天然好水</div>
+                    <div class="text-sm text-white/90 tracking-wide truncate" data-i18n="featured.name">选水指南</div>
+                    <div class="text-xs text-white/50 mt-1.5 truncate" data-i18n="featured.desc">按场景找到适合你的水</div>
                 </div>
                 <div class="fc-cta text-[11px] tracking-[0.3em] uppercase text-white/55 transition shrink-0" data-i18n="featured.cta">去看看</div>
             </a>

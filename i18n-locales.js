@@ -32,6 +32,8 @@ window.I18N_LOCALES = {
         },
         nav: {
             backHome: '返回首页',
+            journal: '文章',
+            guide: '选水',
             coop: '合作'
         },
         hero: {
@@ -45,9 +47,9 @@ window.I18N_LOCALES = {
             star: { sub: '· 汲取星辰的永恒之水 ·', desc: '如同夜空中的璀璨星河，每一滴都承载着宇宙的深邃与神秘。' }
         },
         featured: {
-            aria: '精选好物',
-            name: '百岁山天然矿泉水',
-            desc: '整箱装 · 天然好水',
+            aria: '选水指南',
+            name: '选水指南',
+            desc: '按场景找到适合你的水',
             cta: '去看看'
         },
         coop: {
@@ -116,6 +118,8 @@ window.I18N_LOCALES = {
         },
         nav: {
             backHome: 'Home',
+            journal: 'JOURNAL',
+            guide: 'WATER GUIDE',
             coop: 'PARTNER'
         },
         hero: {
@@ -129,10 +133,10 @@ window.I18N_LOCALES = {
             star: { sub: '· ETERNAL WATER, DRAWN FROM THE STARS ·', desc: 'Like a galaxy across the night sky, each drop holds the depth of the cosmos.' }
         },
         featured: {
-            aria: 'Featured Selection',
-            name: 'Ganten Natural Mineral Water',
-            desc: 'Full Case · Naturally Pure',
-            cta: 'View'
+            aria: 'Water Guide',
+            name: 'Water Guide',
+            desc: 'Find the water that fits your occasion',
+            cta: 'Explore'
         },
         coop: {
             title: 'Domain Partnership',
@@ -200,6 +204,8 @@ window.I18N_LOCALES = {
         },
         nav: {
             backHome: 'Inicio',
+            journal: 'ARTÍCULOS',
+            guide: 'GUÍA DE AGUA',
             coop: 'COLABORAR'
         },
         hero: {
@@ -213,9 +219,9 @@ window.I18N_LOCALES = {
             star: { sub: '· AGUA ETERNA, TRAÍDA DE LAS ESTRELLAS ·', desc: 'Como una galaxia en la noche, cada gota guarda la profundidad del cosmos.' }
         },
         featured: {
-            aria: 'Selección destacada',
-            name: 'Agua mineral natural Ganten',
-            desc: '1 L × 30 botellas · Pureza natural',
+            aria: 'Guía de agua',
+            name: 'Guía de agua',
+            desc: 'Encuentra el agua que encaja con tu ocasión',
             cta: 'Ver'
         },
         coop: {
@@ -284,6 +290,8 @@ window.I18N_LOCALES = {
         },
         nav: {
             backHome: 'Startseite',
+            journal: 'JOURNAL',
+            guide: 'WASSERRATGEBER',
             coop: 'PARTNER'
         },
         hero: {
@@ -297,9 +305,9 @@ window.I18N_LOCALES = {
             star: { sub: '· EWIGES WASSER, AUS DEN STERNEN GESCHÖPFT ·', desc: 'Wie eine Galaxie am Nachthimmel trägt jeder Tropfen die Tiefe des Kosmos.' }
         },
         featured: {
-            aria: 'Ausgewählte Empfehlungen',
-            name: 'Ganten natürliches Mineralwasser',
-            desc: '1 L × 30 Flaschen · Natürlich rein',
+            aria: 'Wasserratgeber',
+            name: 'Wasserratgeber',
+            desc: 'Finde das Wasser für deinen Anlass',
             cta: 'Ansehen'
         },
         coop: {
@@ -368,6 +376,8 @@ window.I18N_LOCALES = {
         },
         nav: {
             backHome: 'العودة إلى الرئيسية',
+            journal: 'المقالات',
+            guide: 'دليل الماء',
             coop: 'شراكة'
         },
         hero: {
@@ -381,10 +391,10 @@ window.I18N_LOCALES = {
             star: { sub: '· ماء أبدي، من نور النجوم ·', desc: 'ككوكبة تعبر سماء الليل، تحمل كل قطرة عمق الكون.' }
         },
         featured: {
-            aria: 'مختارات مميّزة',
-            name: 'مياه غانتن الطبيعية المعدنية',
-            desc: '1 لتر × 30 زجاجة · نقاء طبيعي',
-            cta: 'عرض'
+            aria: 'دليل الماء',
+            name: 'دليل الماء',
+            desc: 'اعثر على الماء المناسب لمناسبتك',
+            cta: 'استكشف'
         },
         coop: {
             title: 'شراكة النطاق',
@@ -452,6 +462,8 @@ window.I18N_LOCALES = {
         },
         nav: {
             backHome: 'На главную',
+            journal: 'СТАТЬИ',
+            guide: 'ГИД ПО ВОДЕ',
             coop: 'СОТРУДНИЧЕСТВО'
         },
         hero: {
@@ -465,9 +477,9 @@ window.I18N_LOCALES = {
             star: { sub: '· ВЕЧНАЯ ВОДА, ПОЧЕРПНУТАЯ ИЗ ЗВЁЗД ·', desc: 'Словно галактика в ночном небе, каждая капля хранит глубину космоса.' }
         },
         featured: {
-            aria: 'Избранные предложения',
-            name: 'Природная минеральная вода Ganten',
-            desc: '1 л × 30 бутылок · Природная чистота',
+            aria: 'Гид по воде',
+            name: 'Гид по воде',
+            desc: 'Найдите воду для своего случая',
             cta: 'Смотреть'
         },
         coop: {
@@ -536,6 +548,8 @@ window.I18N_LOCALES = {
         },
         nav: {
             backHome: '홈으로',
+            journal: '아티클',
+            guide: '물 가이드',
             coop: '협업'
         },
         hero: {
@@ -549,9 +563,9 @@ window.I18N_LOCALES = {
             star: { sub: '· 별에서 길어 올린 영원의 물 ·', desc: '밤하늘의 은하수처럼, 한 방울마다 우주의 깊이를 담고 있습니다.' }
         },
         featured: {
-            aria: '추천 상품',
-            name: '간텐 천연 미네랄 워터',
-            desc: '한 박스 구성 · 자연 그대로의 순수함',
+            aria: '물 가이드',
+            name: '물 가이드',
+            desc: '상황에 맞는 물 찾기',
             cta: '보기'
         },
         coop: {
@@ -620,6 +634,8 @@ window.I18N_LOCALES = {
         },
         nav: {
             backHome: 'Início',
+            journal: 'ARTIGOS',
+            guide: 'GUIA DE ÁGUA',
             coop: 'PARCERIA'
         },
         hero: {
@@ -633,9 +649,9 @@ window.I18N_LOCALES = {
             star: { sub: '· ÁGUA ETERNA, COLHIDA DAS ESTRELAS ·', desc: 'Como uma galáxia no céu noturno, cada gota guarda a profundidade do cosmos.' }
         },
         featured: {
-            aria: 'Seleção especial',
-            name: 'Água mineral natural Ganten',
-            desc: '1 L × 30 garrafas · Pureza natural',
+            aria: 'Guia de água',
+            name: 'Guia de água',
+            desc: 'Encontre a água para a sua ocasião',
             cta: 'Ver'
         },
         coop: {
@@ -704,6 +720,8 @@ window.I18N_LOCALES = {
         },
         nav: {
             backHome: 'Accueil',
+            journal: 'ARTICLES',
+            guide: 'GUIDE DE L’EAU',
             coop: 'PARTENARIAT'
         },
         hero: {
@@ -717,10 +735,10 @@ window.I18N_LOCALES = {
             star: { sub: '· EAU ÉTERNELLE, PUISÉE DANS LES ÉTOILES ·', desc: 'Telle une galaxie dans la nuit, chaque goutte porte la profondeur du cosmos.' }
         },
         featured: {
-            aria: 'Sélection',
-            name: 'Eau minérale naturelle Ganten',
-            desc: '1 L × 30 bouteilles · Pureté naturelle',
-            cta: 'Voir'
+            aria: 'Guide de l’eau',
+            name: 'Guide de l’eau',
+            desc: 'Trouvez l’eau adaptée à votre occasion',
+            cta: 'Découvrir'
         },
         coop: {
             title: 'Partenariat de domaine',
@@ -788,6 +806,8 @@ window.I18N_LOCALES = {
         },
         nav: {
             backHome: 'ホームへ戻る',
+            journal: '記事',
+            guide: '水選び',
             coop: '提携'
         },
         hero: {
@@ -801,9 +821,9 @@ window.I18N_LOCALES = {
             star: { sub: '· 星から汲み上げた永遠の水 ·', desc: '夜空に輝く銀河のように、一滴一滴に宇宙の深さが宿る。' }
         },
         featured: {
-            aria: 'おすすめ商品',
-            name: 'ガンテン天然ミネラルウォーター',
-            desc: 'ケース入り · 天然の良水',
+            aria: '水選びガイド',
+            name: '水選びガイド',
+            desc: 'シーンに合う水を見つける',
             cta: '見る'
         },
         coop: {

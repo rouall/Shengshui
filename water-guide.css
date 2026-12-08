@@ -1,0 +1,513 @@
+/* ============================================
+ * SHENGSHUI · 选水指南 / Water Guide
+ * 页面级样式：互动选水器、水单、标签步骤
+ * 依赖 journal.css 的基础变量与排版
+ * ============================================ */
+
+.guide-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 56px;
+    align-items: center;
+    padding: 54px 0 42px;
+}
+
+.guide-hero h1 {
+    font-family: var(--j-serif);
+    font-size: clamp(34px, 5vw, 62px);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    color: var(--j-ink);
+    margin: 0 0 22px;
+}
+
+.guide-hero .dek {
+    max-width: 620px;
+    margin-bottom: 0;
+}
+
+.guide-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.guide-badges span {
+    border: 1px solid var(--j-line);
+    border-radius: 2px;
+    padding: 6px 10px;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    color: var(--j-muted);
+}
+
+.guide-hero-fig {
+    margin: 0;
+    border: 1px solid var(--j-line);
+    border-radius: 3px;
+    overflow: hidden;
+    background: var(--j-bg-soft);
+    aspect-ratio: 4 / 3;
+}
+
+.guide-hero-fig img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.88;
+}
+
+.guide-lang-toggle {
+    background: none;
+    border: 1px solid var(--j-line);
+    border-radius: 2px;
+    padding: 6px 10px;
+    font-family: inherit;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--j-muted);
+    cursor: pointer;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.guide-lang-toggle:hover {
+    border-color: var(--j-accent-dim);
+    color: var(--j-accent);
+}
+
+/* ---------------- 选水器 ---------------- */
+
+.finder {
+    margin: 18px 0 0;
+    padding: 30px;
+    border: 1px solid var(--j-line);
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.015);
+}
+
+.finder-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.finder-head h2 {
+    font-family: var(--j-serif);
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--j-ink);
+    margin: 0 0 10px;
+}
+
+.finder-head p {
+    margin: 0;
+    max-width: 620px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--j-muted);
+}
+
+.finder-note {
+    flex-shrink: 0;
+    border: 1px solid var(--j-line);
+    border-radius: 2px;
+    padding: 6px 10px;
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    color: var(--j-faint);
+    white-space: nowrap;
+}
+
+.finder-form {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+    margin-top: 28px;
+}
+
+.finder-form fieldset {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+}
+
+.finder-form legend {
+    padding: 0;
+    margin-bottom: 10px;
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--j-faint);
+}
+
+.seg {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.seg label {
+    position: relative;
+    cursor: pointer;
+}
+
+.seg input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.seg span {
+    display: inline-block;
+    border: 1px solid var(--j-line);
+    border-radius: 2px;
+    padding: 8px 11px;
+    font-size: 13px;
+    line-height: 1.4;
+    color: var(--j-muted);
+    transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.seg input:checked + span {
+    border-color: var(--j-accent-dim);
+    background: rgba(143, 216, 230, 0.08);
+    color: var(--j-ink);
+}
+
+.seg input:focus-visible + span {
+    outline: 2px solid var(--j-accent);
+    outline-offset: 2px;
+}
+
+.finder-result {
+    margin-top: 26px;
+    padding-top: 24px;
+    border-top: 1px solid var(--j-line);
+}
+
+.result-kicker {
+    font-size: 10.5px;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    color: var(--j-accent);
+    margin-bottom: 8px;
+}
+
+.result-card h3 {
+    font-family: var(--j-serif);
+    font-size: 25px;
+    font-weight: 600;
+    color: var(--j-ink);
+    margin: 0 0 10px;
+}
+
+.result-card > p {
+    margin: 0 0 12px;
+    font-size: 15.5px;
+    line-height: 1.85;
+    color: var(--j-muted);
+}
+
+.result-card ul {
+    margin: 0;
+    padding-left: 18px;
+    color: #cfccc6;
+    font-size: 14.5px;
+    line-height: 1.8;
+}
+
+.result-card li { margin-bottom: 5px; }
+
+.result-note {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-left: 2px solid var(--j-gold);
+    background: rgba(200, 169, 110, 0.05);
+    font-size: 13px;
+    line-height: 1.75;
+    color: var(--j-muted);
+}
+
+.result-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    margin-top: 16px;
+}
+
+.result-links a {
+    font-size: 12.5px;
+    color: #b9c9cc;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(143, 216, 230, 0.35);
+    padding-bottom: 1px;
+}
+
+.result-links a:hover { color: var(--j-accent); }
+
+/* ---------------- 水单 ---------------- */
+
+.section-head {
+    margin: 58px 0 0;
+}
+
+.section-head h2 {
+    font-family: var(--j-serif);
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--j-ink);
+    margin: 0 0 12px;
+}
+
+.section-head p {
+    max-width: 720px;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--j-muted);
+}
+
+.water-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.water-card {
+    border: 1px solid var(--j-line);
+    border-radius: 3px;
+    padding: 22px;
+    background: rgba(255, 255, 255, 0.015);
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.water-card:hover {
+    border-color: rgba(143, 216, 230, 0.35);
+    transform: translateY(-2px);
+}
+
+.water-card .num {
+    font-family: 'Cinzel', 'Times New Roman', serif;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--j-accent-dim);
+}
+
+.water-card h3 {
+    font-family: var(--j-serif);
+    font-size: 19px;
+    font-weight: 600;
+    color: var(--j-ink);
+    margin: 10px 0 12px;
+}
+
+.water-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.water-tags span {
+    border: 1px solid var(--j-line);
+    border-radius: 2px;
+    padding: 3px 7px;
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    color: var(--j-faint);
+}
+
+.water-card p {
+    margin: 0 0 12px;
+    font-size: 13.5px;
+    line-height: 1.8;
+    color: var(--j-muted);
+}
+
+.water-card .best {
+    margin: 0;
+    padding-top: 12px;
+    border-top: 1px solid var(--j-line);
+    font-size: 12px;
+    line-height: 1.7;
+    color: var(--j-accent-dim);
+}
+
+/* ---------------- 四步读标签 ---------------- */
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 26px;
+}
+
+.step {
+    border-top: 1px solid var(--j-line-strong);
+    padding-top: 14px;
+}
+
+.step .n {
+    font-family: 'Cinzel', 'Times New Roman', serif;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    color: var(--j-accent-dim);
+}
+
+.step h3 {
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--j-ink);
+    margin: 8px 0 8px;
+    line-height: 1.6;
+}
+
+.step p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--j-muted);
+}
+
+.no-sell {
+    margin: 52px 0 0;
+    padding: 24px 26px;
+    border: 1px solid rgba(200, 169, 110, 0.22);
+    border-left: 2px solid var(--j-gold);
+    border-radius: 2px;
+    background: rgba(200, 169, 110, 0.04);
+}
+
+.no-sell .callout-label { color: var(--j-gold); }
+
+.no-sell h2 {
+    font-family: var(--j-serif);
+    font-size: 23px;
+    font-weight: 600;
+    color: var(--j-ink);
+    margin: 0 0 10px;
+}
+
+.no-sell p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.85;
+    color: var(--j-muted);
+}
+
+.guide-faq {
+    margin-top: 54px;
+    padding-top: 24px;
+    border-top: 1px solid var(--j-line);
+}
+
+.guide-faq h2 {
+    font-family: var(--j-serif);
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--j-ink);
+    margin: 0 0 8px;
+}
+
+.foot-note {
+    width: 100%;
+    font-size: 11px;
+    color: var(--j-faint);
+    letter-spacing: 0.04em;
+}
+
+/* ---------------- 英文标题字体 ---------------- */
+
+html[lang='en'] .guide-hero h1,
+html[lang='en'] .finder-head h2,
+html[lang='en'] .result-card h3,
+html[lang='en'] .section-head h2,
+html[lang='en'] .water-card h3,
+html[lang='en'] .no-sell h2,
+html[lang='en'] .guide-faq h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    letter-spacing: 0;
+}
+
+html[lang='en'] .guide-hero .dek,
+html[lang='en'] .guide-hero .dek + * { font-size: 16.5px; }
+
+/* ---------------- 语言显示控制 ---------------- */
+
+html[lang='zh-CN'] .lang-en,
+html[lang='en'] .lang-zh {
+    display: none !important;
+}
+
+/* ---------------- 响应式 ---------------- */
+
+@media (max-width: 960px) {
+    .guide-hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        padding-top: 36px;
+    }
+
+    .guide-hero-fig {
+        aspect-ratio: 16 / 9;
+    }
+
+    .finder-form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .water-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .guide-hero {
+        padding: 26px 0 30px;
+    }
+
+    .guide-hero h1 {
+        font-size: 31px;
+    }
+
+    .finder {
+        padding: 20px;
+    }
+
+    .finder-head {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .finder-note {
+        white-space: normal;
+    }
+
+    .finder-form {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .water-grid,
+    .steps {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .section-head h2,
+    .guide-faq h2 {
+        font-size: 24px;
+    }
+
+    .no-sell {
+        padding: 20px;
+    }
+}

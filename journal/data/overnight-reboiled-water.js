@@ -5,7 +5,7 @@
 
 module.exports = {
     slug: 'overnight-reboiled-water',
-    date: '2026-12-08',
+    date: '2026-12-01',
     hero: '/resource/images/water/photo-1615529328331-f8917597711f.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {

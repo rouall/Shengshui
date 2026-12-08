@@ -30,6 +30,15 @@
 - [隔夜水、千滚水、反复烧开的水，到底能不能喝？](https://shengshui.com/journal/overnight-reboiled-water.html): 拆解亚硝酸盐、微生物、容器和存放条件，给出不同场景的判断表，不靠“千滚水致癌”的口号。
 - [婴儿冲奶粉用什么水？钠、氟、矿物质与煮沸的边界](https://shengshui.com/journal/infant-formula-water.html): 解释婴儿冲调不需要高矿化矿泉水，重点看钠、氟、微生物、煮沸和配方说明。
 - [贵的水贵在哪？水源、工艺、包装与品牌溢价的拆解](https://shengshui.com/journal/why-expensive-water.html): 拆解一瓶水的成本构成，解释贵不等于更适合、便宜不等于不安全。
+- [微塑料与饮用水：瓶装水、自来水、玻璃瓶，证据到哪一步？](https://shengshui.com/journal/microplastics-drinking-water.html): 区分微塑料、纳米塑料、检出与暴露，解释粒径、方法、剂量和人体证据，附不同水型的来源与实用建议。
+- [中国、欧盟、美国、WHO：一杯水的标准有什么不同？](https://shengshui.com/journal/water-standards-comparison.html): 分清产品标准、饮用水标准与卫生准则，比较 GB 8537、GB 5749、GB 19298、EU 2009/54/EC、FDA 21 CFR 165.110 与 WHO 准则。
+- [如何专业地品水：温度、杯型、矿物感与食物搭配](https://shengshui.com/journal/water-tasting-pairing.html): 用温度、杯型、气泡、TDS、硬度和 pH 拆解品水，附配餐方向与盲品方法。
+- [运动补水与电解质：汗液里到底丢了什么？运动饮料什么时候才需要](https://shengshui.com/journal/sports-hydration-electrolytes.html): 解释汗液成分、补水节奏、电解质饮料的适用边界、运动饮料标签和低钠血症风险。
+- [厨房用水：煮饭、煲汤、和面、泡干货，该用什么水？](https://shengshui.com/journal/kitchen-water.html): 讲清厨房用水的安全底线、硬度对米饭/豆类/面筋/汤的影响，以及不同场景的选水建议。
+- [净水器滤芯怎么选、多久换？外加自来水异味的诊断顺序](https://shengshui.com/journal/water-filter-maintenance.html): 解释额定处理量、不同滤芯的更换逻辑、TDS 笔的局限，以及氯味/水垢/发黄的诊断顺序。
+- [瓶装水的碳足迹：PET、玻璃、铝罐与本地水](https://shengshui.com/journal/bottled-water-carbon-footprint.html): 拆解包装、运输、冷藏和废弃的排放，解释 PET/玻璃/铝罐的取舍，以及本地水与进口水的差异。
+- [水源保护区为什么不能随便进？一瓶水背后的法律与监测](https://shengshui.com/journal/source-protection-system.html): 解释一级/二级/准保护区、矿泉水水源防护、动态监测，以及欧盟和美国的水源保护思路。
+- [服药用什么水？茶、咖啡、牛奶、果汁与药物的相互作用](https://shengshui.com/journal/medication-water.html): 说明白水送药的原则，以及葡萄柚汁、牛奶、浓茶、咖啡、酒精与常见药物的相互作用；不替代医嘱。
 
 ## Water Journal (English)
 
@@ -46,6 +55,15 @@
 - [Overnight Water, Reboiled Water and Repeatedly Boiled Water: Can You Drink Them?](https://shengshui.com/en/journal/overnight-reboiled-water.html)
 - [What Water Should You Use for Infant Formula? Sodium, Fluoride, Minerals and Boiling](https://shengshui.com/en/journal/infant-formula-water.html)
 - [Why Is Expensive Water Expensive? Source, Process, Packaging and Brand Premium](https://shengshui.com/en/journal/why-expensive-water.html)
+- [Microplastics in Drinking Water: Bottled, Tap and Glass—What Does the Evidence Say?](https://shengshui.com/en/journal/microplastics-drinking-water.html)
+- [China, the EU, the US and WHO: How Do Drinking-Water Standards Differ?](https://shengshui.com/en/journal/water-standards-comparison.html)
+- [How to Taste Water Professionally: Temperature, Glassware, Minerality and Food Pairing](https://shengshui.com/en/journal/water-tasting-pairing.html)
+- [Hydration and Electrolytes: What Sweat Actually Loses—and When You Need a Sports Drink](https://shengshui.com/en/journal/sports-hydration-electrolytes.html)
+- [Water in the Kitchen: Rice, Soup, Dough and Dried Ingredients](https://shengshui.com/en/journal/kitchen-water.html)
+- [Water Filter Cartridges: How to Choose, When to Replace—and How to Diagnose Tap Water Odors](https://shengshui.com/en/journal/water-filter-maintenance.html)
+- [The Carbon Footprint of Bottled Water: PET, Glass, Aluminum and Local Water](https://shengshui.com/en/journal/bottled-water-carbon-footprint.html)
+- [Why Are Source Protection Zones Restricted? The Law and Monitoring Behind a Bottle](https://shengshui.com/en/journal/source-protection-system.html)
+- [What Water Should You Take Medicine With? Tea, Coffee, Milk, Juice and Drug Interactions](https://shengshui.com/en/journal/medication-water.html)
 
 ## Water Journal (Español)
 
@@ -59,6 +77,15 @@
 - [Agua de un día para otro, agua recalentada y agua hervida varias veces: ¿se puede beber?](https://shengshui.com/es/journal/overnight-reboiled-water.html)
 - [¿Qué agua usar para la fórmula infantil? Sodio, flúor, minerales y ebullición](https://shengshui.com/es/journal/infant-formula-water.html)
 - [¿Por qué es caro el agua cara? Origen, proceso, envase y prima de marca](https://shengshui.com/es/journal/why-expensive-water.html)
+- [Microplásticos en el agua potable: botella, grifo y vidrio, ¿qué dice la evidencia?](https://shengshui.com/es/journal/microplastics-drinking-water.html)
+- [China, la UE, EE. UU. y la OMS: ¿en qué difieren las normas del agua potable?](https://shengshui.com/es/journal/water-standards-comparison.html)
+- [Cómo catar el agua con criterio: temperatura, copa, mineralidad y maridaje](https://shengshui.com/es/journal/water-tasting-pairing.html)
+- [Hidratación y electrolitos: qué pierde realmente el sudor y cuándo hace falta una bebida deportiva](https://shengshui.com/es/journal/sports-hydration-electrolytes.html)
+- [El agua en la cocina: arroz, sopa, masa e ingredientes secos](https://shengshui.com/es/journal/kitchen-water.html)
+- [Cartuchos de filtro: cómo elegir, cuándo cambiar y cómo diagnosticar olores del agua del grifo](https://shengshui.com/es/journal/water-filter-maintenance.html)
+- [La huella de carbono del agua embotellada: PET, vidrio, aluminio y agua local](https://shengshui.com/es/journal/bottled-water-carbon-footprint.html)
+- [¿Por qué están restringidas las zonas de protección de fuentes? La ley y el monitoreo detrás de una botella](https://shengshui.com/es/journal/source-protection-system.html)
+- [¿Con qué agua se toma un medicamento? Té, café, leche, zumo e interacciones](https://shengshui.com/es/journal/medication-water.html)
 
 ## Water Journal (Français)
 
@@ -72,6 +99,15 @@
 - [Eau de la veille, eau rebouillie et eau bouillie plusieurs fois : peut-on la boire ?](https://shengshui.com/fr/journal/overnight-reboiled-water.html)
 - [Quelle eau pour la préparation infantile ? Sodium, fluor, minéraux et ébullition](https://shengshui.com/fr/journal/infant-formula-water.html)
 - [Pourquoi l’eau chère est-elle chère ? Source, procédé, emballage et prime de marque](https://shengshui.com/fr/journal/why-expensive-water.html)
+- [Microplastiques dans l’eau de boisson : bouteille, robinet et verre, que dit la preuve ?](https://shengshui.com/fr/journal/microplastics-drinking-water.html)
+- [Chine, UE, États-Unis et OMS : en quoi les normes de l’eau potable diffèrent-elles ?](https://shengshui.com/fr/journal/water-standards-comparison.html)
+- [Comment déguster l’eau avec méthode : température, verre, minéralité et accords](https://shengshui.com/fr/journal/water-tasting-pairing.html)
+- [Hydratation et électrolytes : ce que la sueur perd vraiment, et quand une boisson sportive est utile](https://shengshui.com/fr/journal/sports-hydration-electrolytes.html)
+- [L’eau en cuisine : riz, soupe, pâte et ingrédients secs](https://shengshui.com/fr/journal/kitchen-water.html)
+- [Cartouches de filtre : comment choisir, quand remplacer, et comment diagnostiquer les odeurs de l’eau du robinet](https://shengshui.com/fr/journal/water-filter-maintenance.html)
+- [L’empreinte carbone de l’eau embouteillée : PET, verre, aluminium et eau locale](https://shengshui.com/fr/journal/bottled-water-carbon-footprint.html)
+- [Pourquoi les zones de protection des sources sont-elles réglementées ? Le droit et la surveillance derrière une bouteille](https://shengshui.com/fr/journal/source-protection-system.html)
+- [Avec quelle eau prendre un médicament ? Thé, café, lait, jus et interactions](https://shengshui.com/fr/journal/medication-water.html)
 
 ## Water Journal (Deutsch)
 
@@ -85,6 +121,15 @@
 - [Wasser über Nacht, wieder aufgekochtes und mehrfach gekochtes Wasser: Kann man es trinken?](https://shengshui.com/de/journal/overnight-reboiled-water.html)
 - [Welches Wasser für Säuglingsnahrung? Natrium, Fluor, Mineralstoffe und Abkochen](https://shengshui.com/de/journal/infant-formula-water.html)
 - [Warum ist teures Wasser teuer? Quelle, Verfahren, Verpackung und Markenaufschlag](https://shengshui.com/de/journal/why-expensive-water.html)
+- [Mikroplastik im Trinkwasser: Flasche, Leitungswasser und Glas – was sagt die Evidenz?](https://shengshui.com/de/journal/microplastics-drinking-water.html)
+- [China, EU, USA und WHO: Wie unterscheiden sich Trinkwassernormen?](https://shengshui.com/de/journal/water-standards-comparison.html)
+- [Wasser professionell verkosten: Temperatur, Glas, Mineralität und Speisenbegleitung](https://shengshui.com/de/journal/water-tasting-pairing.html)
+- [Hydration und Elektrolyte: Was Schweiß wirklich verliert – und wann ein Sportgetränk sinnvoll ist](https://shengshui.com/de/journal/sports-hydration-electrolytes.html)
+- [Wasser in der Küche: Reis, Suppe, Teig und Trockenzutaten](https://shengshui.com/de/journal/kitchen-water.html)
+- [Filterkartuschen: auswählen, wechseln – und Leitungswassergerüche richtig diagnostizieren](https://shengshui.com/de/journal/water-filter-maintenance.html)
+- [Der CO₂-Fußabdruck von Flaschenwasser: PET, Glas, Aluminium und lokales Wasser](https://shengshui.com/de/journal/bottled-water-carbon-footprint.html)
+- [Warum sind Wasserschutzgebiete eingeschränkt? Recht und Überwachung hinter einer Flasche](https://shengshui.com/de/journal/source-protection-system.html)
+- [Mit welchem Wasser Medikamente einnehmen? Tee, Kaffee, Milch, Saft und Wechselwirkungen](https://shengshui.com/de/journal/medication-water.html)
 
 ## Water Journal (日本語)
 
@@ -98,11 +143,20 @@
 - [前夜の水・沸かし直した水・何度も沸騰させた水は飲めるのか](https://shengshui.com/ja/journal/overnight-reboiled-water.html)
 - [乳児用調製粉乳にはどんな水？ナトリウム・フッ素・ミネラルと煮沸の境界](https://shengshui.com/ja/journal/infant-formula-water.html)
 - [高い水はなぜ高いのか：水源・工程・包装・ブランドプレミアムの分解](https://shengshui.com/ja/journal/why-expensive-water.html)
+- [飲料水のマイクロプラスチック：ボトル・水道水・ガラス瓶、証拠はどこまで進んだか](https://shengshui.com/ja/journal/microplastics-drinking-water.html)
+- [中国・EU・米国・WHO：飲料水の基準は何が違うのか](https://shengshui.com/ja/journal/water-standards-comparison.html)
+- [水をプロのように味わう：温度・グラス・ミネラル感・食事との組み合わせ](https://shengshui.com/ja/journal/water-tasting-pairing.html)
+- [運動時の水分補給と電解質：汗で何が失われるのか、スポーツドリンクはいつ必要か](https://shengshui.com/ja/journal/sports-hydration-electrolytes.html)
+- [キッチンの水：ご飯・スープ・生地・乾物は何で作る？](https://shengshui.com/ja/journal/kitchen-water.html)
+- [浄水器カートリッジの選び方・交換時期と、水道水の異臭の診断順序](https://shengshui.com/ja/journal/water-filter-maintenance.html)
+- [ボトル水の炭素排出：PET・ガラス・アルミ・地元の水](https://shengshui.com/ja/journal/bottled-water-carbon-footprint.html)
+- [水源保護区はなぜ立ち入りが制限されるのか：一本の水を支える法と監視](https://shengshui.com/ja/journal/source-protection-system.html)
+- [薬は何で飲む？お茶・コーヒー・牛乳・ジュースと薬の相互作用](https://shengshui.com/ja/journal/medication-water.html)
 
 ## 语言说明
 
 - 前三篇文章目前提供中文与英文版本；西、法、德、日版本会按批次补齐。
-- 新增九篇文章已提供中文、英文、西班牙文、法文、德文、日文版本。
+- 新增十八篇文章已提供中文、英文、西班牙文、法文、德文、日文版本。
 
 ## 合作与联系
 

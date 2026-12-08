@@ -5,7 +5,7 @@
 
 module.exports = {
     slug: 'home-water-treatment',
-    date: '2026-12-08',
+    date: '2026-11-27',
     hero: '/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {

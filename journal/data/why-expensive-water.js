@@ -5,7 +5,7 @@
 
 module.exports = {
     slug: 'why-expensive-water',
-    date: '2026-12-08',
+    date: '2026-11-29',
     hero: '/resource/images/water/photo-1497436072909-60f360e1d4b1.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {

@@ -5,6 +5,15 @@
 const languages = require('./languages');
 const legacy = require('./legacy');
 const articles = [
+    require('./medication-water'),
+    require('./bottled-water-carbon-footprint'),
+    require('./source-protection-system'),
+    require('./sports-hydration-electrolytes'),
+    require('./kitchen-water'),
+    require('./water-filter-maintenance'),
+    require('./microplastics-drinking-water'),
+    require('./water-standards-comparison'),
+    require('./water-tasting-pairing'),
     require('./overnight-reboiled-water'),
     require('./infant-formula-water'),
     require('./why-expensive-water'),

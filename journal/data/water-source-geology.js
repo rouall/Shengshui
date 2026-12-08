@@ -5,7 +5,7 @@
 
 module.exports = {
     slug: 'water-source-geology',
-    date: '2026-06-03',
+    date: '2026-11-26',
     hero: '/resource/images/ice/photo-1459666644539-a9755287d6b0.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {

@@ -82,7 +82,7 @@ const UI = {
         hubIntro: '水是日常之物，但货架上的说法常常互相矛盾。这个专栏只做一件事：用国家标准、公开水质数据和食品科学，把“矿泉水、天然水、纯净水”“TDS、硬度、pH”“气泡水”这些概念拆开讲清楚。不神化，也不贬低，让你在付钱之前知道自己在买什么。',
         hubNote: '<strong>编辑原则：</strong>优先引用现行国家标准（GB 8537-2018、GB 19298-2014、GB 5749-2022）与 WHO、FDA、欧盟等公开资料；区分“标准要求”“行业惯例”与“个人感受”；不写疾病治疗承诺，不把营销概念当成科学结论。每篇文章末尾附参考资料，方便核查。',
         whereStart: '从哪一篇开始？',
-        whereStartText: '如果你只想快速做购买决定，先读《矿泉水、天然水、纯净水的区别》；如果你已经有一瓶水在手，想看懂背面的数字，直接读《读懂水质标签》；如果你在餐厅或超市挑气泡水，从《气泡水的科学》开始。后面的九篇分别讲水源地地质、矿物质吸收、灌装包装、泡茶与冲咖啡的水、水概念拆解、家庭净水、隔夜水与千滚水、婴儿冲调、贵的水贵在哪。',
+        whereStartText: '如果你只想快速做购买决定，先读《矿泉水、天然水、纯净水的区别》；如果你已经有一瓶水在手，想看懂背面的数字，直接读《读懂水质标签》；如果你在餐厅或超市挑气泡水，从《气泡水的科学》开始。后面的十八篇分别讲水源地地质、矿物质吸收、灌装包装、泡茶与冲咖啡、水概念拆解、家庭净水、隔夜水与千滚水、婴儿冲调、贵的水贵在哪、微塑料、四地标准对比、专业品水与配餐、运动补水、厨房用水、滤芯维护与自来水诊断、瓶装水碳足迹、水源保护区制度、服药用水。',
         selection: '从知识到选择',
         selectionText: '看懂标签之后，可以用选水指南按场景找到适合自己的水型：日常饮用、佐餐气泡水、泡茶与冲咖啡用水。页面不挂商品链接，也不做付费排名。',
         disclaimer: '本文基于公开的国家标准、行业指南与科研资料整理，用于食品科学科普，不构成医疗、营养或诊疗建议。特殊人群（婴幼儿、孕妇、肾病患者、高血压患者等）请遵医嘱。标准数值以正式发布文本为准。',
@@ -120,7 +120,7 @@ const UI = {
         hubIntro: 'Water is an everyday thing, yet the claims on the shelf often contradict one another. This journal does one thing: uses national standards, public water-quality data and food science to explain what “mineral water,” “natural water,” “purified water,” TDS, hardness, pH and “sparkling water” actually mean. No mystification, no dismissal—just enough clarity to know what you are paying for.',
         hubNote: '<strong>Editorial policy:</strong> we prioritize current national standards (GB 8537-2018, GB 19298-2014, GB 5749-2022) and public references from WHO, FDA and the EU; we distinguish “standard requirements,” “industry practice” and “personal perception”; we do not make medical claims or present marketing concepts as science. References are listed at the end of every article.',
         whereStart: 'Where to start',
-        whereStartText: 'If you want a quick buying decision, start with “Mineral, Natural, Purified.” If you already have a bottle in hand and want to understand the numbers, go straight to “How to Read a Water Label.” If you are choosing sparkling water for a restaurant or a grocery run, start with “The Science of Sparkling Water.” The nine further articles cover source geology, mineral absorption, filling and packaging, brewing water for tea and coffee, water claims, home water treatment, overnight and reboiled water, infant formula water, and why expensive water costs more.',
+        whereStartText: 'If you want a quick buying decision, start with “Mineral, Natural, Purified.” If you already have a bottle in hand and want to understand the numbers, go straight to “How to Read a Water Label.” If you are choosing sparkling water for a restaurant or a grocery run, start with “The Science of Sparkling Water.” The eighteen further articles cover source geology, mineral absorption, filling and packaging, brewing water for tea and coffee, water claims, home water treatment, overnight and reboiled water, infant formula water, why expensive water costs more, microplastics, standards comparison, professional tasting and pairing, sports hydration, kitchen water, filter maintenance and tap-water diagnosis, bottled water carbon footprint, source protection systems, and medication water.',
         selection: 'From knowledge to choice',
         selectionText: 'Once the label makes sense, use the water guide to find the style that fits your occasion: everyday drinking, table sparkling water, and water for tea or coffee. The page carries no product links and no paid rankings.',
         disclaimer: 'This article is based on public national standards, industry guidance and scientific literature. It is intended for food-science education and is not medical, nutritional or diagnostic advice. Special groups (infants, pregnant women, patients with kidney disease or hypertension) should follow medical advice. Official standard texts prevail over this summary.',
@@ -128,7 +128,7 @@ const UI = {
         latest: 'New',
         readTime: 'Read time',
         hubAll: 'All articles',
-        moreLanguagesNote: 'The first three articles are available in Chinese and English; the nine newer articles are available in all six languages.',
+        moreLanguagesNote: 'The first three articles are available in Chinese and English; the eighteen newer articles are available in all six languages.',
         copyright: 'Copyright ©2027 Shengshui All Rights Reserved.'
     },
     es: {
@@ -158,7 +158,7 @@ const UI = {
         hubIntro: 'El agua es cotidiana, pero las afirmaciones del estante se contradicen. Este diario hace una cosa: explicar con normas nacionales, datos públicos y ciencia de los alimentos qué significan «agua mineral», «agua natural», «agua purificada», TDS, dureza, pH y «agua con gas». Sin mistificar ni despreciar; solo claridad para saber qué se paga.',
         hubNote: '<strong>Política editorial:</strong> priorizamos las normas nacionales vigentes (GB 8537-2018, GB 19298-2014, GB 5749-2022) y referencias públicas de la OMS, la FDA y la UE; distinguimos «requisito normativo», «práctica del sector» y «percepción personal»; no hacemos afirmaciones médicas ni presentamos conceptos de marketing como ciencia. Cada artículo incluye referencias.',
         whereStart: '¿Por dónde empezar?',
-        whereStartText: 'Si quiere una decisión rápida, empiece por «Agua para té y café» o «El agua en casa». Si le interesan los conceptos, lea «Agua de clúster pequeño...»; si quiere entender el origen, empiece por «La geología de un manantial». Los nueve artículos disponibles tratan geología, minerales, envasado, agua de infusión, afirmaciones, tratamiento doméstico, agua de un día para otro, fórmula infantil y por qué el agua cara es cara.',
+        whereStartText: 'Si quiere una decisión rápida, empiece por «Agua para té y café» o «El agua en casa». Si le interesan los conceptos, lea «Agua de clúster pequeño...»; si quiere entender el origen, empiece por «La geología de un manantial». Los dieciocho artículos disponibles tratan geología, minerales, envasado, agua de infusión, afirmaciones, tratamiento doméstico, agua de un día para otro, fórmula infantil, precio del agua, microplásticos, comparación de normas, cata y maridaje, hidratación deportiva, agua de cocina, mantenimiento de filtros y diagnóstico del agua del grifo, huella de carbono del agua embotellada, protección de fuentes y agua para medicamentos.',
         selection: 'Del conocimiento a la elección',
         selectionText: 'Cuando la etiqueta tenga sentido, use la guía para encontrar el estilo de agua que encaja con su ocasión: consumo diario, agua con gas para la mesa y agua para té o café. La página no incluye enlaces de productos ni rankings pagados.',
         disclaimer: 'Este artículo se basa en normas nacionales, guías del sector y literatura científica públicas. Tiene fines educativos sobre ciencia de los alimentos y no constituye consejo médico, nutricional ni diagnóstico. Los grupos especiales (lactantes, embarazadas, pacientes renales o hipertensos) deben seguir el consejo médico. El texto oficial de las normas prevalece.',
@@ -166,7 +166,7 @@ const UI = {
         latest: 'Nuevo',
         readTime: 'Tiempo de lectura',
         hubAll: 'Todos los artículos',
-        moreLanguagesNote: 'Los tres primeros artículos están disponibles en chino e inglés; los nueve artículos nuevos están disponibles en los seis idiomas.',
+        moreLanguagesNote: 'Los tres primeros artículos están disponibles en chino e inglés; los dieciocho artículos nuevos están disponibles en los seis idiomas.',
         copyright: 'Copyright ©2027 Shengshui All Rights Reserved.'
     },
     fr: {
@@ -196,7 +196,7 @@ const UI = {
         hubIntro: 'L’eau est un objet du quotidien, mais les affirmations en rayon se contredisent. Ce journal fait une chose : expliquer avec les normes nationales, des données publiques et la science des aliments ce que signifient « eau minérale », « eau naturelle », « eau purifiée », TDS, dureté, pH et « eau pétillante ». Sans mythifier ni dénigrer ; juste assez de clarté pour savoir ce que l’on paie.',
         hubNote: '<strong>Politique éditoriale :</strong> nous privilégions les normes nationales en vigueur (GB 8537-2018, GB 19298-2014, GB 5749-2022) et les références publiques de l’OMS, de la FDA et de l’UE ; nous distinguons « exigence normative », « pratique du secteur » et « perception personnelle » ; nous ne faisons pas d’allégations médicales et ne présentons pas des concepts marketing comme de la science. Chaque article cite ses références.',
         whereStart: 'Par où commencer ?',
-        whereStartText: 'Pour une décision rapide, commencez par « L’eau pour le thé et le café » ou « L’eau à la maison ». Pour les concepts, lisez « Eau à petits clusters… » ; pour l’origine, commencez par « La géologie d’une source ». Les neuf articles disponibles traitent géologie, minéraux, conditionnement, eau d’infusion, allégations, traitement domestique, eau de la veille, préparation infantile et prix de l’eau.',
+        whereStartText: 'Pour une décision rapide, commencez par « L’eau pour le thé et le café » ou « L’eau à la maison ». Pour les concepts, lisez « Eau à petits clusters… » ; pour l’origine, commencez par « La géologie d’une source ». Les dix-huit articles disponibles traitent géologie, minéraux, conditionnement, eau d’infusion, allégations, traitement domestique, eau de la veille, préparation infantile, prix de l’eau, microplastiques, comparaison des normes, dégustation/accords, hydratation sportive, eau de cuisine, entretien des filtres/diagnostic de l’eau du robinet, empreinte carbone de l’eau embouteillée, protection des sources et eau pour médicaments.',
         selection: 'Du savoir au choix',
         selectionText: 'Une fois l’étiquette comprise, utilisez le guide pour trouver le style d’eau adapté à votre occasion : eau du quotidien, eau pétillante à table et eau pour le thé ou le café. La page ne contient ni liens produits ni classements payants.',
         disclaimer: 'Cet article s’appuie sur des normes nationales, des guides sectoriels et la littérature scientifique publics. Il a une finalité éducative en science des aliments et ne constitue pas un conseil médical, nutritionnel ou diagnostique. Les groupes particuliers (nourrissons, femmes enceintes, patients rénaux ou hypertendus) doivent suivre l’avis médical. Le texte officiel des normes prévaut.',
@@ -204,7 +204,7 @@ const UI = {
         latest: 'Nouveau',
         readTime: 'Temps de lecture',
         hubAll: 'Tous les articles',
-        moreLanguagesNote: 'Les trois premiers articles sont disponibles en chinois et en anglais ; les neuf nouveaux articles sont disponibles dans les six langues.',
+        moreLanguagesNote: 'Les trois premiers articles sont disponibles en chinois et en anglais ; les dix-huit nouveaux articles sont disponibles dans les six langues.',
         copyright: 'Copyright ©2027 Shengshui All Rights Reserved.'
     },
     de: {
@@ -234,7 +234,7 @@ const UI = {
         hubIntro: 'Wasser ist alltäglich, doch die Aussagen im Regal widersprechen sich. Dieses Journal tut eines: Mit nationalen Normen, öffentlichen Wasserqualitätsdaten und Lebensmittelwissenschaft erklären, was „Mineralwasser“, „natürliches Wasser“, „gereinigtes Wasser“, TDS, Härte, pH und „Sprudelwasser“ bedeuten. Ohne Mystifizierung, ohne Abwertung – nur genug Klarheit, um zu wissen, wofür man zahlt.',
         hubNote: '<strong>Redaktionelle Leitlinie:</strong> Wir priorisieren aktuelle nationale Normen (GB 8537-2018, GB 19298-2014, GB 5749-2022) und öffentliche Referenzen von WHO, FDA und EU; wir unterscheiden „Normanforderung“, „Branchenpraxis“ und „persönliche Wahrnehmung“; wir machen keine medizinischen Aussagen und stellen Marketingkonzepte nicht als Wissenschaft dar. Jeder Artikel nennt seine Quellen.',
         whereStart: 'Wo anfangen?',
-        whereStartText: 'Für eine schnelle Entscheidung beginnen Sie mit „Wasser für Tee und Kaffee“ oder „Wasser zu Hause“. Für Konzepte lesen Sie „Kleinstcluster-Wasser …“; für die Herkunft beginnen Sie mit „Die Geologie einer Wasserquelle“. Die neun verfügbaren Artikel behandeln Geologie, Mineralstoffe, Verpackung, Aufgusswasser, Aussagen, Wasseraufbereitung zu Hause, Wasser über Nacht, Säuglingsnahrung und Wasserpreise.',
+        whereStartText: 'Für eine schnelle Entscheidung beginnen Sie mit „Wasser für Tee und Kaffee“ oder „Wasser zu Hause“. Für Konzepte lesen Sie „Kleinstcluster-Wasser …“; für die Herkunft beginnen Sie mit „Die Geologie einer Wasserquelle“. Die achtzehn verfügbaren Artikel behandeln Geologie, Mineralstoffe, Verpackung, Aufgusswasser, Aussagen, Wasseraufbereitung zu Hause, Wasser über Nacht, Säuglingsnahrung, Wasserpreise, Mikroplastik, Normenvergleich, Verkostung und Speisenbegleitung, Sport-Hydration, Küchenwasser, Filterwartung und Leitungswasser-Diagnose, CO₂-Fußabdruck von Flaschenwasser, Quellenschutz und Wasser für Medikamente.',
         selection: 'Vom Wissen zur Wahl',
         selectionText: 'Wenn das Etikett klar ist, finden Sie mit dem Wasserratgeber den passenden Wasserstil: Alltag, Sprudelwasser am Tisch und Wasser für Tee oder Kaffee. Die Seite enthält keine Produktlinks und keine bezahlten Rankings.',
         disclaimer: 'Dieser Artikel basiert auf öffentlichen nationalen Normen, Branchenleitlinien und wissenschaftlicher Literatur. Er dient der lebensmittelwissenschaftlichen Bildung und ist keine medizinische, ernährungsbezogene oder diagnostische Beratung. Besondere Gruppen (Säuglinge, Schwangere, Nieren- oder Bluthochdruckpatienten) sollten ärztlichen Rat befolgen. Der offizielle Normtext ist maßgeblich.',
@@ -242,7 +242,7 @@ const UI = {
         latest: 'Neu',
         readTime: 'Lesezeit',
         hubAll: 'Alle Artikel',
-        moreLanguagesNote: 'Die ersten drei Artikel sind auf Chinesisch und Englisch verfügbar; die neun neueren Artikel sind in allen sechs Sprachen verfügbar.',
+        moreLanguagesNote: 'Die ersten drei Artikel sind auf Chinesisch und Englisch verfügbar; die achtzehn neueren Artikel sind in allen sechs Sprachen verfügbar.',
         copyright: 'Copyright ©2027 Shengshui All Rights Reserved.'
     },
     ja: {
@@ -272,7 +272,7 @@ const UI = {
         hubIntro: '水は日常のものですが、棚に並ぶ説明はしばしば矛盾しています。このコラムは一つだけことをします。国家基準、公開されている水質データ、食品科学を使って、「ミネラルウォーター」「天然水」「純水」「TDS」「硬度」「pH」「炭酸水」といった概念を分解して説明します。神格化もせず、否定もしません。お金を払う前に、何を買うのかを知るための明確さです。',
         hubNote: '<strong>編集方針：</strong>現行の国家基準（GB 8537-2018、GB 19298-2014、GB 5749-2022）とWHO・FDA・EUの公開資料を優先します。「基準の要求」「業界慣行」「個人の感覚」を区別し、疾病治療の約束や、マーケティング概念を科学結論として扱うことはしません。各記事の末尾に参考文献を掲載します。',
         whereStart: 'どこから読む？',
-        whereStartText: '購入判断を急ぐなら「お茶とコーヒーの水」か「家庭の水の選び方」から。概念を知りたいなら「小分子水・酸素水・氷河水・水素水」、水源を知りたいなら「水源地の地質学」から。現在9本の記事で、地質、ミネラル、包装、抽出用水、表示の検証、家庭の水処理、前夜の水、乳児用調製粉乳、水の価格を扱っています。',
+        whereStartText: '購入判断を急ぐなら「お茶とコーヒーの水」か「家庭の水の選び方」から。概念を知りたいなら「小分子水・酸素水・氷河水・水素水」、水源を知りたいなら「水源地の地質学」から。現在18本の記事で、地質、ミネラル、包装、抽出用水、表示の検証、家庭の水処理、前夜の水、乳児用調製粉乳、水の価格、マイクロプラスチック、基準比較、テイスティングと食事の組み合わせ、運動時の水分補給、キッチンの水、フィルター管理と水道水の診断、ボトル水の炭素排出、水源保護制度、薬を飲むときの水を扱っています。',
         selection: '知識から選択へ',
         selectionText: 'ラベルが読めたら、水選びガイドでシーンに合う水のタイプを見つけましょう。日常水、食卓の炭酸水、お茶やコーヒー用の水。商品リンクや有料ランキングはありません。',
         disclaimer: '本記事は公開されている国家基準、業界ガイド、科学文献に基づく食品科学の解説であり、医療・栄養・診断上の助言ではありません。乳幼児、妊婦、腎臓病や高血圧のある方は医師の指示に従ってください。基準の数値は正式な本文によります。',
@@ -280,7 +280,7 @@ const UI = {
         latest: '新着',
         readTime: '読了時間',
         hubAll: 'すべての記事',
-        moreLanguagesNote: '最初の3記事は中国語と英語で提供しています。新しい9記事は6言語すべてで読めます。',
+        moreLanguagesNote: '最初の3記事は中国語と英語で提供しています。新しい18記事は6言語すべてで読めます。',
         copyright: 'Copyright ©2027 Shengshui All Rights Reserved.'
     }
 };
@@ -745,7 +745,6 @@ function hubItems(lang) {
         if (!article.available.includes(lang.code)) return;
         items.push({
             href: articlePath(lang, article.slug),
-            hero: article.hero,
             title: article.title[lang.code],
             description: article.description[lang.code],
             category: article.category[lang.code],
@@ -759,7 +758,6 @@ function hubItems(lang) {
         if (!article.available.includes(lang.code)) return;
         items.push({
             href: legacyPath(lang, article.slug),
-            hero: article.hero,
             title: article.title[lang.code],
             description: article.description[lang.code],
             category: article.category[lang.code],
@@ -807,19 +805,23 @@ function renderHub(lang) {
 
             <div class="hub-note">${ui.hubNote}</div>
 
-            <section class="hub-grid" aria-label="${esc(ui.hubAll)}">
-                ${items.map((item) => `<a class="hub-card" href="${item.href}">
-                    <img src="${item.hero}" alt="${esc(item.title)}" loading="lazy">
-                    <div class="hub-card-body">
-                        <div class="card-kicker">${esc(item.category)} · ${esc(item.reading)}${item.isNew ? ' · ' + esc(ui.latest) : ''}</div>
-                        <h2>${esc(item.title)}</h2>
-                        <p>${esc(item.description)}</p>
-                        <div class="hub-card-meta">
-                            <span>${esc(ui.read)}</span>
-                            <span>${item.date}</span>
-                        </div>
-                    </div>
-                </a>`).join('\n                ')}
+            <section aria-label="${esc(ui.hubAll)}">
+                <ol class="hub-list">
+                    ${items.map((item, index) => `<li class="hub-item">
+                        <a class="hub-card" href="${item.href}">
+                            <span class="hub-item-index" aria-hidden="true">${String(index + 1).padStart(2, '0')}</span>
+                            <div class="hub-card-body">
+                                <div class="card-kicker">${esc(item.category)} · ${esc(item.reading)}${item.isNew ? ' · ' + esc(ui.latest) : ''}</div>
+                                <h2>${esc(item.title)}</h2>
+                                <p>${esc(item.description)}</p>
+                            </div>
+                            <div class="hub-card-meta">
+                                <span class="hub-date">${item.date}</span>
+                                <span class="hub-read">${esc(ui.read)} <span aria-hidden="true">→</span></span>
+                            </div>
+                        </a>
+                    </li>`).join('\n                    ')}
+                </ol>
             </section>
 
             ${lang.code !== 'zh' && lang.code !== 'en' ? `<p class="hub-subtext">${esc(ui.moreLanguagesNote)}</p>` : ''}
@@ -835,15 +837,6 @@ function renderHub(lang) {
                     <a href="/products.html">${esc(ui.viewProducts)} →</a>
                 </div>
                 <p class="hub-subtext">${esc(ui.selectionText)}</p>
-                <a class="card" href="/products.html" style="max-width:420px;">
-                    <img src="/resource/images/water/photo-1615529328331-f8917597711f.avif" alt="${esc(ui.productTitle)}" loading="lazy">
-                    <div class="card-body">
-                        <div class="card-kicker">${esc(ui.productKicker)}</div>
-                        <h3>${esc(ui.productTitle)}</h3>
-                        <p>${esc(ui.productText)}</p>
-                        <div class="card-meta">${esc(ui.viewProducts)}</div>
-                    </div>
-                </a>
             </section>
         </div>
     </main>

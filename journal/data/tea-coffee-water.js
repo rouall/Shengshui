@@ -5,7 +5,7 @@
 
 module.exports = {
     slug: 'tea-coffee-water',
-    date: '2026-12-08',
+    date: '2026-11-28',
     hero: '/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {

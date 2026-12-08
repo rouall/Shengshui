@@ -5,7 +5,7 @@
 
 module.exports = {
     slug: 'water-marketing-myths',
-    date: '2026-12-08',
+    date: '2026-11-28',
     hero: '/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {

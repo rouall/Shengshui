@@ -35,6 +35,86 @@ function latestDateFor(langCode) {
     return dates[dates.length - 1];
 }
 
+// ---------- RSS 订阅 ----------
+
+const FEED_TITLE = {
+    zh: 'SHENGSHUI 水知识专栏',
+    en: 'SHENGSHUI Water Journal',
+    es: 'SHENGSHUI · Artículos sobre el agua',
+    fr: 'SHENGSHUI · Articles sur l’eau',
+    de: 'SHENGSHUI · Wasserwissen',
+    ja: 'SHENGSHUI 水の知識'
+};
+
+const MONTHS_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const DAYS_SHORT = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+function feedTitle(lang) {
+    return FEED_TITLE[lang.code] || FEED_TITLE.en;
+}
+
+function feedPath(lang) {
+    return lang.code === 'zh' ? '/feed.xml' : `/${lang.code}/feed.xml`;
+}
+
+function xmlEsc(value) {
+    return String(value)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&apos;');
+}
+
+// RSS 2.0 要求 RFC 822 时间格式
+function rfc822(dateStr) {
+    const [y, m, d] = dateStr.split('-').map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d));
+    return `${DAYS_SHORT[dt.getUTCDay()]}, ${String(d).padStart(2, '0')} ${MONTHS_SHORT[m - 1]} ${y} 00:00:00 +0000`;
+}
+
+function writeFeeds() {
+    languages.forEach((lang) => {
+        const ui = UI[lang.code];
+        const items = articles
+            .concat(legacy)
+            .filter((a) => a.available.includes(lang.code))
+            .map((a) => ({
+                url: SITE + (articles.includes(a) ? articlePath(lang, a.slug) : legacyPath(lang, a.slug)),
+                title: a.title[lang.code],
+                description: a.description[lang.code],
+                category: a.category[lang.code],
+                date: a.date
+            }))
+            .sort((a, b) => b.date.localeCompare(a.date));
+
+        const entries = items.map((item) => `    <item>
+      <title>${xmlEsc(item.title)}</title>
+      <link>${xmlEsc(item.url)}</link>
+      <guid isPermaLink="true">${xmlEsc(item.url)}</guid>
+      <pubDate>${rfc822(item.date)}</pubDate>
+      <category>${xmlEsc(item.category)}</category>
+      <description>${xmlEsc(item.description)}</description>
+    </item>`).join('\n');
+
+        const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>${xmlEsc(feedTitle(lang))}</title>
+    <link>${SITE}${lang.hubPath}</link>
+    <description>${xmlEsc(ui.hubDescription)}</description>
+    <language>${lang.htmlLang}</language>
+    <lastBuildDate>${rfc822(items[0] ? items[0].date : STATIC_LASTMOD)}</lastBuildDate>
+    <atom:link href="${SITE}${feedPath(lang)}" rel="self" type="application/rss+xml"/>
+${entries}
+  </channel>
+</rss>
+`;
+        writeFile(feedPath(lang), xml);
+        console.log(`wrote ${feedPath(lang)} (${items.length} items)`);
+    });
+}
+
 const MONTHS = {
     en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
     es: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
@@ -390,6 +470,7 @@ function head(options) {
     <meta name="description" content="${esc(description)}">
     <meta name="keywords" content="${esc(keywords)}">
     <link rel="canonical" href="${canonical}">
+    <link rel="alternate" type="application/rss+xml" title="${esc(feedTitle(lang))}" href="${feedPath(lang)}">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#07090a">
 
@@ -977,3 +1058,4 @@ ${urls.join('\n')}
 }
 
 writeSitemap();
+writeFeeds();

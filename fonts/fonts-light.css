@@ -1,0 +1,11 @@
+/* 首页专用：Noto Sans SC Light（300）
+ * 仅首页副标题与首页文案使用该字重，
+ * 文章页与文章中心不加载，可省约 285KB。 */
+
+@font-face {
+  font-family: 'Noto Sans SC';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('./subset/NotoSansSC-Light.woff2') format('woff2');
+}

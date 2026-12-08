@@ -68,6 +68,7 @@
     <script src="./journal-nav.js" defer></script>
     <link href="./i18n.css" rel="stylesheet">
     <link href="./fonts/fonts.css" rel="stylesheet">
+    <link href="./fonts/fonts-light.css" rel="stylesheet">
     <link href="./home-utilities.css" rel="stylesheet">
     <link href="./home-journal.css" rel="stylesheet">
     <link rel="icon" type="image/png" href="./favicon.png">
@@ -151,6 +152,28 @@ var _hmt = _hmt || [];
         #video-star {
             opacity: 0; z-index: 5;
             animation: star-twinkle 30s ease-in-out infinite;
+        }
+
+        /* 只有当前可见的背景层跑动画，隐藏层暂停，减少无谓的合成与耗电 */
+        #video-dew,
+        #video-ice,
+        #video-water,
+        #video-star {
+            animation-play-state: paused;
+        }
+
+        body.dew-mode #video-dew,
+        body.ice-mode #video-ice,
+        body.water-mode #video-water,
+        body.star-mode #video-star {
+            animation-play-state: running;
+        }
+
+        body.dew-mode #video-desert,
+        body.ice-mode #video-desert,
+        body.water-mode #video-desert,
+        body.star-mode #video-desert {
+            animation-play-state: paused;
         }
         
         /* 背景动画 - 高清晰动态效果 */

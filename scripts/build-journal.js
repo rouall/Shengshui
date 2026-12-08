@@ -18,10 +18,22 @@
 const fs = require('fs');
 const path = require('path');
 const { languages, legacy, articles } = require('../journal/data');
+const { shareBar } = require('./share');
 
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://shengshui.com';
-const BUILD_DATE = '2026-12-08';
+// 手工页面（首页、选水指南）不随文章发布变化，改动时手动更新此日期
+const STATIC_LASTMOD = '2026-12-09';
+
+// 某个语种下最近一篇内容的日期，用于生成中心页与首页的 lastmod
+function latestDateFor(langCode) {
+    const dates = articles
+        .filter((a) => a.available.includes(langCode))
+        .map((a) => a.date)
+        .concat(legacy.filter((a) => a.available.includes(langCode)).map((a) => a.date))
+        .sort();
+    return dates[dates.length - 1];
+}
 
 const MONTHS = {
     en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
@@ -89,6 +101,8 @@ const UI = {
         langLabel: '语言',
         latest: '最新',
         readTime: '阅读时间',
+        share: '分享这篇文章',
+        shareFoot: '觉得有用？分享给需要的人',
         hubAll: '全部文章',
         moreLanguagesNote: '前三篇文章目前提供中文 / English；西、法、德、日版本会按批次补齐。',
         copyright: 'Copyright ©2027 Shengshui All Rights Reserved.'
@@ -127,6 +141,8 @@ const UI = {
         langLabel: 'Language',
         latest: 'New',
         readTime: 'Read time',
+        share: 'Share this article',
+        shareFoot: 'Found this useful? Share it with someone who needs it',
         hubAll: 'All articles',
         moreLanguagesNote: 'The first three articles are available in Chinese and English; the eighteen newer articles are available in all six languages.',
         copyright: 'Copyright ©2027 Shengshui All Rights Reserved.'
@@ -165,6 +181,8 @@ const UI = {
         langLabel: 'Idioma',
         latest: 'Nuevo',
         readTime: 'Tiempo de lectura',
+        share: 'Compartir este artículo',
+        shareFoot: '¿Te ha resultado útil? Compártelo con quien lo necesite',
         hubAll: 'Todos los artículos',
         moreLanguagesNote: 'Los tres primeros artículos están disponibles en chino e inglés; los dieciocho artículos nuevos están disponibles en los seis idiomas.',
         copyright: 'Copyright ©2027 Shengshui All Rights Reserved.'
@@ -203,6 +221,8 @@ const UI = {
         langLabel: 'Langue',
         latest: 'Nouveau',
         readTime: 'Temps de lecture',
+        share: 'Partager cet article',
+        shareFoot: 'Utile ? Partagez-le avec quelqu’un qui en a besoin',
         hubAll: 'Tous les articles',
         moreLanguagesNote: 'Les trois premiers articles sont disponibles en chinois et en anglais ; les dix-huit nouveaux articles sont disponibles dans les six langues.',
         copyright: 'Copyright ©2027 Shengshui All Rights Reserved.'
@@ -241,6 +261,8 @@ const UI = {
         langLabel: 'Sprache',
         latest: 'Neu',
         readTime: 'Lesezeit',
+        share: 'Diesen Artikel teilen',
+        shareFoot: 'Hilfreich? Teilen Sie diesen Artikel mit anderen',
         hubAll: 'Alle Artikel',
         moreLanguagesNote: 'Die ersten drei Artikel sind auf Chinesisch und Englisch verfügbar; die achtzehn neueren Artikel sind in allen sechs Sprachen verfügbar.',
         copyright: 'Copyright ©2027 Shengshui All Rights Reserved.'
@@ -279,6 +301,8 @@ const UI = {
         langLabel: '言語',
         latest: '新着',
         readTime: '読了時間',
+        share: 'この記事を共有',
+        shareFoot: '役に立ったら、必要な人にシェアしてください',
         hubAll: 'すべての記事',
         moreLanguagesNote: '最初の3記事は中国語と英語で提供しています。新しい18記事は6言語すべてで読めます。',
         copyright: 'Copyright ©2027 Shengshui All Rights Reserved.'
@@ -350,9 +374,13 @@ function head(options) {
         hreflang,
         schema,
         ogType,
-        published
+        published,
+        shareImage,
+        shareImageAlt
     } = options;
     const locale = OG_LOCALE[lang.code] || 'en_US';
+    // 社交平台普遍不解析 AVIF，因此分享图只接受显式提供的位图，未提供时回退品牌图
+    const ogImage = shareImage ? SITE + shareImage : SITE + '/og-image.jpg';
     return `<!DOCTYPE html>
 <html lang="${lang.htmlLang}" dir="${lang.dir}">
 <head>
@@ -372,16 +400,18 @@ ${hreflang}
     <meta property="og:url" content="${canonical}">
     <meta property="og:title" content="${esc(title)}">
     <meta property="og:description" content="${esc(description)}">
-    <meta property="og:image" content="${SITE}/og-image.jpg">
+    <meta property="og:image" content="${ogImage}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="${esc(shareImageAlt || title)}">
     <meta property="og:locale" content="${locale}">
 ${published ? `    <meta property="article:published_time" content="${published}">\n    <meta property="article:modified_time" content="${published}">` : ''}
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${esc(title)}">
     <meta name="twitter:description" content="${esc(description)}">
-    <meta name="twitter:image" content="${SITE}/og-image.jpg">
+    <meta name="twitter:image" content="${ogImage}">
+    <meta name="twitter:image:alt" content="${esc(shareImageAlt || title)}">
 
     <script type="application/ld+json">
 ${JSON.stringify(schema, null, 2)}
@@ -469,7 +499,7 @@ function articleSchema(article, lang, ui, urlPath) {
                     url: SITE + '/'
                 },
                 publisher: org,
-                image: [SITE + '/og-image.jpg'],
+                image: [SITE + (article.shareImage || '/og-image.jpg')],
                 mainEntityOfPage: {
                     '@type': 'WebPage',
                     '@id': url
@@ -676,7 +706,9 @@ function renderArticle(article, lang) {
         hreflang: hreflangLinks(langLinks, articlePath(langByCode('zh'), article.slug)),
         schema,
         ogType: 'article',
-        published: article.date
+        published: article.date,
+        shareImage: article.shareImage,
+        shareImageAlt: article.title[lang.code]
     })}
 <body>
     <a class="skip" href="#main">${esc(ui.skip)}</a>
@@ -701,6 +733,13 @@ function renderArticle(article, lang) {
                     <span>${esc(formatDate(article.date, lang.code))}</span>
                     <span>${esc(article.reading[lang.code])}</span>
                 </div>
+${shareBar({
+    url: canonical,
+    title: article.title[lang.code],
+    lang: lang.code,
+    label: ui.share,
+    indent: '                '
+})}
             </header>
 
             <figure class="hero-fig">
@@ -726,6 +765,15 @@ function renderArticle(article, lang) {
 
                 ${renderToc(article, lang, ui)}
             </div>
+
+${shareBar({
+    url: canonical,
+    title: article.title[lang.code],
+    lang: lang.code,
+    label: ui.shareFoot,
+    indent: '            ',
+    extraClass: 'share-foot'
+})}
 
             ${renderRelated(article, lang, ui)}
         </div>
@@ -870,7 +918,7 @@ function sitemapUrl(entry) {
         : '';
     return `  <url>
     <loc>${SITE}${entry.loc}</loc>
-    <lastmod>${entry.lastmod || BUILD_DATE}</lastmod>
+    <lastmod>${entry.lastmod || STATIC_LASTMOD}</lastmod>
     <changefreq>${entry.changefreq}</changefreq>
     <priority>${entry.priority}</priority>${altRows}
   </url>`;
@@ -879,13 +927,14 @@ function sitemapUrl(entry) {
 function writeSitemap() {
     const urls = [];
 
-    urls.push(sitemapUrl({ loc: '/', changefreq: 'weekly', priority: '1.0' }));
-    urls.push(sitemapUrl({ loc: '/products.html', changefreq: 'weekly', priority: '0.8' }));
+    urls.push(sitemapUrl({ loc: '/', lastmod: latestDateFor('zh'), changefreq: 'weekly', priority: '1.0' }));
+    urls.push(sitemapUrl({ loc: '/products.html', lastmod: STATIC_LASTMOD, changefreq: 'weekly', priority: '0.8' }));
 
     const hubAlternates = languages.map((l) => ({ htmlLang: l.htmlLang, loc: l.hubPath }));
     languages.forEach((l) => {
         urls.push(sitemapUrl({
             loc: l.hubPath,
+            lastmod: latestDateFor(l.code),
             changefreq: 'weekly',
             priority: l.code === 'zh' ? '0.9' : l.code === 'en' ? '0.7' : '0.6',
             alternates: hubAlternates

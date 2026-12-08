@@ -19,14 +19,7 @@
 }
 
 /* Noto Sans SC 字体 - 中文字体 */
-@font-face {
-  font-family: 'Noto Sans SC';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url('./subset/NotoSansSC-Light.woff2') format('woff2');
-}
-
+/* 300 字重（Light）体积较大，仅首页用到，拆分到 fonts-light.css 按需加载 */
 @font-face {
   font-family: 'Noto Sans SC';
   font-style: normal;

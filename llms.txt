@@ -24,6 +24,12 @@
 - [水源地的地质学：水龄、含水层与补给区，如何决定一瓶水的性格](https://shengshui.com/journal/water-source-geology.html): 解释含水层、补给区、水龄与水源保护，说明“深层”“天然”“千年水龄”到底意味着什么。
 - [矿泉水里的矿物质，人体真的能吸收吗？](https://shengshui.com/journal/mineral-bioavailability.html): 计算一瓶水对钙、镁、硒的贡献，区分锶、偏硅酸等特征指标与健康功效，并说明钠、钾、氟的人群差异。
 - [从水源到瓶装：灌装工艺如何影响水质与风味](https://shengshui.com/journal/source-to-bottle.html): 从封闭取水、有限处理、洁净灌装到 PET/玻璃/铝罐包装，解释工艺如何影响水的稳定性与口感。
+- [泡茶与冲咖啡的水：TDS、硬度、碱度如何改变一杯的味道](https://shengshui.com/journal/tea-coffee-water.html): 解释水中的 TDS、总硬度、碱度和 pH 如何影响茶与咖啡的萃取、香气和口感，并给出六种饮品的用水起点。
+- [小分子水、富氧水、冰川水、水素水：哪些是科学，哪些是营销？](https://shengshui.com/journal/water-marketing-myths.html): 用可测量、机制合理、人体证据、监管认可四条标准，拆解小分子团水、富氧水、冰川水、水素水、弱碱性水等常见概念。
+- [家里的水怎么选：自来水、净水器、软水机与反渗透的边界](https://shengshui.com/journal/home-water-treatment.html): 解释活性炭、超滤、反渗透、软水机和 UV 分别解决什么问题，强调先检测再治理、按问题选设备。
+- [隔夜水、千滚水、反复烧开的水，到底能不能喝？](https://shengshui.com/journal/overnight-reboiled-water.html): 拆解亚硝酸盐、微生物、容器和存放条件，给出不同场景的判断表，不靠“千滚水致癌”的口号。
+- [婴儿冲奶粉用什么水？钠、氟、矿物质与煮沸的边界](https://shengshui.com/journal/infant-formula-water.html): 解释婴儿冲调不需要高矿化矿泉水，重点看钠、氟、微生物、煮沸和配方说明。
+- [贵的水贵在哪？水源、工艺、包装与品牌溢价的拆解](https://shengshui.com/journal/why-expensive-water.html): 拆解一瓶水的成本构成，解释贵不等于更适合、便宜不等于不安全。
 
 ## Water Journal (English)
 
@@ -34,6 +40,12 @@
 - [The Geology of a Water Source: Aquifers, Recharge Areas and Water Age](https://shengshui.com/en/journal/water-source-geology.html)
 - [Can Your Body Actually Absorb the Minerals in Mineral Water?](https://shengshui.com/en/journal/mineral-bioavailability.html)
 - [From Source to Bottle: How Filling and Packaging Shape Water Quality and Taste](https://shengshui.com/en/journal/source-to-bottle.html)
+- [Water for Tea and Coffee: How TDS, Hardness and Alkalinity Change the Cup](https://shengshui.com/en/journal/tea-coffee-water.html)
+- [Small-Cluster Water, Oxygenated Water, Glacier Water, Hydrogen Water: Science or Marketing?](https://shengshui.com/en/journal/water-marketing-myths.html)
+- [Water at Home: Tap, Filters, Softeners and Reverse Osmosis](https://shengshui.com/en/journal/home-water-treatment.html)
+- [Overnight Water, Reboiled Water and Repeatedly Boiled Water: Can You Drink Them?](https://shengshui.com/en/journal/overnight-reboiled-water.html)
+- [What Water Should You Use for Infant Formula? Sodium, Fluoride, Minerals and Boiling](https://shengshui.com/en/journal/infant-formula-water.html)
+- [Why Is Expensive Water Expensive? Source, Process, Packaging and Brand Premium](https://shengshui.com/en/journal/why-expensive-water.html)
 
 ## Water Journal (Español)
 
@@ -41,6 +53,12 @@
 - [La geología de un manantial: acuíferos, zonas de recarga y edad del agua](https://shengshui.com/es/journal/water-source-geology.html)
 - [¿El cuerpo absorbe realmente los minerales del agua mineral?](https://shengshui.com/es/journal/mineral-bioavailability.html)
 - [Del manantial a la botella: cómo el envasado influye en la calidad y el sabor del agua](https://shengshui.com/es/journal/source-to-bottle.html)
+- [Agua para té y café: cómo el TDS, la dureza y la alcalinidad cambian la taza](https://shengshui.com/es/journal/tea-coffee-water.html)
+- [Agua de clúster pequeño, agua oxigenada, agua de glaciar, agua de hidrógeno: ¿ciencia o marketing?](https://shengshui.com/es/journal/water-marketing-myths.html)
+- [El agua en casa: grifo, filtros, descalcificadores y ósmosis inversa](https://shengshui.com/es/journal/home-water-treatment.html)
+- [Agua de un día para otro, agua recalentada y agua hervida varias veces: ¿se puede beber?](https://shengshui.com/es/journal/overnight-reboiled-water.html)
+- [¿Qué agua usar para la fórmula infantil? Sodio, flúor, minerales y ebullición](https://shengshui.com/es/journal/infant-formula-water.html)
+- [¿Por qué es caro el agua cara? Origen, proceso, envase y prima de marca](https://shengshui.com/es/journal/why-expensive-water.html)
 
 ## Water Journal (Français)
 
@@ -48,6 +66,12 @@
 - [La géologie d’une source : aquifères, zones de recharge et âge de l’eau](https://shengshui.com/fr/journal/water-source-geology.html)
 - [Les minéraux de l’eau minérale sont-ils réellement absorbés ?](https://shengshui.com/fr/journal/mineral-bioavailability.html)
 - [De la source à la bouteille : comment le conditionnement influence la qualité et le goût de l’eau](https://shengshui.com/fr/journal/source-to-bottle.html)
+- [L’eau pour le thé et le café : comment le TDS, la dureté et l’alcalinité changent la tasse](https://shengshui.com/fr/journal/tea-coffee-water.html)
+- [Eau à petits clusters, eau oxygénée, eau de glacier, eau hydrogénée : science ou marketing ?](https://shengshui.com/fr/journal/water-marketing-myths.html)
+- [L’eau à la maison : robinet, filtres, adoucisseurs et osmose inverse](https://shengshui.com/fr/journal/home-water-treatment.html)
+- [Eau de la veille, eau rebouillie et eau bouillie plusieurs fois : peut-on la boire ?](https://shengshui.com/fr/journal/overnight-reboiled-water.html)
+- [Quelle eau pour la préparation infantile ? Sodium, fluor, minéraux et ébullition](https://shengshui.com/fr/journal/infant-formula-water.html)
+- [Pourquoi l’eau chère est-elle chère ? Source, procédé, emballage et prime de marque](https://shengshui.com/fr/journal/why-expensive-water.html)
 
 ## Water Journal (Deutsch)
 
@@ -55,6 +79,12 @@
 - [Die Geologie einer Wasserquelle: Grundwasserleiter, Einzugsgebiet und Wasseralter](https://shengshui.com/de/journal/water-source-geology.html)
 - [Werden die Mineralstoffe aus Mineralwasser wirklich aufgenommen?](https://shengshui.com/de/journal/mineral-bioavailability.html)
 - [Von der Quelle zur Flasche: Wie Abfüllung und Verpackung Wasserqualität und Geschmack prägen](https://shengshui.com/de/journal/source-to-bottle.html)
+- [Wasser für Tee und Kaffee: Wie TDS, Härte und Alkalität die Tasse verändern](https://shengshui.com/de/journal/tea-coffee-water.html)
+- [Kleinstcluster-Wasser, Sauerstoffwasser, Gletscherwasser, Wasserstoffwasser: Wissenschaft oder Marketing?](https://shengshui.com/de/journal/water-marketing-myths.html)
+- [Wasser zu Hause: Leitungswasser, Filter, Enthärter und Umkehrosmose](https://shengshui.com/de/journal/home-water-treatment.html)
+- [Wasser über Nacht, wieder aufgekochtes und mehrfach gekochtes Wasser: Kann man es trinken?](https://shengshui.com/de/journal/overnight-reboiled-water.html)
+- [Welches Wasser für Säuglingsnahrung? Natrium, Fluor, Mineralstoffe und Abkochen](https://shengshui.com/de/journal/infant-formula-water.html)
+- [Warum ist teures Wasser teuer? Quelle, Verfahren, Verpackung und Markenaufschlag](https://shengshui.com/de/journal/why-expensive-water.html)
 
 ## Water Journal (日本語)
 
@@ -62,11 +92,17 @@
 - [水源地の地質学：帯水層・涵養域・水齢が水の性格を決める](https://shengshui.com/ja/journal/water-source-geology.html)
 - [ミネラルウォーターのミネラルは、本当に吸収されるのか](https://shengshui.com/ja/journal/mineral-bioavailability.html)
 - [水源からボトルまで：充填工程が水質と風味をどう変えるか](https://shengshui.com/ja/journal/source-to-bottle.html)
+- [お茶とコーヒーの水：TDS・硬度・アルカリ度が一杯の味をどう変えるか](https://shengshui.com/ja/journal/tea-coffee-water.html)
+- [小分子水・酸素水・氷河水・水素水：科学か、マーケティングか](https://shengshui.com/ja/journal/water-marketing-myths.html)
+- [家庭の水の選び方：水道水・浄水器・軟水器・逆浸透の境界](https://shengshui.com/ja/journal/home-water-treatment.html)
+- [前夜の水・沸かし直した水・何度も沸騰させた水は飲めるのか](https://shengshui.com/ja/journal/overnight-reboiled-water.html)
+- [乳児用調製粉乳にはどんな水？ナトリウム・フッ素・ミネラルと煮沸の境界](https://shengshui.com/ja/journal/infant-formula-water.html)
+- [高い水はなぜ高いのか：水源・工程・包装・ブランドプレミアムの分解](https://shengshui.com/ja/journal/why-expensive-water.html)
 
 ## 语言说明
 
 - 前三篇文章目前提供中文与英文版本；西、法、德、日版本会按批次补齐。
-- 新增三篇文章已提供中文、英文、西班牙文、法文、德文、日文版本。
+- 新增九篇文章已提供中文、英文、西班牙文、法文、德文、日文版本。
 
 ## 合作与联系
 

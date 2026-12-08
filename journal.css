@@ -823,6 +823,23 @@ tbody tr:last-child td { border-bottom: 0; }
 
 .hub-note strong { color: var(--j-muted); font-weight: 500; }
 
+.hub-about {
+    margin: 10px 0 0;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+}
+
+.hub-about a {
+    color: var(--j-accent-dim);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.hub-about a:hover {
+    color: var(--j-accent);
+    border-bottom-color: var(--j-accent);
+}
+
 /* ---------------- 选水指南入口 ---------------- */
 
 .guide-entry {

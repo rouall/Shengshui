@@ -152,7 +152,9 @@ const UI = {
         skip: '跳到正文',
         navAria: '站点导航',
         breadcrumb: '面包屑',
-        contact: '联系',
+        about: '关于',
+        editorialPolicy: '编辑原则',
+        aboutPath: '/about.html',
         products: '选水',
         journal: '文章',
         read: '阅读文章',
@@ -193,6 +195,9 @@ const UI = {
         navAria: 'Site navigation',
         breadcrumb: 'Breadcrumb',
         contact: 'Contact',
+        about: 'About',
+        editorialPolicy: 'Editorial policy',
+        aboutPath: '/en/about.html',
         products: 'Water Guide',
         journal: 'Journal',
         read: 'Read article',
@@ -232,7 +237,9 @@ const UI = {
         skip: 'Saltar al contenido',
         navAria: 'Navegación del sitio',
         breadcrumb: 'Ruta de navegación',
-        contact: 'Contacto',
+        about: 'Acerca de',
+        editorialPolicy: 'Política editorial',
+        aboutPath: '/en/about.html',
         products: 'Guía de agua',
         journal: 'Artículos',
         read: 'Leer artículo',
@@ -273,6 +280,9 @@ const UI = {
         navAria: 'Navigation du site',
         breadcrumb: 'Fil d’Ariane',
         contact: 'Contact',
+        about: 'À propos',
+        editorialPolicy: 'Charte éditoriale',
+        aboutPath: '/en/about.html',
         products: 'Guide de l’eau',
         journal: 'Articles',
         read: 'Lire l’article',
@@ -312,7 +322,9 @@ const UI = {
         skip: 'Zum Inhalt springen',
         navAria: 'Seitennavigation',
         breadcrumb: 'Navigationspfad',
-        contact: 'Kontakt',
+        about: 'Über uns',
+        editorialPolicy: 'Redaktionelle Grundsätze',
+        aboutPath: '/en/about.html',
         products: 'Wasserratgeber',
         journal: 'Journal',
         read: 'Artikel lesen',
@@ -352,7 +364,9 @@ const UI = {
         skip: '本文へスキップ',
         navAria: 'サイトナビゲーション',
         breadcrumb: 'パンくずリスト',
-        contact: 'お問い合わせ',
+        about: 'このサイトについて',
+        editorialPolicy: '編集方針',
+        aboutPath: '/en/about.html',
         products: '水選び',
         journal: '記事',
         read: '記事を読む',
@@ -525,6 +539,7 @@ function footer(ui) {
                 <a href="/">${esc(ui.home)}</a>
                 <a href="/products.html">${esc(ui.products)}</a>
                 <a href="/journal.html">${esc(ui.journal)}</a>
+                <a href="${ui.aboutPath}">${esc(ui.about)}</a>
                 <a href="mailto:colintenk@gmail.com">${esc(ui.contact)}</a>
             </div>
         </div>
@@ -933,6 +948,8 @@ function renderHub(lang) {
 
             <div class="hub-note">${ui.hubNote}</div>
 
+            <p class="hub-about"><a href="${ui.aboutPath}">${esc(ui.editorialPolicy)}${ui.aboutPath === '/en/about.html' && lang.code !== 'en' ? ' (EN)' : ''}</a></p>
+
             <section class="guide-entry" aria-label="${esc(ui.products)}">
                 <div class="guide-entry-text">
                     <div class="guide-entry-kicker">${esc(ui.products)}</div>
@@ -1010,6 +1027,13 @@ function writeSitemap() {
 
     urls.push(sitemapUrl({ loc: '/', lastmod: latestDateFor('zh'), changefreq: 'weekly', priority: '1.0' }));
     urls.push(sitemapUrl({ loc: '/products.html', lastmod: STATIC_LASTMOD, changefreq: 'weekly', priority: '0.8' }));
+
+    const aboutAlternates = [
+        { htmlLang: 'zh-CN', loc: '/about.html' },
+        { htmlLang: 'en', loc: '/en/about.html' }
+    ];
+    urls.push(sitemapUrl({ loc: '/about.html', lastmod: STATIC_LASTMOD, changefreq: 'yearly', priority: '0.5', alternates: aboutAlternates }));
+    urls.push(sitemapUrl({ loc: '/en/about.html', lastmod: STATIC_LASTMOD, changefreq: 'yearly', priority: '0.4', alternates: aboutAlternates }));
 
     const hubAlternates = languages.map((l) => ({ htmlLang: l.htmlLang, loc: l.hubPath }));
     languages.forEach((l) => {

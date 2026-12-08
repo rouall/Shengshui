@@ -57,12 +57,12 @@ module.exports = {
         ja: '湖面と光。水の価格を分解する記事のイメージ'
     },
     heroCaption: {
-        zh: '贵的水不一定更好喝，但通常在某些环节投入更多。图 / SHENGSHUI',
-        en: 'Expensive water is not necessarily better tasting, but it usually invests more in some part of the chain. Image / SHENGSHUI',
-        es: 'El agua cara no es necesariamente más sabrosa, pero suele invertir más en alguna parte de la cadena. Imagen / SHENGSHUI',
-        fr: 'Une eau chère n’est pas forcément meilleure au goût, mais elle investit souvent plus dans un maillon de la chaîne. Image / SHENGSHUI',
-        de: 'Teures Wasser schmeckt nicht unbedingt besser, investiert aber meist mehr in einen Teil der Kette. Bild / SHENGSHUI',
-        ja: '高い水が必ずおいしいわけではありませんが、どこかの工程により多く投資しています。画像 / SHENGSHUI'
+        zh: '贵的水不一定更好喝，但通常在某些环节投入更多。',
+        en: 'Expensive water is not necessarily better tasting, but it usually invests more in some part of the chain.',
+        es: 'El agua cara no es necesariamente más sabrosa, pero suele invertir más en alguna parte de la cadena.',
+        fr: 'Une eau chère n’est pas forcément meilleure au goût, mais elle investit souvent plus dans un maillon de la chaîne.',
+        de: 'Teures Wasser schmeckt nicht unbedingt besser, investiert aber meist mehr in einen Teil der Kette.',
+        ja: '高い水が必ずおいしいわけではありませんが、どこかの工程により多く投資しています。'
     },
     keyPoints: {
         zh: [

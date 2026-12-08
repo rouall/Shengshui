@@ -57,12 +57,12 @@ module.exports = {
         ja: '水面と光。キッチンの水の記事のイメージ'
     },
     heroCaption: {
-        zh: '厨房用水先保证安全，再用硬度、矿物感和新鲜度做选择。图 / SHENGSHUI',
-        en: 'Kitchen water starts with safety, then hardness, minerality and freshness guide the choice. Image / SHENGSHUI',
-        es: 'El agua de cocina parte de la seguridad; luego guían la elección dureza, mineralidad y frescura. Imagen / SHENGSHUI',
-        fr: 'L’eau de cuisine part de la sécurité ; ensuite dureté, minéralité et fraîcheur guident le choix. Image / SHENGSHUI',
-        de: 'Küchenwasser beginnt mit Sicherheit; dann leiten Härte, Mineralität und Frische die Wahl. Bild / SHENGSHUI',
-        ja: 'キッチンの水は安全が第一。そのうえで硬度・ミネラル感・新鮮さで選びます。画像 / SHENGSHUI'
+        zh: '厨房用水先保证安全，再用硬度、矿物感和新鲜度做选择。',
+        en: 'Kitchen water starts with safety, then hardness, minerality and freshness guide the choice.',
+        es: 'El agua de cocina parte de la seguridad; luego guían la elección dureza, mineralidad y frescura.',
+        fr: 'L’eau de cuisine part de la sécurité ; ensuite dureté, minéralité et fraîcheur guident le choix.',
+        de: 'Küchenwasser beginnt mit Sicherheit; dann leiten Härte, Mineralität und Frische die Wahl.',
+        ja: 'キッチンの水は安全が第一。そのうえで硬度・ミネラル感・新鮮さで選びます。'
     },
     keyPoints: {
         zh: [

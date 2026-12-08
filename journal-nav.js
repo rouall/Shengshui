@@ -23,6 +23,9 @@
         document.querySelectorAll('[data-i18n="nav.journal"]').forEach(function (link) {
             link.setAttribute('href', href);
         });
+        document.querySelectorAll('[data-journal-link]').forEach(function (link) {
+            link.setAttribute('href', href);
+        });
     }
 
     if (document.readyState === 'loading') {

@@ -36,6 +36,12 @@ window.I18N_LOCALES = {
             guide: '选水',
             coop: '合作'
         },
+        journalEntry: {
+            aria: '水知识文章',
+            name: '水知识文章',
+            desc: '用国家标准、水质指标与食品科学，把一杯水讲清楚',
+            cta: '开始阅读'
+        },
         hero: {
             desc: '发现每一滴的价值。'
         },
@@ -121,6 +127,12 @@ window.I18N_LOCALES = {
             journal: 'JOURNAL',
             guide: 'WATER GUIDE',
             coop: 'PARTNER'
+        },
+        journalEntry: {
+            aria: 'Water Journal',
+            name: 'Water Journal',
+            desc: 'National standards, water metrics and food science — explained one glass at a time',
+            cta: 'Start reading'
         },
         hero: {
             desc: 'Discover the value in every drop.'
@@ -208,6 +220,12 @@ window.I18N_LOCALES = {
             guide: 'GUÍA DE AGUA',
             coop: 'COLABORAR'
         },
+        journalEntry: {
+            aria: 'Artículos sobre el agua',
+            name: 'Artículos sobre el agua',
+            desc: 'Normas nacionales, parámetros de calidad y ciencia de los alimentos, explicados vaso a vaso',
+            cta: 'Empezar a leer'
+        },
         hero: {
             desc: 'Descubre el valor de cada gota.'
         },
@@ -293,6 +311,12 @@ window.I18N_LOCALES = {
             journal: 'JOURNAL',
             guide: 'WASSERRATGEBER',
             coop: 'PARTNER'
+        },
+        journalEntry: {
+            aria: 'Wasserwissen',
+            name: 'Wasserwissen',
+            desc: 'Nationale Standards, Wasserwerte und Lebensmittelwissenschaft – Glas für Glas erklärt',
+            cta: 'Jetzt lesen'
         },
         hero: {
             desc: 'Den Wert jedes Tropfens entdecken.'
@@ -380,6 +404,12 @@ window.I18N_LOCALES = {
             guide: 'دليل الماء',
             coop: 'شراكة'
         },
+        journalEntry: {
+            aria: 'مقالات عن الماء',
+            name: 'مقالات عن الماء',
+            desc: 'المعايير الوطنية ومؤشرات جودة المياه وعلوم الغذاء، مشروحة كأسًا بكأس',
+            cta: 'ابدأ القراءة'
+        },
         hero: {
             desc: 'اكتشف قيمة كل قطرة.'
         },
@@ -465,6 +495,12 @@ window.I18N_LOCALES = {
             journal: 'СТАТЬИ',
             guide: 'ГИД ПО ВОДЕ',
             coop: 'СОТРУДНИЧЕСТВО'
+        },
+        journalEntry: {
+            aria: 'Статьи о воде',
+            name: 'Статьи о воде',
+            desc: 'Национальные стандарты, показатели качества и пищевая наука — просто о стакане воды',
+            cta: 'Начать чтение'
         },
         hero: {
             desc: 'Откройте ценность каждой капли.'
@@ -552,6 +588,12 @@ window.I18N_LOCALES = {
             guide: '물 가이드',
             coop: '협업'
         },
+        journalEntry: {
+            aria: '물 지식 아티클',
+            name: '물 지식 아티클',
+            desc: '국가 표준과 수질 지표, 식품 과학으로 한 잔의 물을 설명합니다',
+            cta: '읽기 시작'
+        },
         hero: {
             desc: '한 방울의 가치를 발견하세요.'
         },
@@ -637,6 +679,12 @@ window.I18N_LOCALES = {
             journal: 'ARTIGOS',
             guide: 'GUIA DE ÁGUA',
             coop: 'PARCERIA'
+        },
+        journalEntry: {
+            aria: 'Artigos sobre água',
+            name: 'Artigos sobre água',
+            desc: 'Normas nacionais, indicadores de qualidade e ciência dos alimentos, explicados copo a copo',
+            cta: 'Começar a ler'
         },
         hero: {
             desc: 'Descubra o valor de cada gota.'
@@ -724,6 +772,12 @@ window.I18N_LOCALES = {
             guide: 'GUIDE DE L’EAU',
             coop: 'PARTENARIAT'
         },
+        journalEntry: {
+            aria: 'Articles sur l’eau',
+            name: 'Articles sur l’eau',
+            desc: 'Normes nationales, paramètres de qualité et science alimentaire, expliqués verre après verre',
+            cta: 'Commencer la lecture'
+        },
         hero: {
             desc: 'Découvrez la valeur de chaque goutte.'
         },
@@ -809,6 +863,12 @@ window.I18N_LOCALES = {
             journal: '記事',
             guide: '水選び',
             coop: '提携'
+        },
+        journalEntry: {
+            aria: '水の知識',
+            name: '水の知識',
+            desc: '国家標準・水質指標・食品科学で、一杯の水をわかりやすく',
+            cta: '読み始める'
         },
         hero: {
             desc: '一滴の価値を発見する。'

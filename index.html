@@ -60,7 +60,6 @@
     </script>
 
     <!-- 性能提示：预连接第三方资源 -->
-    <link rel="preconnect" href="https://cdn.tailwindcss.com">
     <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="apple-touch-icon" href="./favicon.png">
 
@@ -68,8 +67,9 @@
     <script src="./i18n.js"></script>
     <script src="./journal-nav.js" defer></script>
     <link href="./i18n.css" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
     <link href="./fonts/fonts.css" rel="stylesheet">
+    <link href="./home-utilities.css" rel="stylesheet">
+    <link href="./home-journal.css" rel="stylesheet">
     <link rel="icon" type="image/png" href="./favicon.png">
 
 <!-- Google tag (gtag.js) -->
@@ -122,6 +122,7 @@ var _hmt = _hmt || [];
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
+            background-color: #050607;
         }
         
         #video-desert {
@@ -130,27 +131,25 @@ var _hmt = _hmt || [];
             animation: desert-sway 20s ease-in-out infinite;
         }
         
+        /* 其余图层只在下雨/冰川等模式激活时由脚本写入背景图，
+           避免首屏一次性下载全部 5 张背景。 */
         #video-dew {
             opacity: 0; z-index: 2;
-            background-image: url('resource/images/dew/photo-1523712999610-f77fbcfc3843.avif');
             animation: dew-shimmer 15s ease-in-out infinite;
         }
         
         #video-ice {
             opacity: 0; z-index: 3;
-            background-image: url('resource/images/ice/photo-1459666644539-a9755287d6b0.avif');
             animation: glacier-glow 25s ease-in-out infinite;
         }
 
         #video-water {
             opacity: 0; z-index: 4;
-            background-image: url('resource/images/water/photo-1497436072909-60f360e1d4b1.avif');
             animation: water-drift 22s ease-in-out infinite;
         }
 
         #video-star {
             opacity: 0; z-index: 5;
-            background-image: url('resource/images/star/photo-1562499332-64827643864f.avif');
             animation: star-twinkle 30s ease-in-out infinite;
         }
         
@@ -700,43 +699,6 @@ var _hmt = _hmt || [];
             }
         }
 
-        /* --- 选水指南入口（扁平风格） --- */
-        .featured-card {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            width: min(88vw, 420px);
-            padding: 12px 20px 12px 12px;
-            background: rgba(0, 0, 0, 0.25);
-            border: none;
-            border-radius: 4px;
-            text-align: left;
-            position: relative;
-            overflow: hidden;
-            transition: all 0.5s ease;
-        }
-        .featured-card::before {
-            content: '';
-            position: absolute; top: 0; left: -100%; width: 100%; height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
-            transition: all 0.7s;
-        }
-        .featured-card:hover {
-            background: rgba(0, 0, 0, 0.42);
-            transform: translateY(-2px);
-        }
-        .featured-card:hover::before { left: 100%; }
-        .featured-card img {
-            width: 52px;
-            height: 52px;
-            object-fit: cover;
-            border-radius: 3px;
-            flex-shrink: 0;
-        }
-        .featured-card:hover .fc-cta {
-            color: var(--theme-color);
-        }
-
     </style>
 </head>
 <body id="main-body" class="text-white h-screen flex flex-col">
@@ -759,10 +721,9 @@ var _hmt = _hmt || [];
     <div class="star-effect"></div>
 
 
-    <nav class="glass-nav flex justify-between items-center px-8 py-6 fixed w-full z-50">
-        <div class="text-3xl font-bold tracking-[0.2em] hero-title dynamic-text">SHENGSHUI</div>
-        <div class="flex items-center space-x-6 md:space-x-12 text-xs tracking-[0.2em] font-medium">
-            <a href="./products.html" class="hidden sm:inline hover:text-white/70 transition" data-i18n="nav.guide">选水</a>
+    <nav class="glass-nav flex justify-between items-center px-4 md:px-8 py-6 fixed w-full z-50">
+        <div class="text-2xl md:text-3xl font-bold tracking-[0.12em] md:tracking-[0.2em] hero-title dynamic-text">SHENGSHUI</div>
+        <div class="flex items-center space-x-4 md:space-x-12 text-xs tracking-[0.2em] font-medium">
             <a href="./journal.html" class="hover:text-white/70 transition" data-i18n="nav.journal">文章</a>
             <a href="#" id="nav-coop" class="hover:text-white/70 transition" data-i18n="nav.coop">合作</a>
             <a href="https://metenk.com/" target="_blank" rel="noopener noreferrer" class="hidden md:inline hover:text-white/70 transition">MeTenk</a>
@@ -785,17 +746,24 @@ var _hmt = _hmt || [];
             发现每一滴的价值。
         </p>
 
-        <!-- 选水指南入口（无商品链接、无联盟推广） -->
-        <section id="featured-banner" class="relative z-10 flex flex-col items-center" aria-label="选水指南" data-i18n-aria="featured.aria">
-            <a href="./products.html" class="featured-card group">
-                <img src="./resource/images/water/photo-1615529328331-f8917597711f.avif" alt="选水指南" data-i18n-alt="featured.name" loading="lazy" />
-                <div class="flex-1 min-w-0">
-                    <div class="text-sm text-white/90 tracking-wide truncate" data-i18n="featured.name">选水指南</div>
-                    <div class="text-xs text-white/50 mt-1.5 truncate" data-i18n="featured.desc">按场景找到适合你的水</div>
-                </div>
-                <div class="fc-cta text-[11px] tracking-[0.3em] uppercase text-white/55 transition shrink-0" data-i18n="featured.cta">去看看</div>
-            </a>
-        </section>
+        <a class="journal-entry" href="./journal.html" data-journal-link data-i18n-aria="journalEntry.aria">
+            <span class="journal-entry-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 3.5h8.5L19 8v12.5H6z"/>
+                    <path d="M14 3.5V8h4.5"/>
+                    <path d="M9 12.5h7M9 16h7"/>
+                </svg>
+            </span>
+            <span class="journal-entry-body">
+                <span class="journal-entry-title" data-i18n="journalEntry.name">水知识文章</span>
+                <span class="journal-entry-desc" data-i18n="journalEntry.desc">用国家标准、水质指标与食品科学，把一杯水讲清楚</span>
+            </span>
+            <span class="journal-entry-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 6l6 6-6 6"/>
+                </svg>
+            </span>
+        </a>
 
     </main>
 
@@ -899,6 +867,11 @@ var _hmt = _hmt || [];
             rain: new Audio('resource/sounds/rain.mp3'),
             wind: new Audio('resource/sounds/wind.mp3')
         };
+
+        // 首屏不预加载音频，用户触发天气音效时再按需加载
+        Object.values(audioFiles).forEach(audio => {
+            audio.preload = 'none';
+        });
 
         // 设置音频循环
         audioFiles.rain.loop = true;
@@ -1847,6 +1820,9 @@ var _hmt = _hmt || [];
             star: null
         };
 
+        // 预加载下一张背景时暂存的选择，确保真正切换时用的是同一张
+        const firstPick = {};
+
         function pickRandom(mode) {
             const list = imagePool[mode] || [];
             if (!list.length) return null;
@@ -1866,7 +1842,8 @@ var _hmt = _hmt || [];
         }
 
         function setRandomBackground(mode) {
-            const file = pickRandom(mode);
+            const file = firstPick[mode] || pickRandom(mode);
+            delete firstPick[mode];
             if (!file) return;
             const raw = `resource/images/${mode}/${file}`;
             const url = encodeURI(raw);
@@ -1875,6 +1852,21 @@ var _hmt = _hmt || [];
             if (ripple && mode === modes[currentMode]) {
                 ripple.setImage(url);
             }
+        }
+
+        // 空闲时只预取“下一个模式”的一张图，兼顾切换流畅与首屏体积
+        function preloadNextModeImage() {
+            // 省流模式、慢网或页面不可见时不预取，避免额外流量
+            if (document.hidden) return;
+            const conn = navigator.connection;
+            if (conn && (conn.saveData || /(^|-)2g$|(^|-)3g$/.test(conn.effectiveType || ''))) return;
+            const nextMode = modes[(currentMode + 1) % modes.length];
+            if (firstPick[nextMode]) return;
+            const file = pickRandom(nextMode);
+            if (!file) return;
+            firstPick[nextMode] = file;
+            const img = new Image();
+            img.src = encodeURI(`resource/images/${nextMode}/${file}`);
         }
 
         // 定义四种模式的文案（已迁移至 i18n.js 的 modes 节点）
@@ -1928,6 +1920,9 @@ var _hmt = _hmt || [];
                 subHeadline.style.opacity = 1;
                 heroDesc.style.opacity = 1;
             }, 750);
+
+            // 当前模式稳定后，预取下一次切换用的那张图
+            setTimeout(preloadNextModeImage, 3000);
         }
 
         function toggleMode() {
@@ -1950,10 +1945,7 @@ var _hmt = _hmt || [];
         setThemeColor('desert');
         setRandomBackground('desert');
         fx.setMode('desert');
-        setRandomBackground('dew');
-        setRandomBackground('ice');
-        setRandomBackground('water');
-        setRandomBackground('star');
+        setTimeout(preloadNextModeImage, 6000);
 
         // 设置定时切换，沙漠模式显示15秒
         setTimeout(() => {

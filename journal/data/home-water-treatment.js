@@ -57,12 +57,12 @@ module.exports = {
         ja: '水面と光。家庭の水の記事のイメージ'
     },
     heroCaption: {
-        zh: '先检测，再治理；先解决具体问题，再买设备。图 / SHENGSHUI',
-        en: 'Test first, then treat; solve a specific problem before buying equipment. Image / SHENGSHUI',
-        es: 'Primero mida, luego trate; resuelva un problema concreto antes de comprar equipos. Imagen / SHENGSHUI',
-        fr: 'Mesurez d’abord, traitez ensuite ; résolvez un problème concret avant d’acheter un appareil. Image / SHENGSHUI',
-        de: 'Erst messen, dann behandeln; ein konkretes Problem lösen, bevor Geräte gekauft werden. Bild / SHENGSHUI',
-        ja: 'まず測定し、次に処理。具体的な問題を解決してから設備を買う。画像 / SHENGSHUI'
+        zh: '先检测，再治理；先解决具体问题，再买设备。',
+        en: 'Test first, then treat; solve a specific problem before buying equipment.',
+        es: 'Primero mida, luego trate; resuelva un problema concreto antes de comprar equipos.',
+        fr: 'Mesurez d’abord, traitez ensuite ; résolvez un problème concret avant d’acheter un appareil.',
+        de: 'Erst messen, dann behandeln; ein konkretes Problem lösen, bevor Geräte gekauft werden.',
+        ja: 'まず測定し、次に処理。具体的な問題を解決してから設備を買う。'
     },
     keyPoints: {
         zh: [

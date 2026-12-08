@@ -57,12 +57,12 @@ module.exports = {
         ja: '湖と森。水源保護記事のイメージ'
     },
     heroCaption: {
-        zh: '保护区不是围一圈栅栏，而是土地、污染源和监测的长期管理。图 / SHENGSHUI',
-        en: 'Protection is not a fence; it is long-term management of land, pollution sources and monitoring. Image / SHENGSHUI',
-        es: 'La protección no es una valla; es gestión a largo plazo de suelo, fuentes de contaminación y monitoreo. Imagen / SHENGSHUI',
-        fr: 'La protection n’est pas une clôture ; c’est une gestion durable du sol, des sources de pollution et de la surveillance. Image / SHENGSHUI',
-        de: 'Schutz ist kein Zaun, sondern langfristige Steuerung von Land, Schadstoffquellen und Überwachung. Bild / SHENGSHUI',
-        ja: '保護は柵ではなく、土地・汚染源・監視の長期管理です。画像 / SHENGSHUI'
+        zh: '保护区不是围一圈栅栏，而是土地、污染源和监测的长期管理。',
+        en: 'Protection is not a fence; it is long-term management of land, pollution sources and monitoring.',
+        es: 'La protección no es una valla; es gestión a largo plazo de suelo, fuentes de contaminación y monitoreo.',
+        fr: 'La protection n’est pas une clôture ; c’est une gestion durable du sol, des sources de pollution et de la surveillance.',
+        de: 'Schutz ist kein Zaun, sondern langfristige Steuerung von Land, Schadstoffquellen und Überwachung.',
+        ja: '保護は柵ではなく、土地・汚染源・監視の長期管理です。'
     },
     keyPoints: {
         zh: [

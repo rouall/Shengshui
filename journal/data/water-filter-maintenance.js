@@ -57,12 +57,12 @@ module.exports = {
         ja: '水面と光。浄水器メンテナンス記事のイメージ'
     },
     heroCaption: {
-        zh: '滤芯的更换看额定处理量、流量、味道和水质，不是只看“用了几个月”。图 / SHENGSHUI',
-        en: 'Replace by rated capacity, flow, taste and water quality—not just “months in use.” Image / SHENGSHUI',
-        es: 'Cambie según capacidad nominal, caudal, sabor y calidad del agua, no solo «meses de uso». Imagen / SHENGSHUI',
-        fr: 'Remplacez selon la capacité nominale, le débit, le goût et la qualité de l’eau, pas seulement « les mois d’utilisation ». Image / SHENGSHUI',
-        de: 'Wechsel nach Nennkapazität, Durchfluss, Geschmack und Wasserqualität – nicht nur nach „Monaten“. Bild / SHENGSHUI',
-        ja: '交換は定格処理量・流量・味・水質で判断。「使用月数」だけでは不十分です。画像 / SHENGSHUI'
+        zh: '滤芯的更换看额定处理量、流量、味道和水质，不是只看“用了几个月”。',
+        en: 'Replace by rated capacity, flow, taste and water quality—not just “months in use.”',
+        es: 'Cambie según capacidad nominal, caudal, sabor y calidad del agua, no solo «meses de uso».',
+        fr: 'Remplacez selon la capacité nominale, le débit, le goût et la qualité de l’eau, pas seulement « les mois d’utilisation ».',
+        de: 'Wechsel nach Nennkapazität, Durchfluss, Geschmack und Wasserqualität – nicht nur nach „Monaten“.',
+        ja: '交換は定格処理量・流量・味・水質で判断。「使用月数」だけでは不十分です。'
     },
     keyPoints: {
         zh: [

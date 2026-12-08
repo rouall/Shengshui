@@ -759,6 +759,74 @@ tbody tr:last-child td { border-bottom: 0; }
 
 .hub-note strong { color: var(--j-muted); font-weight: 500; }
 
+/* ---------------- 选水指南入口 ---------------- */
+
+.guide-entry {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    margin: 24px 0 0;
+    padding: 22px 24px;
+    background: var(--j-bg-soft);
+    border-radius: 3px;
+}
+
+.guide-entry-text {
+    min-width: 0;
+}
+
+.guide-entry-kicker {
+    font-size: 10px;
+    line-height: 1.2;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--j-faint);
+    margin-bottom: 7px;
+}
+
+.guide-entry h2 {
+    font-family: var(--j-serif);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--j-ink);
+    margin: 0 0 7px;
+}
+
+.guide-entry p {
+    margin: 0;
+    max-width: 62ch;
+    font-size: 13px;
+    line-height: 1.75;
+    color: var(--j-muted);
+}
+
+.guide-entry-link {
+    flex: 0 0 auto;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    color: var(--j-accent);
+    white-space: nowrap;
+    text-decoration: none;
+    padding-bottom: 2px;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s ease;
+}
+
+.guide-entry-link:hover {
+    border-bottom-color: var(--j-accent);
+}
+
+@media (max-width: 700px) {
+    .guide-entry {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px;
+    }
+}
+
 .hub-subhead {
     font-family: var(--j-serif);
     font-weight: 600;

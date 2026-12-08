@@ -57,12 +57,12 @@ module.exports = {
         ja: '水滴と光。抽出用水の記事のイメージ'
     },
     heroCaption: {
-        zh: '水里的矿物组成，会改变茶与咖啡的萃取和香气。图 / SHENGSHUI',
-        en: 'Minerals in water change how tea and coffee extract and release aroma. Image / SHENGSHUI',
-        es: 'Los minerales del agua cambian la extracción y el aroma del té y el café. Imagen / SHENGSHUI',
-        fr: 'Les minéraux de l’eau modifient l’extraction et les arômes du thé et du café. Image / SHENGSHUI',
-        de: 'Mineralien im Wasser verändern Extraktion und Aroma von Tee und Kaffee. Bild / SHENGSHUI',
-        ja: '水のミネラルが、お茶とコーヒーの抽出と香りを変えます。画像 / SHENGSHUI'
+        zh: '水里的矿物组成，会改变茶与咖啡的萃取和香气。',
+        en: 'Minerals in water change how tea and coffee extract and release aroma.',
+        es: 'Los minerales del agua cambian la extracción y el aroma del té y el café.',
+        fr: 'Les minéraux de l’eau modifient l’extraction et les arômes du thé et du café.',
+        de: 'Mineralien im Wasser verändern Extraktion und Aroma von Tee und Kaffee.',
+        ja: '水のミネラルが、お茶とコーヒーの抽出と香りを変えます。'
     },
     keyPoints: {
         zh: [

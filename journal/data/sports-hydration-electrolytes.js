@@ -57,12 +57,12 @@ module.exports = {
         ja: '海面と運動。水分補給記事のイメージ'
     },
     heroCaption: {
-        zh: '补水看时长、强度、出汗量和饮食，不是看广告。图 / SHENGSHUI',
-        en: 'Hydration depends on duration, intensity, sweat loss and diet—not advertising. Image / SHENGSHUI',
-        es: 'La hidratación depende de duración, intensidad, sudor y dieta, no de la publicidad. Imagen / SHENGSHUI',
-        fr: 'L’hydratation dépend de la durée, de l’intensité, de la sudation et de l’alimentation, pas de la publicité. Image / SHENGSHUI',
-        de: 'Hydration hängt von Dauer, Intensität, Schweißverlust und Ernährung ab – nicht von Werbung. Bild / SHENGSHUI',
-        ja: '水分補給は時間・強度・発汗量・食事で決まり、広告では決まりません。画像 / SHENGSHUI'
+        zh: '补水看时长、强度、出汗量和饮食，不是看广告。',
+        en: 'Hydration depends on duration, intensity, sweat loss and diet—not advertising.',
+        es: 'La hidratación depende de duración, intensidad, sudor y dieta, no de la publicidad.',
+        fr: 'L’hydratation dépend de la durée, de l’intensité, de la sudation et de l’alimentation, pas de la publicité.',
+        de: 'Hydration hängt von Dauer, Intensität, Schweißverlust und Ernährung ab – nicht von Werbung.',
+        ja: '水分補給は時間・強度・発汗量・食事で決まり、広告では決まりません。'
     },
     keyPoints: {
         zh: [

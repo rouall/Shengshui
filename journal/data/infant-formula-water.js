@@ -57,12 +57,12 @@ module.exports = {
         ja: '水面と光。乳児用調製粉乳の水の記事のイメージ'
     },
     heroCaption: {
-        zh: '婴儿冲调的关键是安全、低矿化和正确煮沸，不是“矿物质越多越好”。图 / SHENGSHUI',
-        en: 'For infant formula, safety, low mineralization and proper boiling matter—not “more minerals is better.” Image / SHENGSHUI',
-        es: 'Para la fórmula infantil importan la seguridad, la baja mineralización y una ebullición correcta, no «más minerales es mejor». Imagen / SHENGSHUI',
-        fr: 'Pour la préparation infantile, comptent la sécurité, la faible minéralisation et une bonne ébullition, pas « plus de minéraux, c’est mieux ». Image / SHENGSHUI',
-        de: 'Bei Säuglingsnahrung zählen Sicherheit, niedrige Mineralisierung und richtiges Abkochen – nicht „mehr Mineralstoffe sind besser“. Bild / SHENGSHUI',
-        ja: '乳児用調製粉乳では、安全・低ミネラル・正しい煮沸が重要で、「ミネラルが多いほど良い」わけではありません。画像 / SHENGSHUI'
+        zh: '婴儿冲调的关键是安全、低矿化和正确煮沸，不是“矿物质越多越好”。',
+        en: 'For infant formula, safety, low mineralization and proper boiling matter—not “more minerals is better.”',
+        es: 'Para la fórmula infantil importan la seguridad, la baja mineralización y una ebullición correcta, no «más minerales es mejor».',
+        fr: 'Pour la préparation infantile, comptent la sécurité, la faible minéralisation et une bonne ébullition, pas « plus de minéraux, c’est mieux ».',
+        de: 'Bei Säuglingsnahrung zählen Sicherheit, niedrige Mineralisierung und richtiges Abkochen – nicht „mehr Mineralstoffe sind besser“.',
+        ja: '乳児用調製粉乳では、安全・低ミネラル・正しい煮沸が重要で、「ミネラルが多いほど良い」わけではありません。'
     },
     keyPoints: {
         zh: [

@@ -57,12 +57,12 @@ module.exports = {
         ja: '水滴と光。薬と水の記事のイメージ'
     },
     heroCaption: {
-        zh: '大多数口服药用白水送服；特殊情况按说明书和药师建议。图 / SHENGSHUI',
-        en: 'Most oral medicines go with plain water; special cases follow the label and pharmacist. Image / SHENGSHUI',
-        es: 'La mayoría de los medicamentos orales van con agua; los casos especiales siguen la etiqueta y el farmacéutico. Imagen / SHENGSHUI',
-        fr: 'La plupart des médicaments oraux se prennent avec de l’eau ; les cas particuliers suivent la notice et le pharmacien. Image / SHENGSHUI',
-        de: 'Die meisten oralen Medikamente mit Wasser; Sonderfälle nach Etikett und Apotheker. Bild / SHENGSHUI',
-        ja: '多くの口服薬は水で。特殊な場合は添付文書と薬剤師の助言に従います。画像 / SHENGSHUI'
+        zh: '大多数口服药用白水送服；特殊情况按说明书和药师建议。',
+        en: 'Most oral medicines go with plain water; special cases follow the label and pharmacist.',
+        es: 'La mayoría de los medicamentos orales van con agua; los casos especiales siguen la etiqueta y el farmacéutico.',
+        fr: 'La plupart des médicaments oraux se prennent avec de l’eau ; les cas particuliers suivent la notice et le pharmacien.',
+        de: 'Die meisten oralen Medikamente mit Wasser; Sonderfälle nach Etikett und Apotheker.',
+        ja: '多くの口服薬は水で。特殊な場合は添付文書と薬剤師の助言に従います。'
     },
     keyPoints: {
         zh: [

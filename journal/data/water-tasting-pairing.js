@@ -57,12 +57,12 @@ module.exports = {
         ja: '氷山と冷たい水面。水のテイスティング記事のイメージ'
     },
     heroCaption: {
-        zh: '品水不是“越贵越好”，而是把温度、杯型、气泡和矿物感拆开比较。图 / SHENGSHUI',
-        en: 'Tasting is not “the more expensive, the better”; it is comparing temperature, glass, carbonation and minerality separately. Image / SHENGSHUI',
-        es: 'Catar no es «cuanto más caro, mejor», sino comparar temperatura, copa, gas y mineralidad por separado. Imagen / SHENGSHUI',
-        fr: 'Déguster n’est pas « plus c’est cher, mieux c’est », mais comparer température, verre, gaz et minéralité séparément. Image / SHENGSHUI',
-        de: 'Verkostung heißt nicht „teurer ist besser“, sondern Temperatur, Glas, Kohlensäure und Mineralität getrennt zu vergleichen. Bild / SHENGSHUI',
-        ja: 'テイスティングは「高いほど良い」ではなく、温度・グラス・炭酸・ミネラル感を分けて比べることです。画像 / SHENGSHUI'
+        zh: '品水不是“越贵越好”，而是把温度、杯型、气泡和矿物感拆开比较。',
+        en: 'Tasting is not “the more expensive, the better”; it is comparing temperature, glass, carbonation and minerality separately.',
+        es: 'Catar no es «cuanto más caro, mejor», sino comparar temperatura, copa, gas y mineralidad por separado.',
+        fr: 'Déguster n’est pas « plus c’est cher, mieux c’est », mais comparer température, verre, gaz et minéralité séparément.',
+        de: 'Verkostung heißt nicht „teurer ist besser“, sondern Temperatur, Glas, Kohlensäure und Mineralität getrennt zu vergleichen.',
+        ja: 'テイスティングは「高いほど良い」ではなく、温度・グラス・炭酸・ミネラル感を分けて比べることです。'
     },
     keyPoints: {
         zh: [

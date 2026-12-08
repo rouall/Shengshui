@@ -57,12 +57,12 @@ module.exports = {
         ja: '湖面と光。水基準の比較記事のイメージ'
     },
     heroCaption: {
-        zh: '标准不是“健康评分”，而是各自法律与技术体系下的底线。图 / SHENGSHUI',
-        en: 'Standards are not health scores; they are baselines within different legal and technical systems. Image / SHENGSHUI',
-        es: 'Las normas no son «notas de salud», sino líneas de base dentro de sistemas jurídicos y técnicos distintos. Imagen / SHENGSHUI',
-        fr: 'Les normes ne sont pas des « notes de santé », mais des seuils dans des systèmes juridiques et techniques différents. Image / SHENGSHUI',
-        de: 'Normen sind keine „Gesundheitsnoten“, sondern Untergrenzen in unterschiedlichen Rechts- und Technologiesystemen. Bild / SHENGSHUI',
-        ja: '基準は「健康スコア」ではなく、それぞれの法制度・技術体系における下限です。画像 / SHENGSHUI'
+        zh: '标准不是“健康评分”，而是各自法律与技术体系下的底线。',
+        en: 'Standards are not health scores; they are baselines within different legal and technical systems.',
+        es: 'Las normas no son «notas de salud», sino líneas de base dentro de sistemas jurídicos y técnicos distintos.',
+        fr: 'Les normes ne sont pas des « notes de santé », mais des seuils dans des systèmes juridiques et techniques différents.',
+        de: 'Normen sind keine „Gesundheitsnoten“, sondern Untergrenzen in unterschiedlichen Rechts- und Technologiesystemen.',
+        ja: '基準は「健康スコア」ではなく、それぞれの法制度・技術体系における下限です。'
     },
     keyPoints: {
         zh: [

@@ -10,7 +10,7 @@
     font-family: inherit;
 }
 
-/* Tailwind 的 .fixed 可能被 CDN 后注入，提高优先级确保定位可靠 */
+/* 首页使用 home-utilities.css 的 .fixed，提高优先级确保定位可靠 */
 .lang-switch.fixed {
     position: fixed;
 }

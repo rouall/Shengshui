@@ -57,12 +57,12 @@ module.exports = {
         ja: '水面と泡。マイクロプラスチック記事のイメージ'
     },
     heroCaption: {
-        zh: '“检出”只是第一步；粒径、方法和剂量，才决定它意味着什么。图 / SHENGSHUI',
-        en: 'Detection is only the first step; size, method and dose decide what it means. Image / SHENGSHUI',
-        es: 'La detección es solo el primer paso; tamaño, método y dosis deciden qué significa. Imagen / SHENGSHUI',
-        fr: 'La détection n’est que la première étape ; taille, méthode et dose décident de ce que cela signifie. Image / SHENGSHUI',
-        de: 'Der Nachweis ist nur der erste Schritt; Größe, Methode und Dosis entscheiden, was er bedeutet. Bild / SHENGSHUI',
-        ja: '検出は第一歩にすぎません。粒径・方法・量が意味を決めます。画像 / SHENGSHUI'
+        zh: '“检出”只是第一步；粒径、方法和剂量，才决定它意味着什么。',
+        en: 'Detection is only the first step; size, method and dose decide what it means.',
+        es: 'La detección es solo el primer paso; tamaño, método y dosis deciden qué significa.',
+        fr: 'La détection n’est que la première étape ; taille, méthode et dose décident de ce que cela signifie.',
+        de: 'Der Nachweis ist nur der erste Schritt; Größe, Methode und Dosis entscheiden, was er bedeutet.',
+        ja: '検出は第一歩にすぎません。粒径・方法・量が意味を決めます。'
     },
     keyPoints: {
         zh: [

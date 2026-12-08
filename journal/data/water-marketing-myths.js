@@ -57,12 +57,12 @@ module.exports = {
         ja: '氷山と冷たい水面。水の表示を検証する記事のイメージ'
     },
     heroCaption: {
-        zh: '水源故事可以很动人，但判断质量要看标准、指标和证据。图 / SHENGSHUI',
-        en: 'A source story can be beautiful, but quality is judged by standards, indicators and evidence. Image / SHENGSHUI',
-        es: 'Una historia de origen puede ser bella, pero la calidad se juzga con normas, indicadores y evidencia. Imagen / SHENGSHUI',
-        fr: 'Une histoire de source peut être belle, mais la qualité se juge sur des normes, des indicateurs et des preuves. Image / SHENGSHUI',
-        de: 'Eine Quellengeschichte kann schön sein, aber Qualität wird an Normen, Indikatoren und Evidenz gemessen. Bild / SHENGSHUI',
-        ja: '水源の物語は美しくても、品質は基準・指標・根拠で判断します。画像 / SHENGSHUI'
+        zh: '水源故事可以很动人，但判断质量要看标准、指标和证据。',
+        en: 'A source story can be beautiful, but quality is judged by standards, indicators and evidence.',
+        es: 'Una historia de origen puede ser bella, pero la calidad se juzga con normas, indicadores y evidencia.',
+        fr: 'Une histoire de source peut être belle, mais la qualité se juge sur des normes, des indicateurs et des preuves.',
+        de: 'Eine Quellengeschichte kann schön sein, aber Qualität wird an Normen, Indikatoren und Evidenz gemessen.',
+        ja: '水源の物語は美しくても、品質は基準・指標・根拠で判断します。'
     },
     keyPoints: {
         zh: [

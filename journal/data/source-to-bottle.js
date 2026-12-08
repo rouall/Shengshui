@@ -57,12 +57,12 @@ module.exports = {
         ja: '水面と光。ボトリング工程記事のイメージ'
     },
     heroCaption: {
-        zh: '取水、灌装与包装，共同决定瓶中水的稳定性。图 / SHENGSHUI',
-        en: 'Extraction, filling and packaging together determine the stability of the water in the bottle. Image / SHENGSHUI',
-        es: 'Extracción, envasado y embalaje determinan juntos la estabilidad del agua embotellada. Imagen / SHENGSHUI',
-        fr: 'Extraction, remplissage et emballage déterminent ensemble la stabilité de l’eau en bouteille. Image / SHENGSHUI',
-        de: 'Entnahme, Abfüllung und Verpackung bestimmen gemeinsam die Stabilität des Wassers in der Flasche. Bild / SHENGSHUI',
-        ja: '取水・充填・包装が、ボトル内の水の安定性をともに決めます。画像 / SHENGSHUI'
+        zh: '取水、灌装与包装，共同决定瓶中水的稳定性。',
+        en: 'Extraction, filling and packaging together determine the stability of the water in the bottle.',
+        es: 'Extracción, envasado y embalaje determinan juntos la estabilidad del agua embotellada.',
+        fr: 'Extraction, remplissage et emballage déterminent ensemble la stabilité de l’eau en bouteille.',
+        de: 'Entnahme, Abfüllung und Verpackung bestimmen gemeinsam die Stabilität des Wassers in der Flasche.',
+        ja: '取水・充填・包装が、ボトル内の水の安定性をともに決めます。'
     },
     keyPoints: {
         zh: [

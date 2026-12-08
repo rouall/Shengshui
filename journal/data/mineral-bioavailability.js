@@ -57,12 +57,12 @@ module.exports = {
         ja: '水面と光。ミネラル吸収記事のイメージ'
     },
     heroCaption: {
-        zh: '水里的矿物质可以被吸收，但总量通常有限。图 / SHENGSHUI',
-        en: 'Minerals in water can be absorbed, but the total amount is usually limited. Image / SHENGSHUI',
-        es: 'Los minerales del agua pueden absorberse, pero la cantidad total suele ser limitada. Imagen / SHENGSHUI',
-        fr: 'Les minéraux de l’eau peuvent être absorbés, mais la quantité totale reste généralement limitée. Image / SHENGSHUI',
-        de: 'Mineralstoffe im Wasser können aufgenommen werden, die Gesamtmenge ist jedoch meist begrenzt. Bild / SHENGSHUI',
-        ja: '水のミネラルは吸収されますが、総量は通常限られています。画像 / SHENGSHUI'
+        zh: '水里的矿物质可以被吸收，但总量通常有限。',
+        en: 'Minerals in water can be absorbed, but the total amount is usually limited.',
+        es: 'Los minerales del agua pueden absorberse, pero la cantidad total suele ser limitada.',
+        fr: 'Les minéraux de l’eau peuvent être absorbés, mais la quantité totale reste généralement limitée.',
+        de: 'Mineralstoffe im Wasser können aufgenommen werden, die Gesamtmenge ist jedoch meist begrenzt.',
+        ja: '水のミネラルは吸収されますが、総量は通常限られています。'
     },
     keyPoints: {
         zh: [

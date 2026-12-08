@@ -399,7 +399,6 @@ function header(lang, ui, links) {
             <a class="brand" href="/">SHENGSHUI</a>
             <nav class="head-nav" aria-label="${esc(ui.navAria)}">
                 <a href="/">${esc(ui.home)}</a>
-                <a href="/products.html">${esc(ui.products)}</a>
                 <a href="${lang.hubPath}" aria-current="page">${esc(ui.journal)}</a>
                 ${langMenu(links, lang.code, ui.langLabel)}
             </nav>
@@ -805,6 +804,15 @@ function renderHub(lang) {
 
             <div class="hub-note">${ui.hubNote}</div>
 
+            <section class="guide-entry" aria-label="${esc(ui.products)}">
+                <div class="guide-entry-text">
+                    <div class="guide-entry-kicker">${esc(ui.products)}</div>
+                    <h2>${esc(ui.selection)}</h2>
+                    <p>${esc(ui.selectionText)}</p>
+                </div>
+                <a class="guide-entry-link" href="/products.html">${esc(ui.viewProducts)} <span aria-hidden="true">→</span></a>
+            </section>
+
             <section aria-label="${esc(ui.hubAll)}">
                 <ol class="hub-list">
                     ${items.map((item, index) => `<li class="hub-item">
@@ -829,14 +837,6 @@ function renderHub(lang) {
             <section>
                 <h2 class="hub-subhead">${esc(ui.whereStart)}</h2>
                 <p class="hub-subtext">${esc(ui.whereStartText)}</p>
-            </section>
-
-            <section class="related" aria-label="${esc(ui.selection)}">
-                <div class="related-head">
-                    <h2>${esc(ui.selection)}</h2>
-                    <a href="/products.html">${esc(ui.viewProducts)} →</a>
-                </div>
-                <p class="hub-subtext">${esc(ui.selectionText)}</p>
             </section>
         </div>
     </main>

@@ -57,12 +57,12 @@ module.exports = {
         ja: '氷山と水面。ボトル水の炭素排出記事のイメージ'
     },
     heroCaption: {
-        zh: '碳足迹不是“材质标签”，而是包装、运输、冷藏和回收的总和。图 / SHENGSHUI',
-        en: 'Carbon footprint is not a material label; it is packaging, transport, cooling and recycling combined. Image / SHENGSHUI',
-        es: 'La huella no es una etiqueta de material; es envase, transporte, frío y reciclaje combinados. Imagen / SHENGSHUI',
-        fr: 'L’empreinte n’est pas une étiquette de matériau ; c’est l’emballage, le transport, le froid et le recyclage réunis. Image / SHENGSHUI',
-        de: 'Der Fußabdruck ist kein Materialetikett, sondern Verpackung, Transport, Kühlung und Recycling zusammen. Bild / SHENGSHUI',
-        ja: '炭素排出は素材ラベルではなく、包装・輸送・冷蔵・リサイクルの合計です。画像 / SHENGSHUI'
+        zh: '碳足迹不是“材质标签”，而是包装、运输、冷藏和回收的总和。',
+        en: 'Carbon footprint is not a material label; it is packaging, transport, cooling and recycling combined.',
+        es: 'La huella no es una etiqueta de material; es envase, transporte, frío y reciclaje combinados.',
+        fr: 'L’empreinte n’est pas une étiquette de matériau ; c’est l’emballage, le transport, le froid et le recyclage réunis.',
+        de: 'Der Fußabdruck ist kein Materialetikett, sondern Verpackung, Transport, Kühlung und Recycling zusammen.',
+        ja: '炭素排出は素材ラベルではなく、包装・輸送・冷蔵・リサイクルの合計です。'
     },
     keyPoints: {
         zh: [

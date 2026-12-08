@@ -57,12 +57,12 @@ module.exports = {
         ja: '水滴と光。前夜の水・沸かし直した水の記事のイメージ'
     },
     heroCaption: {
-        zh: '隔夜水真正的风险，通常不是“亚硝酸盐”，而是微生物和存放条件。图 / SHENGSHUI',
-        en: 'The real risk of overnight water is usually not nitrite but microbes and storage conditions. Image / SHENGSHUI',
-        es: 'El riesgo real del agua de un día para otro no suele ser el nitrito, sino los microbios y el almacenamiento. Imagen / SHENGSHUI',
-        fr: 'Le vrai risque de l’eau de la veille n’est généralement pas le nitrite, mais les microbes et le stockage. Image / SHENGSHUI',
-        de: 'Das eigentliche Risiko von Wasser über Nacht ist meist nicht Nitrit, sondern Mikroben und Lagerung. Bild / SHENGSHUI',
-        ja: '前夜の水の本当のリスクは、通常「亜硝酸塩」ではなく、微生物と保存条件です。画像 / SHENGSHUI'
+        zh: '隔夜水真正的风险，通常不是“亚硝酸盐”，而是微生物和存放条件。',
+        en: 'The real risk of overnight water is usually not nitrite but microbes and storage conditions.',
+        es: 'El riesgo real del agua de un día para otro no suele ser el nitrito, sino los microbios y el almacenamiento.',
+        fr: 'Le vrai risque de l’eau de la veille n’est généralement pas le nitrite, mais les microbes et le stockage.',
+        de: 'Das eigentliche Risiko von Wasser über Nacht ist meist nicht Nitrit, sondern Mikroben und Lagerung.',
+        ja: '前夜の水の本当のリスクは、通常「亜硝酸塩」ではなく、微生物と保存条件です。'
     },
     keyPoints: {
         zh: [

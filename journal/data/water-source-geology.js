@@ -57,12 +57,12 @@ module.exports = {
         ja: '氷河と雪山。水源地の地質学記事のイメージ'
     },
     heroCaption: {
-        zh: '水源地的地质条件，决定了水的矿物指纹与稳定性。图 / SHENGSHUI',
-        en: 'The geology of a source shapes its mineral fingerprint and stability. Image / SHENGSHUI',
-        es: 'La geología de un manantial define su huella mineral y su estabilidad. Imagen / SHENGSHUI',
-        fr: 'La géologie d’une source façonne son empreinte minérale et sa stabilité. Image / SHENGSHUI',
-        de: 'Die Geologie einer Quelle prägt ihre mineralische Signatur und Stabilität. Bild / SHENGSHUI',
-        ja: '水源地の地質が、水のミネラル指紋と安定性を決めます。画像 / SHENGSHUI'
+        zh: '水源地的地质条件，决定了水的矿物指纹与稳定性。',
+        en: 'The geology of a source shapes its mineral fingerprint and stability.',
+        es: 'La geología de un manantial define su huella mineral y su estabilidad.',
+        fr: 'La géologie d’une source façonne son empreinte minérale et sa stabilité.',
+        de: 'Die Geologie einer Quelle prägt ihre mineralische Signatur und Stabilität.',
+        ja: '水源地の地質が、水のミネラル指紋と安定性を決めます。'
     },
     keyPoints: {
         zh: [

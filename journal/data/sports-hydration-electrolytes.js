@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'sports-hydration-electrolytes',
     date: '2026-12-06',
+    updated: '2026-12-09',
     hero: '/resource/images/water/photo-1507295386538-ddd5e86cd597.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '运动补水与电解质：汗液里到底丢了什么？运动饮料什么时候才需要',
-        en: 'Hydration and Electrolytes: What Sweat Actually Loses—and When You Need a Sports Drink',
+        en: 'Sweat, Electrolytes and Sports Drinks',
         es: 'Hidratación y electrolitos: qué pierde realmente el sudor y cuándo hace falta una bebida deportiva',
         fr: 'Hydratation et électrolytes : ce que la sueur perd vraiment, et quand une boisson sportive est utile',
         de: 'Hydration und Elektrolyte: Was Schweiß wirklich verliert – und wann ein Sportgetränk sinnvoll ist',

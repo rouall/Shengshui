@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'microplastics-drinking-water',
     date: '2026-12-03',
+    updated: '2026-12-09',
     hero: '/resource/images/water/photo-1615529328331-f8917597711f.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '微塑料与饮用水：瓶装水、自来水、玻璃瓶，证据到哪一步？',
-        en: 'Microplastics in Drinking Water: Bottled, Tap and Glass—What Does the Evidence Say?',
+        en: 'Microplastics in Drinking Water: What We Know',
         es: 'Microplásticos en el agua potable: botella, grifo y vidrio, ¿qué dice la evidencia?',
         fr: 'Microplastiques dans l’eau de boisson : bouteille, robinet et verre, que dit la preuve ?',
         de: 'Mikroplastik im Trinkwasser: Flasche, Leitungswasser und Glas – was sagt die Evidenz?',

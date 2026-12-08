@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'water-marketing-myths',
     date: '2026-11-28',
+    updated: '2026-12-09',
     hero: '/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '小分子水、富氧水、冰川水、水素水：哪些是科学，哪些是营销？',
-        en: 'Small-Cluster Water, Oxygenated Water, Glacier Water, Hydrogen Water: Science or Marketing?',
+        en: 'Small-Cluster, Oxygen, Glacier, Hydrogen Water?',
         es: 'Agua de clúster pequeño, agua enriquecida con oxígeno, agua de glaciar, agua de hidrógeno: ¿ciencia o marketing?',
         fr: 'Eau à petits clusters, eau enrichie en oxygène, eau de glacier, eau hydrogénée : science ou marketing ?',
         de: 'Kleinstcluster-Wasser, Sauerstoffwasser, Gletscherwasser, Wasserstoffwasser: Wissenschaft oder Marketing?',

@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'source-protection-system',
     date: '2026-12-07',
+    updated: '2026-12-09',
     hero: '/resource/images/water/photo-1497436072909-60f360e1d4b1.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '水源保护区为什么不能随便进？一瓶水背后的法律与监测',
-        en: 'Why Are Source Protection Zones Restricted? The Law and Monitoring Behind a Bottle',
+        en: 'Why Source Protection Zones Are Restricted',
         es: '¿Por qué están restringidas las zonas de protección de fuentes? La ley y el monitoreo detrás de una botella',
         fr: 'Pourquoi les zones de protection des sources sont-elles réglementées ? Le droit et la surveillance derrière une bouteille',
         de: 'Warum sind Wasserschutzgebiete eingeschränkt? Recht und Überwachung hinter einer Flasche',

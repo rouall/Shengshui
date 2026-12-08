@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'infant-formula-water',
     date: '2026-12-01',
+    updated: '2026-12-09',
     hero: '/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '婴儿冲奶粉用什么水？钠、氟、矿物质与煮沸的边界',
-        en: 'What Water Should You Use for Infant Formula? Sodium, Fluoride, Minerals and Boiling',
+        en: 'Water for Baby Formula: Sodium and Fluoride',
         es: '¿Qué agua usar para la fórmula infantil? Sodio, flúor, minerales y ebullición',
         fr: 'Quelle eau pour la préparation infantile ? Sodium, fluor, minéraux et ébullition',
         de: 'Welches Wasser für Säuglingsnahrung? Natrium, Fluor, Mineralstoffe und Abkochen',

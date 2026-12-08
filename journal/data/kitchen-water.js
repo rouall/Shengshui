@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'kitchen-water',
     date: '2026-12-05',
+    updated: '2026-12-09',
     hero: '/resource/images/water/photo-1615529328331-f8917597711f.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '厨房用水：煮饭、煲汤、和面、泡干货，该用什么水？',
-        en: 'Water in the Kitchen: Rice, Soup, Dough and Dried Ingredients',
+        en: 'Water in the Kitchen: Rice, Soup and Dough',
         es: 'El agua en la cocina: arroz, sopa, masa e ingredientes secos',
         fr: 'L’eau en cuisine : riz, soupe, pâte et ingrédients secs',
         de: 'Wasser in der Küche: Reis, Suppe, Teig und Trockenzutaten',

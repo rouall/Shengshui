@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'tea-coffee-water',
     date: '2026-11-28',
+    updated: '2026-12-09',
     hero: '/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '泡茶与冲咖啡的水：TDS、硬度、碱度如何改变一杯的味道',
-        en: 'Water for Tea and Coffee: How TDS, Hardness and Alkalinity Change the Cup',
+        en: 'Water for Tea and Coffee: TDS and Hardness',
         es: 'Agua para té y café: cómo el TDS, la dureza y la alcalinidad cambian la taza',
         fr: 'L’eau pour le thé et le café : comment le TDS, la dureté et l’alcalinité changent la tasse',
         de: 'Wasser für Tee und Kaffee: Wie TDS, Härte und Alkalität die Tasse verändern',

@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'water-source-geology',
     date: '2026-11-26',
+    updated: '2026-12-09',
     hero: '/resource/images/ice/photo-1459666644539-a9755287d6b0.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '水源地的地质学：水龄、含水层与补给区，如何决定一瓶水的性格',
-        en: 'The Geology of a Water Source: Aquifers, Recharge Areas and Water Age',
+        en: 'Water Source Geology: Aquifers and Water Age',
         es: 'La geología de un manantial: acuíferos, zonas de recarga y edad del agua',
         fr: 'La géologie d’une source : aquifères, zones de recharge et âge de l’eau',
         de: 'Die Geologie einer Wasserquelle: Grundwasserleiter, Einzugsgebiet und Wasseralter',

@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'why-expensive-water',
     date: '2026-11-29',
+    updated: '2026-12-09',
     hero: '/resource/images/water/photo-1497436072909-60f360e1d4b1.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '贵的水贵在哪？水源、工艺、包装与品牌溢价的拆解',
-        en: 'Why Is Expensive Water Expensive? Source, Process, Packaging and Brand Premium',
+        en: 'Why Is Expensive Water Expensive?',
         es: '¿Por qué es caro el agua cara? Origen, proceso, envase y prima de marca',
         fr: 'Pourquoi l’eau chère est-elle chère ? Source, procédé, emballage et prime de marque',
         de: 'Warum ist teures Wasser teuer? Quelle, Verfahren, Verpackung und Markenaufschlag',

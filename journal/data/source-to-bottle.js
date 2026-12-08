@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'source-to-bottle',
     date: '2026-11-25',
+    updated: '2026-12-09',
     hero: '/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '从水源到瓶装：灌装工艺如何影响水质与风味',
-        en: 'From Source to Bottle: How Filling and Packaging Shape Water Quality and Taste',
+        en: 'From Source to Bottle: Filling and Packaging',
         es: 'Del manantial a la botella: cómo el envasado influye en la calidad y el sabor del agua',
         fr: 'De la source à la bouteille : comment le conditionnement influence la qualité et le goût de l’eau',
         de: 'Von der Quelle zur Flasche: Wie Abfüllung und Verpackung Wasserqualität und Geschmack prägen',

@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'overnight-reboiled-water',
     date: '2026-12-01',
+    updated: '2026-12-09',
     hero: '/resource/images/water/photo-1615529328331-f8917597711f.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '隔夜水、千滚水、反复烧开的水，到底能不能喝？',
-        en: 'Overnight Water, Reboiled Water and Repeatedly Boiled Water: Can You Drink Them?',
+        en: 'Overnight and Reboiled Water: Safe to Drink?',
         es: 'Agua de un día para otro, agua recalentada y agua hervida varias veces: ¿se puede beber?',
         fr: 'Eau de la veille, eau rebouillie et eau bouillie plusieurs fois : peut-on la boire ?',
         de: 'Wasser über Nacht, wieder aufgekochtes und mehrfach gekochtes Wasser: Kann man es trinken?',

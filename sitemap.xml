@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shengshui.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -33,7 +34,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/journal.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -46,7 +47,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/en/journal.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -59,7 +60,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/es/journal.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -72,7 +73,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -85,7 +86,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/de/journal.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -98,7 +99,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -165,7 +166,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/journal/medication-water.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/medication-water.html"/>
@@ -175,10 +176,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/medication-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>水滴与光线，服药用水文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/medication-water.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/medication-water.html"/>
@@ -188,10 +193,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/medication-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Water droplet and light, illustration for the medication water article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/medication-water.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/medication-water.html"/>
@@ -201,10 +210,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/medication-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Gota de agua y luz, ilustración del artículo sobre agua y medicamentos</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/medication-water.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/medication-water.html"/>
@@ -214,10 +227,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/medication-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Goutte d’eau et lumière, illustration de l’article sur l’eau et les médicaments</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/medication-water.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/medication-water.html"/>
@@ -227,10 +244,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/medication-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Wassertropfen und Licht, Illustration zum Artikel über Medikamente und Wasser</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/medication-water.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/medication-water.html"/>
@@ -240,10 +261,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/medication-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/medication-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>水滴と光。薬と水の記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/bottled-water-carbon-footprint.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
@@ -253,10 +278,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>冰山与水面，瓶装水碳足迹文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/bottled-water-carbon-footprint.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
@@ -266,10 +295,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Iceberg and water, illustration for the bottled water carbon footprint article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/bottled-water-carbon-footprint.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
@@ -279,10 +312,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Iceberg y agua, ilustración del artículo sobre huella de carbono</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/bottled-water-carbon-footprint.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
@@ -292,10 +329,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Iceberg et eau, illustration de l’article sur l’empreinte carbone</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/bottled-water-carbon-footprint.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
@@ -305,10 +346,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Eisberg und Wasser, Illustration zum CO₂-Fußabdruck-Artikel</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/bottled-water-carbon-footprint.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
@@ -318,10 +363,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-carbon-footprint.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-carbon-footprint.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>氷山と水面。ボトル水の炭素排出記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/source-protection-system.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-protection-system.html"/>
@@ -331,10 +380,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-protection-system.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>湖泊与森林，水源保护区文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/source-protection-system.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-protection-system.html"/>
@@ -344,10 +397,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-protection-system.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>Lake and forest, illustration for the source protection article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/source-protection-system.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-protection-system.html"/>
@@ -357,10 +414,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-protection-system.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>Lago y bosque, ilustración del artículo sobre protección de fuentes</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/source-protection-system.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-protection-system.html"/>
@@ -370,10 +431,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-protection-system.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>Lac et forêt, illustration de l’article sur la protection des sources</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/source-protection-system.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-protection-system.html"/>
@@ -383,10 +448,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-protection-system.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>See und Wald, Illustration zum Quellenschutzartikel</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/source-protection-system.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-protection-system.html"/>
@@ -396,10 +465,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-protection-system.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-protection-system.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>湖と森。水源保護記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/sports-hydration-electrolytes.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
@@ -409,10 +482,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>海面与运动场景，运动补水文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/sports-hydration-electrolytes.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
@@ -422,10 +499,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>Sea surface and sport, illustration for the hydration article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/sports-hydration-electrolytes.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
@@ -435,10 +516,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>Superficie del mar y deporte, ilustración del artículo sobre hidratación</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/sports-hydration-electrolytes.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
@@ -448,10 +533,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>Surface de mer et sport, illustration de l’article sur l’hydratation</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/sports-hydration-electrolytes.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
@@ -461,10 +550,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>Meeresoberfläche und Sport, Illustration zum Hydrationsartikel</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/sports-hydration-electrolytes.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
@@ -474,10 +567,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/sports-hydration-electrolytes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sports-hydration-electrolytes.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>海面と運動。水分補給記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/kitchen-water.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/kitchen-water.html"/>
@@ -487,10 +584,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/kitchen-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>水面与光线，厨房用水文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/kitchen-water.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/kitchen-water.html"/>
@@ -500,10 +601,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/kitchen-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Water surface and light, illustration for the kitchen water article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/kitchen-water.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/kitchen-water.html"/>
@@ -513,10 +618,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/kitchen-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Superficie de agua y luz, ilustración del artículo sobre agua de cocina</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/kitchen-water.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/kitchen-water.html"/>
@@ -526,10 +635,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/kitchen-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Surface d’eau et lumière, illustration de l’article sur l’eau de cuisine</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/kitchen-water.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/kitchen-water.html"/>
@@ -539,10 +652,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/kitchen-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Wasseroberfläche und Licht, Illustration zum Küchenwasser-Artikel</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/kitchen-water.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/kitchen-water.html"/>
@@ -552,10 +669,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/kitchen-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/kitchen-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>水面と光。キッチンの水の記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/water-filter-maintenance.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
@@ -565,10 +686,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>水面与光线，净水器维护文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/water-filter-maintenance.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
@@ -578,10 +703,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Water surface and light, illustration for the filter maintenance article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/water-filter-maintenance.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
@@ -591,10 +720,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Superficie de agua y luz, ilustración del artículo sobre mantenimiento de filtros</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/water-filter-maintenance.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
@@ -604,10 +737,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Surface d’eau et lumière, illustration de l’article sur l’entretien des filtres</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/water-filter-maintenance.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
@@ -617,10 +754,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Wasseroberfläche und Licht, Illustration zum Filterwartungsartikel</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/water-filter-maintenance.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
@@ -630,10 +771,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-filter-maintenance.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-filter-maintenance.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>水面と光。浄水器メンテナンス記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/microplastics-drinking-water.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
@@ -643,10 +788,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>水面与气泡，微塑料与饮用水文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/microplastics-drinking-water.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
@@ -656,10 +805,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Water surface and bubbles, illustration for the microplastics article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/microplastics-drinking-water.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
@@ -669,10 +822,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Superficie de agua y burbujas, ilustración del artículo sobre microplásticos</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/microplastics-drinking-water.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
@@ -682,10 +839,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Surface d’eau et bulles, illustration de l’article sur les microplastiques</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/microplastics-drinking-water.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
@@ -695,10 +856,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Wasseroberfläche und Blasen, Illustration zum Mikroplastik-Artikel</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/microplastics-drinking-water.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
@@ -708,10 +873,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/microplastics-drinking-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/microplastics-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>水面と泡。マイクロプラスチック記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/water-standards-comparison.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-standards-comparison.html"/>
@@ -721,10 +890,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-standards-comparison.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>湖面与光线，水标准对比文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/water-standards-comparison.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-standards-comparison.html"/>
@@ -734,10 +907,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-standards-comparison.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>Lake surface and light, illustration for the water standards article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/water-standards-comparison.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-standards-comparison.html"/>
@@ -747,10 +924,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-standards-comparison.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>Superficie de lago y luz, ilustración del artículo sobre normas del agua</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/water-standards-comparison.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-standards-comparison.html"/>
@@ -760,10 +941,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-standards-comparison.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>Surface de lac et lumière, illustration de l’article sur les normes de l’eau</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/water-standards-comparison.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-standards-comparison.html"/>
@@ -773,10 +958,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-standards-comparison.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>Seefläche und Licht, Illustration zum Artikel über Wassernormen</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/water-standards-comparison.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-standards-comparison.html"/>
@@ -786,10 +975,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-standards-comparison.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-standards-comparison.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>湖面と光。水基準の比較記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/water-tasting-pairing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
@@ -799,10 +992,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>冰山与冷冽水面，品水与配餐文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/water-tasting-pairing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
@@ -812,10 +1009,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Iceberg and cold water, illustration for the water tasting article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/water-tasting-pairing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
@@ -825,10 +1026,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Iceberg y agua fría, ilustración del artículo sobre cata de agua</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/water-tasting-pairing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
@@ -838,10 +1043,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Iceberg et eau froide, illustration de l’article sur la dégustation de l’eau</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/water-tasting-pairing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
@@ -851,10 +1060,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Eisberg und kaltes Wasser, Illustration zum Artikel über Wasserverkostung</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/water-tasting-pairing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
@@ -864,10 +1077,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-tasting-pairing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-tasting-pairing.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>氷山と冷たい水面。水のテイスティング記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/overnight-reboiled-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
@@ -877,10 +1094,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>水滴与光线，隔夜水与千滚水文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/overnight-reboiled-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
@@ -890,10 +1111,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Water droplet and light, illustration for the overnight and reboiled water article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/overnight-reboiled-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
@@ -903,10 +1128,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Gota de agua y luz, ilustración del artículo sobre agua de un día para otro</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/overnight-reboiled-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
@@ -916,10 +1145,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Goutte d’eau et lumière, illustration de l’article sur l’eau de la veille</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/overnight-reboiled-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
@@ -929,10 +1162,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>Wassertropfen und Licht, Illustration zum Artikel über Wasser über Nacht</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/overnight-reboiled-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
@@ -942,10 +1179,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/overnight-reboiled-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/overnight-reboiled-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1615529328331-f8917597711f.avif</image:loc>
+      <image:title>水滴と光。前夜の水・沸かし直した水の記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/infant-formula-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/infant-formula-water.html"/>
@@ -955,10 +1196,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/infant-formula-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>水面与光线，婴儿冲调用水文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/infant-formula-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/infant-formula-water.html"/>
@@ -968,10 +1213,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/infant-formula-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Water surface and light, illustration for the infant formula water article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/infant-formula-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/infant-formula-water.html"/>
@@ -981,10 +1230,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/infant-formula-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Superficie de agua y luz, ilustración del artículo sobre agua para fórmula infantil</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/infant-formula-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/infant-formula-water.html"/>
@@ -994,10 +1247,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/infant-formula-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Surface d’eau et lumière, illustration de l’article sur l’eau pour préparation infantile</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/infant-formula-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/infant-formula-water.html"/>
@@ -1007,10 +1264,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/infant-formula-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Wasseroberfläche und Licht, Illustration zum Artikel über Wasser für Säuglingsnahrung</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/infant-formula-water.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/infant-formula-water.html"/>
@@ -1020,10 +1281,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/infant-formula-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/infant-formula-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>水面と光。乳児用調製粉乳の水の記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/why-expensive-water.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/why-expensive-water.html"/>
@@ -1033,10 +1298,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/why-expensive-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>湖面与光线，贵的水价格拆解文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/why-expensive-water.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/why-expensive-water.html"/>
@@ -1046,10 +1315,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/why-expensive-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>Lake surface and light, illustration for the price of water article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/why-expensive-water.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/why-expensive-water.html"/>
@@ -1059,10 +1332,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/why-expensive-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>Superficie de lago y luz, ilustración del artículo sobre el precio del agua</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/why-expensive-water.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/why-expensive-water.html"/>
@@ -1072,10 +1349,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/why-expensive-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>Surface de lac et lumière, illustration de l’article sur le prix de l’eau</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/why-expensive-water.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/why-expensive-water.html"/>
@@ -1085,10 +1366,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/why-expensive-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>Seefläche und Licht, Illustration zum Artikel über Wasserpreise</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/why-expensive-water.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/why-expensive-water.html"/>
@@ -1098,10 +1383,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/why-expensive-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/why-expensive-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1497436072909-60f360e1d4b1.avif</image:loc>
+      <image:title>湖面と光。水の価格を分解する記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/tea-coffee-water.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/tea-coffee-water.html"/>
@@ -1111,10 +1400,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/tea-coffee-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>水滴与光线，泡茶与冲咖啡用水文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/tea-coffee-water.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/tea-coffee-water.html"/>
@@ -1124,10 +1417,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/tea-coffee-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Water droplet and light, illustration for the brewing water article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/tea-coffee-water.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/tea-coffee-water.html"/>
@@ -1137,10 +1434,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/tea-coffee-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Gota de agua y luz, ilustración del artículo sobre agua de infusión</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/tea-coffee-water.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/tea-coffee-water.html"/>
@@ -1150,10 +1451,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/tea-coffee-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Goutte d’eau et lumière, illustration de l’article sur l’eau d’infusion</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/tea-coffee-water.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/tea-coffee-water.html"/>
@@ -1163,10 +1468,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/tea-coffee-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>Wassertropfen und Licht, Illustration zum Artikel über Aufgusswasser</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/tea-coffee-water.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/tea-coffee-water.html"/>
@@ -1176,10 +1485,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/tea-coffee-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/tea-coffee-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif</image:loc>
+      <image:title>水滴と光。抽出用水の記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/water-marketing-myths.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-marketing-myths.html"/>
@@ -1189,10 +1502,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-marketing-myths.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>冰山与冷冽水面，水概念辨析文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/water-marketing-myths.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-marketing-myths.html"/>
@@ -1202,10 +1519,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-marketing-myths.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Iceberg and cold water, illustration for the water claims article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/water-marketing-myths.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-marketing-myths.html"/>
@@ -1215,10 +1536,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-marketing-myths.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Iceberg y agua fría, ilustración del artículo sobre afirmaciones del agua</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/water-marketing-myths.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-marketing-myths.html"/>
@@ -1228,10 +1553,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-marketing-myths.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Iceberg et eau froide, illustration de l’article sur les allégations de l’eau</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/water-marketing-myths.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-marketing-myths.html"/>
@@ -1241,10 +1570,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-marketing-myths.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>Eisberg und kaltes Wasser, Illustration zum Artikel über Wasseraussagen</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/water-marketing-myths.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-marketing-myths.html"/>
@@ -1254,10 +1587,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-marketing-myths.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-marketing-myths.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif</image:loc>
+      <image:title>氷山と冷たい水面。水の表示を検証する記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/home-water-treatment.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/home-water-treatment.html"/>
@@ -1267,10 +1604,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/home-water-treatment.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>水面与光线，家庭用水文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/home-water-treatment.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/home-water-treatment.html"/>
@@ -1280,10 +1621,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/home-water-treatment.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Water surface and light, illustration for the home water article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/home-water-treatment.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/home-water-treatment.html"/>
@@ -1293,10 +1638,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/home-water-treatment.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Superficie de agua y luz, ilustración del artículo sobre agua doméstica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/home-water-treatment.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/home-water-treatment.html"/>
@@ -1306,10 +1655,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/home-water-treatment.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Surface d’eau et lumière, illustration de l’article sur l’eau domestique</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/home-water-treatment.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/home-water-treatment.html"/>
@@ -1319,10 +1672,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/home-water-treatment.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Wasseroberfläche und Licht, Illustration zum Artikel über Wasser zu Hause</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/home-water-treatment.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/home-water-treatment.html"/>
@@ -1332,10 +1689,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/home-water-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/home-water-treatment.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>水面と光。家庭の水の記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/water-source-geology.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
@@ -1345,10 +1706,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1459666644539-a9755287d6b0.avif</image:loc>
+      <image:title>冰川与雪山，水源地地质文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/water-source-geology.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
@@ -1358,10 +1723,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1459666644539-a9755287d6b0.avif</image:loc>
+      <image:title>Glaciers and snow mountains, illustration for the water source geology article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/water-source-geology.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
@@ -1371,10 +1740,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1459666644539-a9755287d6b0.avif</image:loc>
+      <image:title>Glaciares y montañas nevadas, ilustración del artículo sobre geología de manantiales</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/water-source-geology.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
@@ -1384,10 +1757,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1459666644539-a9755287d6b0.avif</image:loc>
+      <image:title>Glaciers et montagnes enneigées, illustration de l’article sur la géologie des sources</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/water-source-geology.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
@@ -1397,10 +1774,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1459666644539-a9755287d6b0.avif</image:loc>
+      <image:title>Gletscher und Schneeberge, Illustration zum Artikel über die Geologie von Wasserquellen</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/water-source-geology.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/water-source-geology.html"/>
@@ -1410,10 +1791,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/water-source-geology.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/water-source-geology.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/ice/photo-1459666644539-a9755287d6b0.avif</image:loc>
+      <image:title>氷河と雪山。水源地の地質学記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/mineral-bioavailability.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
@@ -1423,10 +1808,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>水面与光斑，矿物质吸收文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/mineral-bioavailability.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
@@ -1436,10 +1825,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>Water surface and light, illustration for the mineral absorption article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/mineral-bioavailability.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
@@ -1449,10 +1842,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>Superficie de agua y luz, ilustración del artículo sobre absorción de minerales</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/mineral-bioavailability.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
@@ -1462,10 +1859,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>Surface d’eau et lumière, illustration de l’article sur l’absorption des minéraux</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/mineral-bioavailability.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
@@ -1475,10 +1876,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>Wasseroberfläche und Licht, Illustration zum Artikel über Mineralstoffaufnahme</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/mineral-bioavailability.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
@@ -1488,10 +1893,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/mineral-bioavailability.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/mineral-bioavailability.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1507295386538-ddd5e86cd597.avif</image:loc>
+      <image:title>水面と光。ミネラル吸収記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/source-to-bottle.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
@@ -1501,10 +1910,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>水面与光线，瓶装水工艺文章的配图</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/en/journal/source-to-bottle.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
@@ -1514,10 +1927,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Water surface and light, illustration for the bottling process article</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/es/journal/source-to-bottle.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
@@ -1527,10 +1944,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Superficie de agua y luz, ilustración del artículo sobre el proceso de envasado</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal/source-to-bottle.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
@@ -1540,10 +1961,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Surface d’eau et lumière, illustration de l’article sur le conditionnement</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/de/journal/source-to-bottle.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
@@ -1553,10 +1978,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>Wasseroberfläche und Licht, Illustration zum Artikel über Abfüllung</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal/source-to-bottle.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/source-to-bottle.html"/>
@@ -1566,5 +1995,9 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/source-to-bottle.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/source-to-bottle.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif</image:loc>
+      <image:title>水面と光。ボトリング工程記事のイメージ</image:title>
+    </image:image>
   </url>
 </urlset>

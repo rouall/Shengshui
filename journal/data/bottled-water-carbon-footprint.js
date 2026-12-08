@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'bottled-water-carbon-footprint',
     date: '2026-12-07',
+    updated: '2026-12-09',
     hero: '/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '瓶装水的碳足迹：PET、玻璃、铝罐与本地水',
-        en: 'The Carbon Footprint of Bottled Water: PET, Glass, Aluminum and Local Water',
+        en: 'Bottled Water\'s Carbon Footprint: PET vs Glass',
         es: 'La huella de carbono del agua embotellada: PET, vidrio, aluminio y agua local',
         fr: 'L’empreinte carbone de l’eau embouteillée : PET, verre, aluminium et eau locale',
         de: 'Der CO₂-Fußabdruck von Flaschenwasser: PET, Glas, Aluminium und lokales Wasser',

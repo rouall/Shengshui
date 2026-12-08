@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'mineral-bioavailability',
     date: '2026-11-26',
+    updated: '2026-12-09',
     hero: '/resource/images/water/photo-1507295386538-ddd5e86cd597.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '矿泉水里的矿物质，人体真的能吸收吗？',
-        en: 'Can Your Body Actually Absorb the Minerals in Mineral Water?',
+        en: 'Can You Absorb Minerals From Water?',
         es: '¿El cuerpo absorbe realmente los minerales del agua mineral?',
         fr: 'Les minéraux de l’eau minérale sont-ils réellement absorbés ?',
         de: 'Werden die Mineralstoffe aus Mineralwasser wirklich aufgenommen?',

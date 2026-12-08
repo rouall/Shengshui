@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'medication-water',
     date: '2026-12-08',
+    updated: '2026-12-09',
     hero: '/resource/images/dew/photo-1591095595140-5d351fde3f1a.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '服药用什么水？茶、咖啡、牛奶、果汁与药物的相互作用',
-        en: 'What Water Should You Take Medicine With? Tea, Coffee, Milk, Juice and Drug Interactions',
+        en: 'What Water Should You Take Medicine With?',
         es: '¿Con qué agua se toma un medicamento? Té, café, leche, zumo e interacciones',
         fr: 'Avec quelle eau prendre un médicament ? Thé, café, lait, jus et interactions',
         de: 'Mit welchem Wasser Medikamente einnehmen? Tee, Kaffee, Milch, Saft und Wechselwirkungen',

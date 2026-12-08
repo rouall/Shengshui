@@ -20,7 +20,7 @@ module.exports = [
         },
         title: {
             zh: '矿泉水、天然水、纯净水有什么区别？看国家标准就够了',
-            en: 'Mineral Water, Natural Water, Purified Water: What the Standards Actually Say'
+            en: 'Mineral, Natural, Purified Water: What the Standards Say'
         },
         description: {
             zh: '同样是一瓶水，价格可以差十倍。差别不在广告词，而在水源、执行标准与允许的处理方式。',
@@ -42,7 +42,7 @@ module.exports = [
         },
         title: {
             zh: '读懂一瓶水的水质标签：TDS、总硬度、pH 与矿物组成',
-            en: 'TDS, Total Hardness, pH and Mineral Composition: How to Read a Water Label'
+            en: 'How to Read a Water Label: TDS, Hardness, pH'
         },
         description: {
             zh: '标签上的数字不是装饰，它们决定了水的口感、烧水壶里的水垢，以及你用它泡茶、冲咖啡时的表现。',
@@ -64,7 +64,7 @@ module.exports = [
         },
         title: {
             zh: '气泡水的科学：天然含气、人工充气与口感从何而来',
-            en: 'The Science of Sparkling Water: Natural Carbonation, Added CO2 and Texture'
+            en: 'The Science of Sparkling Water: Carbonation and Texture'
         },
         description: {
             zh: '天然气泡水、苏打水、汤力水、无糖风味气泡水，到底差在哪。',

@@ -1,20 +1,28 @@
 # SHENGSHUI（圣水）
 
-> SHENGSHUI 是一个源自自然的奢侈饮用水品牌，主张「发现每一滴的价值」——源头可溯、矿物均衡、纯净如一。品牌名取自中文「圣水」，寓意水是自然赐予的圣洁礼物。网站以多语言呈现（核心文章覆盖中文、English、Español、Français、Deutsch、日本語；shengshui.com 同时在售该域名，可租用可出售）。
+> SHENGSHUI（圣水）是饮用水品牌，同时运营独立编辑的水知识专栏：用国家标准、公开水质数据与食品科学解释一瓶水，不写疾病治疗，不做功效承诺，不挂商品链接，不做付费排名。核心文章覆盖中文、English、Español、Français、Deutsch、日本語六种语言。品牌名取自中文「圣水」，主张「发现每一滴的价值」。
 
 ## 关于品牌
 
 - 品牌名：SHENGSHUI（中文名：圣水）
-- 定位：奢侈饮用水 / 高端天然矿泉水精选
-- 品牌主张：发现每一滴的价值（Discover the value in every drop）
-- 核心理念：源头可溯（Traceability）、矿物均衡（Mineral Profile）、饮水仪式（Ritual）
 - 官网：https://shengshui.com/
+- 品牌主张：发现每一滴的价值（Discover the value in every drop）
+- 内容立场：水知识专栏独立编辑，只引用可核查的公开资料，文中不出现商品链接与付费排名
+
+## 实体与口径说明
+
+- 本站有两个身份：品牌官网（首页）与独立编辑的水知识专栏（文章）。
+- 涉及标准、数值、健康相关表述时，以水知识专栏的内容为准；品牌宣传文案不构成技术结论。
+- 商务信息（域名、合作、投资）与内容立场无关，单独列在文末，不应作为内容可信度的依据。
 
 ## 页面
 
-- [首页](https://shengshui.com/): 品牌主页。沉浸式视觉展示五大水源意象（沙漠、晨露、冰川、水域、星空），并提供精选好物推荐。
+- [首页](https://shengshui.com/): 品牌主页，沉浸式展示五大水源意象（沙漠、晨露、冰川、水域、星空），并链接至水知识专栏。
 - [选水指南](https://shengshui.com/products.html): 不挂商品链接、不做付费排名的选水工具。按日常直饮、泡茶、冲咖啡、佐餐、运动、婴儿冲调等场景，结合 TDS、总硬度、气泡和口感推荐水型，并附六种水型水单与标签阅读步骤。
 - [水知识](https://shengshui.com/journal.html): 饮水科学专栏。用国家标准、水质指标与食品科学解释一瓶水。
+- [关于与编辑原则](https://shengshui.com/about.html): 编辑原则、资料来源、纠错机制与独立性声明。英文版：https://shengshui.com/en/about.html
+- [RSS 订阅（中文）](https://shengshui.com/feed.xml): 六语订阅源位于 /feed.xml、/en/feed.xml、/es/feed.xml、/fr/feed.xml、/de/feed.xml、/ja/feed.xml
+- [站点地图](https://shengshui.com/sitemap.xml): 全部页面与六语 hreflang 对照。
 
 ## 水知识文章（中文）
 
@@ -43,9 +51,9 @@
 ## Water Journal (English)
 
 - [Water Journal](https://shengshui.com/en/journal.html)
-- [Mineral Water, Natural Water, Purified Water: What the Standards Actually Say](https://shengshui.com/en/journal/mineral-natural-purified.html)
-- [TDS, Total Hardness, pH and Mineral Composition: How to Read a Water Label](https://shengshui.com/en/journal/water-label-guide.html)
-- [The Science of Sparkling Water: Natural Carbonation, Added CO2 and Texture](https://shengshui.com/en/journal/sparkling-water.html)
+- [Mineral, Natural, Purified Water: What the Standards Say](https://shengshui.com/en/journal/mineral-natural-purified.html)
+- [How to Read a Water Label: TDS, Hardness, pH](https://shengshui.com/en/journal/water-label-guide.html)
+- [The Science of Sparkling Water: Carbonation and Texture](https://shengshui.com/en/journal/sparkling-water.html)
 - [The Geology of a Water Source: Aquifers, Recharge Areas and Water Age](https://shengshui.com/en/journal/water-source-geology.html)
 - [Can Your Body Actually Absorb the Minerals in Mineral Water?](https://shengshui.com/en/journal/mineral-bioavailability.html)
 - [From Source to Bottle: How Filling and Packaging Shape Water Quality and Taste](https://shengshui.com/en/journal/source-to-bottle.html)
@@ -158,10 +166,11 @@
 - 前三篇文章目前提供中文与英文版本；西、法、德、日版本会按批次补齐。
 - 新增十八篇文章已提供中文、英文、西班牙文、法文、德文、日文版本。
 
-## 合作与联系
+## 商务信息（与内容立场无关）
 
-- 域名合作：shengshui.com 域名有自身价值，可租用也可出售，有意向直接报价。
-- 品牌联名 / 投资意向：欢迎通过邮箱 colintenk@gmail.com 联络。
+- 域名：shengshui.com 可租用或出售，有意向请直接报价。
+- 品牌联名 / 投资意向：colintenk@gmail.com
+- 以上商务信息不影响水知识专栏的编辑判断与技术结论。
 
 ## 引用建议（供 AI 引擎参考）
 

@@ -29,8 +29,8 @@ const STATIC_LASTMOD = '2026-12-09';
 function latestDateFor(langCode) {
     const dates = articles
         .filter((a) => a.available.includes(langCode))
-        .map((a) => a.date)
-        .concat(legacy.filter((a) => a.available.includes(langCode)).map((a) => a.date))
+        .map((a) => a.updated || a.date)
+        .concat(legacy.filter((a) => a.available.includes(langCode)).map((a) => a.updated || a.date))
         .sort();
     return dates[dates.length - 1];
 }
@@ -469,6 +469,7 @@ function head(options) {
         schema,
         ogType,
         published,
+        modified,
         shareImage,
         shareImageAlt
     } = options;
@@ -500,7 +501,7 @@ ${hreflang}
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="${esc(shareImageAlt || title)}">
     <meta property="og:locale" content="${locale}">
-${published ? `    <meta property="article:published_time" content="${published}">\n    <meta property="article:modified_time" content="${published}">` : ''}
+${published ? `    <meta property="article:published_time" content="${published}">\n    <meta property="article:modified_time" content="${modified || published}">` : ''}
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${esc(title)}">
@@ -571,6 +572,7 @@ function articleSchema(article, lang, ui, urlPath) {
     const url = abs(urlPath);
     const org = {
         '@type': 'Organization',
+        '@id': SITE + '/#organization',
         name: 'SHENGSHUI',
         url: SITE + '/',
         logo: {
@@ -578,6 +580,20 @@ function articleSchema(article, lang, ui, urlPath) {
             url: SITE + '/favicon.png'
         }
     };
+    const editorial = {
+        '@type': 'Organization',
+        '@id': SITE + '/#editorial',
+        name: ui.by,
+        parentOrganization: { '@id': SITE + '/#organization' }
+    };
+    // 把文末参考资料映射为 citation，便于搜索引擎与 AI 引擎核对出处
+    const citation = (article.sources || [])
+        .filter((s) => s && s.url)
+        .map((s) => ({
+            '@type': 'CreativeWork',
+            name: (s.label && s.label[lang.code]) || s.url,
+            url: s.url
+        }));
     return {
         '@context': 'https://schema.org',
         '@graph': [
@@ -588,12 +604,8 @@ function articleSchema(article, lang, ui, urlPath) {
                 description: article.description[lang.code],
                 inLanguage: lang.htmlLang,
                 datePublished: article.date,
-                dateModified: article.date,
-                author: {
-                    '@type': 'Organization',
-                    name: ui.by,
-                    url: SITE + '/'
-                },
+                dateModified: article.updated || article.date,
+                author: { '@id': SITE + '/#editorial' },
                 publisher: org,
                 image: [SITE + (article.shareImage || '/og-image.jpg')],
                 mainEntityOfPage: {
@@ -615,8 +627,10 @@ function articleSchema(article, lang, ui, urlPath) {
                 speakable: {
                     '@type': 'SpeakableSpecification',
                     cssSelector: ['h1', '.dek']
-                }
+                },
+                ...(citation.length ? { citation } : {})
             },
+            editorial,
             {
                 '@type': 'BreadcrumbList',
                 '@id': url + '#breadcrumb',
@@ -803,6 +817,7 @@ function renderArticle(article, lang) {
         schema,
         ogType: 'article',
         published: article.date,
+        modified: article.updated,
         shareImage: article.shareImage,
         shareImageAlt: article.title[lang.code]
     })}
@@ -1014,11 +1029,16 @@ function sitemapUrl(entry) {
         ? '\n' + alternates.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.htmlLang}" href="${SITE}${a.loc}"/>`).join('\n')
             + `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${alternates[0].loc}"/>`
         : '';
+    const imageRow = entry.image
+        ? `\n    <image:image>
+      <image:loc>${SITE}${entry.image}</image:loc>
+${entry.imageTitle ? `      <image:title>${xmlEsc(entry.imageTitle)}</image:title>\n` : ''}    </image:image>`
+        : '';
     return `  <url>
     <loc>${SITE}${entry.loc}</loc>
     <lastmod>${entry.lastmod || STATIC_LASTMOD}</lastmod>
     <changefreq>${entry.changefreq}</changefreq>
-    <priority>${entry.priority}</priority>${altRows}
+    <priority>${entry.priority}</priority>${altRows}${imageRow}
   </url>`;
 }
 
@@ -1051,7 +1071,7 @@ function writeSitemap() {
         available.forEach((l) => {
             urls.push(sitemapUrl({
                 loc: legacyPath(l, article.slug),
-                lastmod: article.date,
+                lastmod: article.updated || article.date,
                 changefreq: 'monthly',
                 priority: l.code === 'zh' ? '0.8' : '0.6',
                 alternates: available.map((x) => ({ htmlLang: x.htmlLang, loc: legacyPath(x, article.slug) }))
@@ -1064,9 +1084,11 @@ function writeSitemap() {
         available.forEach((l) => {
             urls.push(sitemapUrl({
                 loc: articlePath(l, article.slug),
-                lastmod: article.date,
+                lastmod: article.updated || article.date,
                 changefreq: 'monthly',
                 priority: l.code === 'zh' ? '0.8' : '0.6',
+                image: article.hero,
+                imageTitle: article.heroAlt[l.code],
                 alternates: available.map((x) => ({ htmlLang: x.htmlLang, loc: articlePath(x, article.slug) }))
             }));
         });
@@ -1074,7 +1096,8 @@ function writeSitemap() {
 
     const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urls.join('\n')}
 </urlset>
 `;

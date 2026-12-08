@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'water-standards-comparison',
     date: '2026-12-03',
+    updated: '2026-12-09',
     hero: '/resource/images/water/photo-1497436072909-60f360e1d4b1.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '中国、欧盟、美国、WHO：一杯水的标准有什么不同？',
-        en: 'China, the EU, the US and WHO: How Do Drinking-Water Standards Differ?',
+        en: 'China, EU, US and WHO: Water Standards',
         es: 'China, la UE, EE. UU. y la OMS: ¿en qué difieren las normas del agua potable?',
         fr: 'Chine, UE, États-Unis et OMS : en quoi les normes de l’eau potable diffèrent-elles ?',
         de: 'China, EU, USA und WHO: Wie unterscheiden sich Trinkwassernormen?',

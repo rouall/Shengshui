@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'water-tasting-pairing',
     date: '2026-12-02',
+    updated: '2026-12-09',
     hero: '/resource/images/ice/photo-1494564605686-2e931f77a8e2.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '如何专业地品水：温度、杯型、矿物感与食物搭配',
-        en: 'How to Taste Water Professionally: Temperature, Glassware, Minerality and Food Pairing',
+        en: 'How to Taste Water: Temperature and Glassware',
         es: 'Cómo catar el agua con criterio: temperatura, copa, mineralidad y maridaje',
         fr: 'Comment déguster l’eau avec méthode : température, verre, minéralité et accords',
         de: 'Wasser professionell verkosten: Temperatur, Glas, Mineralität und Speisenbegleitung',

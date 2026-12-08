@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'water-filter-maintenance',
     date: '2026-12-05',
+    updated: '2026-12-09',
     hero: '/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '净水器滤芯怎么选、多久换？外加自来水异味的诊断顺序',
-        en: 'Water Filter Cartridges: How to Choose, When to Replace—and How to Diagnose Tap Water Odors',
+        en: 'Filter Cartridges: Choosing and Replacing',
         es: 'Cartuchos de filtro: cómo elegir, cuándo cambiar y cómo diagnosticar olores del agua del grifo',
         fr: 'Cartouches de filtre : comment choisir, quand remplacer, et comment diagnostiquer les odeurs de l’eau du robinet',
         de: 'Filterkartuschen: auswählen, wechseln – und Leitungswassergerüche richtig diagnostizieren',

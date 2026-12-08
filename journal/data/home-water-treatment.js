@@ -6,6 +6,7 @@
 module.exports = {
     slug: 'home-water-treatment',
     date: '2026-11-27',
+    updated: '2026-12-09',
     hero: '/resource/images/water/photo-1617404962988-b0d6a45b2d20.avif',
     available: ['zh', 'en', 'es', 'fr', 'de', 'ja'],
     category: {
@@ -26,7 +27,7 @@ module.exports = {
     },
     title: {
         zh: '家里的水怎么选：自来水、净水器、软水机与反渗透的边界',
-        en: 'Water at Home: Tap, Filters, Softeners and Reverse Osmosis',
+        en: 'Home Water: Tap, Filters, Softeners, RO',
         es: 'El agua en casa: grifo, filtros, descalcificadores y ósmosis inversa',
         fr: 'L’eau à la maison : robinet, filtres, adoucisseurs et osmose inverse',
         de: 'Wasser zu Hause: Leitungswasser, Filter, Enthärter und Umkehrosmose',

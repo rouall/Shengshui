@@ -5,8 +5,24 @@
     <link>https://shengshui.com/ja/journal.html</link>
     <description>SHENGSHUI Water Journal：基準・水質・食品科学で一本の水を説明します。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>硬水と水垢：ケトル・シャワーヘッド・給湯器の扱い方</title>
+      <link>https://shengshui.com/ja/journal/hard-water-scale.html</link>
+      <guid isPermaLink="true">https://shengshui.com/ja/journal/hard-water-scale.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>硬度と水垢</category>
+      <description>硬度は炭酸カルシウム換算で表し、120 mg/L を超えると硬水です。水垢は汚れではありませんが、熱交換を妨げ、機器の寿命を縮めます。</description>
+    </item>
+    <item>
+      <title>古い建物の水道水：鉛・銅・鉄管の見分け方</title>
+      <link>https://shengshui.com/ja/journal/old-pipe-lead-copper.html</link>
+      <guid isPermaLink="true">https://shengshui.com/ja/journal/old-pipe-lead-copper.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>配管と水質</category>
+      <description>亜鉛めっき鋼管、真鍮の継手、鉛はんだ、屋上タンクは古い建物の水質を左右します。鉛に安全な量はなく、煮沸でも除去できません。</description>
+    </item>
     <item>
       <title>薬は何で飲む？お茶・コーヒー・牛乳・ジュースと薬の相互作用</title>
       <link>https://shengshui.com/ja/journal/medication-water.html</link>

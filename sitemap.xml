@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shengshui.com/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/journal.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/en/journal.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -60,7 +60,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/es/journal.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/de/journal.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -163,6 +163,210 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sparkling-water.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/sparkling-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sparkling-water.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/hard-water-scale.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1457269449834-928af64c684d.avif</image:loc>
+      <image:title>冰晶特写，硬水与水垢文章的配图</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/hard-water-scale.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1457269449834-928af64c684d.avif</image:loc>
+      <image:title>Close-up of ice crystals, illustration for the hard water and scale article</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/es/journal/hard-water-scale.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1457269449834-928af64c684d.avif</image:loc>
+      <image:title>Primer plano de cristales de hielo, ilustración del artículo sobre agua dura y cal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/fr/journal/hard-water-scale.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1457269449834-928af64c684d.avif</image:loc>
+      <image:title>Gros plan sur des cristaux de glace, illustration de l’article sur l’eau dure et le calcaire</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/de/journal/hard-water-scale.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1457269449834-928af64c684d.avif</image:loc>
+      <image:title>Nahaufnahme von Eiskristallen, Illustration zum Artikel über hartes Wasser und Kalk</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/ja/journal/hard-water-scale.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/hard-water-scale.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/hard-water-scale.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1457269449834-928af64c684d.avif</image:loc>
+      <image:title>氷の結晶のクローズアップ。硬水と水垢の記事のイメージ</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/old-pipe-lead-copper.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>细水流特写，老房子自来水文章的配图</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/old-pipe-lead-copper.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>Close-up of a thin stream of water, illustration for the old building tap water article</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/es/journal/old-pipe-lead-copper.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>Primer plano de un chorro fino de agua, ilustración del artículo sobre agua en edificios antiguos</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/fr/journal/old-pipe-lead-copper.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>Gros plan sur un mince filet d’eau, illustration de l’article sur l’eau des logements anciens</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/de/journal/old-pipe-lead-copper.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>Nahaufnahme eines dünnen Wasserstrahls, Illustration zum Artikel über Leitungswasser im Altbau</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/ja/journal/old-pipe-lead-copper.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/old-pipe-lead-copper.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/old-pipe-lead-copper.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>細い水流のクローズアップ。古い建物の水道水の記事のイメージ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/medication-water.html</loc>

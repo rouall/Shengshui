@@ -5,8 +5,24 @@
     <link>https://shengshui.com/journal.html</link>
     <description>SHENGSHUI 水知识专栏：用国家标准、水质指标与食品科学解释一瓶水。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>硬水与水垢：水壶、花洒和热水器该怎么处理</title>
+      <link>https://shengshui.com/journal/hard-water-scale.html</link>
+      <guid isPermaLink="true">https://shengshui.com/journal/hard-water-scale.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>硬度与水垢</category>
+      <description>硬度以碳酸钙计，超过 120 mg/L 就偏硬。水垢不是脏东西，但它会拖低换热效率、缩短设备寿命。从读数、除垢到该不该装软水机，一套能落地的做法。</description>
+    </item>
+    <item>
+      <title>老房子的自来水：铅、铜、铁管怎么判断，首段水放多久</title>
+      <link>https://shengshui.com/journal/old-pipe-lead-copper.html</link>
+      <guid isPermaLink="true">https://shengshui.com/journal/old-pipe-lead-copper.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>管道与水质</category>
+      <description>1980—90 年代的镀锌管、铜管接头、含铅焊料和楼顶水箱，是老楼水质的主要变量。铅没有安全剂量，煮沸也去不掉。先判断管材，再决定放水、换管还是加过滤。</description>
+    </item>
     <item>
       <title>服药用什么水？茶、咖啡、牛奶、果汁与药物的相互作用</title>
       <link>https://shengshui.com/journal/medication-water.html</link>

@@ -5,8 +5,24 @@
     <link>https://shengshui.com/fr/journal.html</link>
     <description>Water Journal de SHENGSHUI : l’eau expliquée avec les normes, la qualité et la science des aliments.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Eau dure et calcaire : bouilloire, pommeau, chauffe-eau</title>
+      <link>https://shengshui.com/fr/journal/hard-water-scale.html</link>
+      <guid isPermaLink="true">https://shengshui.com/fr/journal/hard-water-scale.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Dureté et calcaire</category>
+      <description>La dureté se mesure en carbonate de calcium ; au-delà de 120 mg/L l’eau est dure. Le calcaire n’est pas de la saleté, mais il réduit les échanges thermiques et la durée de vie des appareils.</description>
+    </item>
+    <item>
+      <title>Eau du robinet en logement ancien : plomb, cuivre, fer</title>
+      <link>https://shengshui.com/fr/journal/old-pipe-lead-copper.html</link>
+      <guid isPermaLink="true">https://shengshui.com/fr/journal/old-pipe-lead-copper.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Canalisations et eau</category>
+      <description>Acier galvanisé, raccords en laiton, soudures au plomb et réservoirs sur le toit sont les principales variables des logements anciens. Le plomb n’a pas de seuil sûr et l’ébullition ne l’élimine pas.</description>
+    </item>
     <item>
       <title>Avec quelle eau prendre un médicament ? Thé, café, lait, jus et interactions</title>
       <link>https://shengshui.com/fr/journal/medication-water.html</link>

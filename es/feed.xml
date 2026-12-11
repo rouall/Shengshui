@@ -5,8 +5,24 @@
     <link>https://shengshui.com/es/journal.html</link>
     <description>Water Journal de SHENGSHUI: el agua explicada con normas, calidad y ciencia de los alimentos.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/es/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Agua dura y cal: hervidor, alcachofa y calentador</title>
+      <link>https://shengshui.com/es/journal/hard-water-scale.html</link>
+      <guid isPermaLink="true">https://shengshui.com/es/journal/hard-water-scale.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Dureza y cal</category>
+      <description>La dureza se mide como carbonato cálcico; por encima de 120 mg/L el agua es dura. La cal no es suciedad, pero reduce la transferencia de calor y acorta la vida de los equipos.</description>
+    </item>
+    <item>
+      <title>Agua del grifo en edificios antiguos: plomo, cobre y hierro</title>
+      <link>https://shengshui.com/es/journal/old-pipe-lead-copper.html</link>
+      <guid isPermaLink="true">https://shengshui.com/es/journal/old-pipe-lead-copper.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Tuberías y agua</category>
+      <description>Acero galvanizado, racores de latón, soldaduras con plomo y depósitos en la azotea son las variables principales en edificios antiguos. El plomo no tiene nivel seguro y hervir no lo elimina.</description>
+    </item>
     <item>
       <title>¿Con qué agua se toma un medicamento? Té, café, leche, zumo e interacciones</title>
       <link>https://shengshui.com/es/journal/medication-water.html</link>

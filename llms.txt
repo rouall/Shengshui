@@ -49,6 +49,7 @@
 - [服药用什么水？茶、咖啡、牛奶、果汁与药物的相互作用](https://shengshui.com/journal/medication-water.html): 说明白水送药的原则，以及葡萄柚汁、牛奶、浓茶、咖啡、酒精与常见药物的相互作用；不替代医嘱。
 - [硬水与水垢：水壶、花洒和热水器该怎么处理](https://shengshui.com/journal/hard-water-scale.html): 讲清硬度单位换算、碳酸氢钙受热分解成垢的原理、1 mm 水垢的换热代价，以及柠檬酸除垢方法与软水机的钠取舍。
 - [老房子的自来水：铅、铜、铁管怎么判断，首段水放多久](https://shengshui.com/journal/old-pipe-lead-copper.html): 按楼龄与管材判断风险，解释铅没有安全剂量、煮沸无法去铅，给出放水时长、双份采样与滤芯选择的实操顺序。
+- [自来水里的余氯与消毒副产物：烧开、静置、活性炭各能去掉什么](https://shengshui.com/journal/chlorine-disinfection-byproducts.html): 解释余氯的必要性、三卤甲烷与卤乙酸的生成条件与三条暴露途径，逐项核对煮沸/静置/活性炭/反渗透的实际效果，并比较五种消毒方式的取舍。
 
 ## Water Journal (English)
 
@@ -76,6 +77,7 @@
 - [What Water Should You Take Medicine With? Tea, Coffee, Milk, Juice and Drug Interactions](https://shengshui.com/en/journal/medication-water.html)
 - [Hard Water and Scale: Kettles, Showers, Water Heaters](https://shengshui.com/en/journal/hard-water-scale.html)
 - [Old Building Tap Water: Lead, Copper, Iron Pipes](https://shengshui.com/en/journal/old-pipe-lead-copper.html)
+- [Chlorine and Disinfection By-products in Tap Water](https://shengshui.com/en/journal/chlorine-disinfection-byproducts.html)
 
 ## Water Journal (Español)
 
@@ -100,6 +102,7 @@
 - [¿Con qué agua se toma un medicamento? Té, café, leche, zumo e interacciones](https://shengshui.com/es/journal/medication-water.html)
 - [Agua dura y cal: hervidor, alcachofa y calentador](https://shengshui.com/es/journal/hard-water-scale.html)
 - [Agua del grifo en edificios antiguos: plomo, cobre y hierro](https://shengshui.com/es/journal/old-pipe-lead-copper.html)
+- [Cloro y subproductos de desinfección en el agua del grifo](https://shengshui.com/es/journal/chlorine-disinfection-byproducts.html)
 
 ## Water Journal (Français)
 
@@ -124,6 +127,7 @@
 - [Avec quelle eau prendre un médicament ? Thé, café, lait, jus et interactions](https://shengshui.com/fr/journal/medication-water.html)
 - [Eau dure et calcaire : bouilloire, pommeau, chauffe-eau](https://shengshui.com/fr/journal/hard-water-scale.html)
 - [Eau du robinet en logement ancien : plomb, cuivre, fer](https://shengshui.com/fr/journal/old-pipe-lead-copper.html)
+- [Chlore et sous-produits de désinfection dans l’eau du robinet](https://shengshui.com/fr/journal/chlorine-disinfection-byproducts.html)
 
 ## Water Journal (Deutsch)
 
@@ -148,6 +152,7 @@
 - [Mit welchem Wasser Medikamente einnehmen? Tee, Kaffee, Milch, Saft und Wechselwirkungen](https://shengshui.com/de/journal/medication-water.html)
 - [Hartes Wasser und Kalk: Kessel, Duschkopf, Warmwasserbereiter](https://shengshui.com/de/journal/hard-water-scale.html)
 - [Leitungswasser im Altbau: Blei, Kupfer, Eisen](https://shengshui.com/de/journal/old-pipe-lead-copper.html)
+- [Chlor und Desinfektionsnebenprodukte im Leitungswasser](https://shengshui.com/de/journal/chlorine-disinfection-byproducts.html)
 
 ## Water Journal (日本語)
 
@@ -172,11 +177,12 @@
 - [薬は何で飲む？お茶・コーヒー・牛乳・ジュースと薬の相互作用](https://shengshui.com/ja/journal/medication-water.html)
 - [硬水と水垢：ケトル・シャワーヘッド・給湯器の扱い方](https://shengshui.com/ja/journal/hard-water-scale.html)
 - [古い建物の水道水：鉛・銅・鉄管の見分け方](https://shengshui.com/ja/journal/old-pipe-lead-copper.html)
+- [水道水の残留塩素と消毒副生成物：煮沸・放置・活性炭の効果](https://shengshui.com/ja/journal/chlorine-disinfection-byproducts.html)
 
 ## 语言说明
 
 - 前三篇文章目前提供中文与英文版本；西、法、德、日版本会按批次补齐。
-- 新增二十篇文章已提供中文、英文、西班牙文、法文、德文、日文版本。
+- 新增二十一篇（含水源、工艺、健康与管道议题）已提供中文、英文、西班牙文、法文、德文、日文版本。
 
 ## 商务信息（与内容立场无关）
 

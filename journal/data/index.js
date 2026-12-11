@@ -5,6 +5,7 @@
 const languages = require('./languages');
 const legacy = require('./legacy');
 const articles = [
+    require('./chlorine-disinfection-byproducts'),
     require('./hard-water-scale'),
     require('./old-pipe-lead-copper'),
     require('./medication-water'),

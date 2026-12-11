@@ -37,9 +37,9 @@ window.I18N_LOCALES = {
             coop: '合作'
         },
         journalEntry: {
-            aria: '水知识文章',
-            name: '水知识文章',
-            desc: '用国家标准、水质指标与食品科学，把一杯水讲清楚',
+            aria: '圣水实验室 · 水知识文章',
+            name: '圣水实验室',
+            desc: '水知识 · 用国家标准与公开数据，把一杯水讲清楚',
             cta: '开始阅读'
         },
         hero: {
@@ -129,9 +129,9 @@ window.I18N_LOCALES = {
             coop: 'PARTNER'
         },
         journalEntry: {
-            aria: 'Water Journal',
-            name: 'Water Journal',
-            desc: 'National standards, water metrics and food science — explained one glass at a time',
+            aria: 'SHENGSHUI Lab · Water Journal',
+            name: 'SHENGSHUI Lab',
+            desc: 'Water Journal · National standards and public data — explained one glass at a time',
             cta: 'Start reading'
         },
         hero: {
@@ -221,9 +221,9 @@ window.I18N_LOCALES = {
             coop: 'COLABORAR'
         },
         journalEntry: {
-            aria: 'Artículos sobre el agua',
-            name: 'Artículos sobre el agua',
-            desc: 'Normas nacionales, parámetros de calidad y ciencia de los alimentos, explicados vaso a vaso',
+            aria: 'Laboratorio SHENGSHUI · Artículos sobre el agua',
+            name: 'Laboratorio SHENGSHUI',
+            desc: 'Conocimiento del agua · Normas nacionales y datos públicos, explicados vaso a vaso',
             cta: 'Empezar a leer'
         },
         hero: {
@@ -313,9 +313,9 @@ window.I18N_LOCALES = {
             coop: 'PARTNER'
         },
         journalEntry: {
-            aria: 'Wasserwissen',
-            name: 'Wasserwissen',
-            desc: 'Nationale Standards, Wasserwerte und Lebensmittelwissenschaft – Glas für Glas erklärt',
+            aria: 'SHENGSHUI Labor · Wasserwissen',
+            name: 'SHENGSHUI Labor',
+            desc: 'Wasserwissen · Nationale Standards und öffentliche Daten – Glas für Glas erklärt',
             cta: 'Jetzt lesen'
         },
         hero: {
@@ -405,9 +405,9 @@ window.I18N_LOCALES = {
             coop: 'شراكة'
         },
         journalEntry: {
-            aria: 'مقالات عن الماء',
-            name: 'مقالات عن الماء',
-            desc: 'المعايير الوطنية ومؤشرات جودة المياه وعلوم الغذاء، مشروحة كأسًا بكأس',
+            aria: 'مختبر شنگشوي · مقالات عن الماء',
+            name: 'مختبر شنگشوي',
+            desc: 'معرفة الماء · المعايير الوطنية والبيانات العامة، مشروحة كأسًا بكأس',
             cta: 'ابدأ القراءة'
         },
         hero: {
@@ -497,9 +497,9 @@ window.I18N_LOCALES = {
             coop: 'СОТРУДНИЧЕСТВО'
         },
         journalEntry: {
-            aria: 'Статьи о воде',
-            name: 'Статьи о воде',
-            desc: 'Национальные стандарты, показатели качества и пищевая наука — просто о стакане воды',
+            aria: 'Лаборатория SHENGSHUI · Статьи о воде',
+            name: 'Лаборатория SHENGSHUI',
+            desc: 'Знания о воде · Национальные стандарты и открытые данные — просто о стакане воды',
             cta: 'Начать чтение'
         },
         hero: {
@@ -589,9 +589,9 @@ window.I18N_LOCALES = {
             coop: '협업'
         },
         journalEntry: {
-            aria: '물 지식 아티클',
-            name: '물 지식 아티클',
-            desc: '국가 표준과 수질 지표, 식품 과학으로 한 잔의 물을 설명합니다',
+            aria: 'SHENGSHUI 랩 · 물 지식 아티클',
+            name: 'SHENGSHUI 랩',
+            desc: '물 지식 · 국가 표준과 공개 데이터로 한 잔의 물을 설명합니다',
             cta: '읽기 시작'
         },
         hero: {
@@ -681,9 +681,9 @@ window.I18N_LOCALES = {
             coop: 'PARCERIA'
         },
         journalEntry: {
-            aria: 'Artigos sobre água',
-            name: 'Artigos sobre água',
-            desc: 'Normas nacionais, indicadores de qualidade e ciência dos alimentos, explicados copo a copo',
+            aria: 'Laboratório SHENGSHUI · Artigos sobre água',
+            name: 'Laboratório SHENGSHUI',
+            desc: 'Conhecimento da água · Normas nacionais e dados públicos, explicados copo a copo',
             cta: 'Começar a ler'
         },
         hero: {
@@ -773,9 +773,9 @@ window.I18N_LOCALES = {
             coop: 'PARTENARIAT'
         },
         journalEntry: {
-            aria: 'Articles sur l’eau',
-            name: 'Articles sur l’eau',
-            desc: 'Normes nationales, paramètres de qualité et science alimentaire, expliqués verre après verre',
+            aria: 'Laboratoire SHENGSHUI · Articles sur l’eau',
+            name: 'Laboratoire SHENGSHUI',
+            desc: 'Connaissance de l’eau · Normes nationales et données publiques, expliqués verre après verre',
             cta: 'Commencer la lecture'
         },
         hero: {
@@ -865,9 +865,9 @@ window.I18N_LOCALES = {
             coop: '提携'
         },
         journalEntry: {
-            aria: '水の知識',
-            name: '水の知識',
-            desc: '国家標準・水質指標・食品科学で、一杯の水をわかりやすく',
+            aria: 'SHENGSHUI ラボ · 水の知識',
+            name: 'SHENGSHUI ラボ',
+            desc: '水の知識 · 国家標準と公開データで、一杯の水をわかりやすく',
             cta: '読み始める'
         },
         hero: {

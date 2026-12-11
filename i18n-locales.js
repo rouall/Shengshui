@@ -59,8 +59,7 @@ window.I18N_LOCALES = {
             cta: '去看看'
         },
         coop: {
-            title: '域名合作',
-            text1: '域名有自身价值，此域名可租用也可出售，有意向直接报价，真诚，互不墨迹。',
+            title: '合作',
             text2: '如果您对域名合作、品牌联名或投资意向感兴趣，请通过以下邮箱与我们建立连接。',
             copy: '复制邮箱',
             close: '关闭',
@@ -151,8 +150,7 @@ window.I18N_LOCALES = {
             cta: 'Explore'
         },
         coop: {
-            title: 'Domain Partnership',
-            text1: 'This domain carries intrinsic value and is available for lease or purchase. If interested, make your offer directly — sincerity over small talk.',
+            title: 'Partnership',
             text2: 'For domain partnerships, brand collaborations, or investment inquiries, please connect with us via the email below.',
             copy: 'Copy Email',
             close: 'Close',
@@ -243,8 +241,7 @@ window.I18N_LOCALES = {
             cta: 'Ver'
         },
         coop: {
-            title: 'Colaboración de dominio',
-            text1: 'Este dominio tiene un valor intrínseco y está disponible para alquiler o venta. Si le interesa, haga su oferta directamente: preferimos la sinceridad a las vueltas.',
+            title: 'Colaboración',
             text2: 'Para colaboraciones de dominio, alianzas de marca o consultas de inversión, póngase en contacto con nosotros a través del correo electrónico indicado.',
             copy: 'Copiar correo',
             close: 'Cerrar',
@@ -335,8 +332,7 @@ window.I18N_LOCALES = {
             cta: 'Ansehen'
         },
         coop: {
-            title: 'Domain-Kooperation',
-            text1: 'Diese Domain hat einen eigenen Wert und steht zur Miete oder zum Kauf. Bei Interesse machen Sie bitte direkt ein Angebot – Ehrlichkeit statt Smalltalk.',
+            title: 'Kooperation',
             text2: 'Für Domain-Kooperationen, Markenkooperationen oder Investitionsanfragen kontaktieren Sie uns bitte über die unten stehende E-Mail.',
             copy: 'E-Mail kopieren',
             close: 'Schließen',
@@ -427,8 +423,7 @@ window.I18N_LOCALES = {
             cta: 'استكشف'
         },
         coop: {
-            title: 'شراكة النطاق',
-            text1: 'لهذا النطاق قيمة ذاتية، وهو متاح للإيجار أو البيع. إن كنت مهتمًا، قدّم عرضك مباشرة — نفضّل الصدق على الكلام الفارغ.',
+            title: 'شراكة',
             text2: 'لشراكات النطاق أو التعاون مع العلامة التجارية أو الاستفسار عن الاستثمار، تواصل معنا عبر البريد الإلكتروني أدناه.',
             copy: 'نسخ البريد',
             close: 'إغلاق',
@@ -519,8 +514,7 @@ window.I18N_LOCALES = {
             cta: 'Смотреть'
         },
         coop: {
-            title: 'Сотрудничество по домену',
-            text1: 'Этот домен обладает собственной ценностью и доступен для аренды или покупки. Если вам интересно, предлагайте цену напрямую — мы ценим искренность.',
+            title: 'Сотрудничество',
             text2: 'По вопросам сотрудничества по домену, партнёрства с брендом или инвестиций свяжитесь с нами по указанной ниже электронной почте.',
             copy: 'Скопировать адрес',
             close: 'Закрыть',
@@ -611,8 +605,7 @@ window.I18N_LOCALES = {
             cta: '보기'
         },
         coop: {
-            title: '도메인 협업',
-            text1: '이 도메인은 고유한 가치가 있으며 임대 또는 판매가 가능합니다. 관심이 있으시면 바로 제안해 주세요 — 진심을 중요하게 생각합니다.',
+            title: '협업',
             text2: '도메인 협업, 브랜드 제휴 또는 투자 문의는 아래 이메일로 연락해 주세요.',
             copy: '이메일 복사',
             close: '닫기',
@@ -703,8 +696,7 @@ window.I18N_LOCALES = {
             cta: 'Ver'
         },
         coop: {
-            title: 'Parceria de domínio',
-            text1: 'Este domínio tem valor próprio e está disponível para locação ou venda. Se tiver interesse, faça sua oferta diretamente — preferimos sinceridade a rodeios.',
+            title: 'Parceria',
             text2: 'Para parcerias de domínio, colaborações de marca ou interesse em investimento, fale conosco pelo e-mail abaixo.',
             copy: 'Copiar e-mail',
             close: 'Fechar',
@@ -795,8 +787,7 @@ window.I18N_LOCALES = {
             cta: 'Découvrir'
         },
         coop: {
-            title: 'Partenariat de domaine',
-            text1: 'Ce domaine a une valeur intrinsèque et est disponible à la location ou à la vente. Si vous êtes intéressé, faites votre offre directement — nous préférons la sincérité aux détours.',
+            title: 'Partenariat',
             text2: 'Pour les partenariats de domaine, les collaborations de marque ou les demandes d’investissement, contactez-nous via l’e-mail ci-dessous.',
             copy: 'Copier l’e-mail',
             close: 'Fermer',
@@ -887,8 +878,7 @@ window.I18N_LOCALES = {
             cta: '見る'
         },
         coop: {
-            title: 'ドメイン提携',
-            text1: 'このドメインには固有の価値があり、賃貸または販売が可能です。ご興味があれば直接オファーをお寄せください。誠実さを大切にしています。',
+            title: '提携',
             text2: 'ドメイン提携、ブランドコラボレーション、投資に関するお問い合わせは、下記のメールアドレスまでご連絡ください。',
             copy: 'メールをコピー',
             close: '閉じる',

@@ -517,6 +517,7 @@ ${JSON.stringify(schema, null, 2)}
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="stylesheet" href="/fonts/fonts.css">
     <link rel="stylesheet" href="/journal.css">
+    <link rel="stylesheet" href="/coffee.css">
 </head>`;
 }
 
@@ -892,6 +893,9 @@ ${shareBar({
     </main>
 
     ${footer(ui)}
+
+    <script src="/coffee-i18n.js" defer></script>
+    <script src="/coffee.js" defer></script>
 </body>
 </html>
 `;
@@ -1002,6 +1006,9 @@ function renderHub(lang) {
     </main>
 
     ${footer(ui)}
+
+    <script src="/coffee-i18n.js" defer></script>
+    <script src="/coffee.js" defer></script>
 </body>
 </html>
 `;

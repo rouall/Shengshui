@@ -1,0 +1,431 @@
+/* ==========================================================
+ * SHENGSHUI · Coffee 打赏入口与弹窗
+ * 入口由 coffee.js 注入到首页 .glass-nav 或内页 .head-nav
+ * 弹窗沿用站点深色毛玻璃与青色描边体系，圆角保持小尺寸
+ * ========================================================== */
+
+/* ---------------- 导航入口 ---------------- */
+
+.coffee-entry {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 11px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 4px;
+    color: inherit;
+    font: inherit;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.coffee-entry svg {
+    width: 13px;
+    height: 13px;
+    flex-shrink: 0;
+}
+
+.coffee-entry:hover,
+.coffee-entry:focus-visible {
+    color: #9be9ff;
+    border-color: rgba(0, 210, 255, 0.55);
+    background: rgba(0, 210, 255, 0.1);
+}
+
+.coffee-entry:focus-visible,
+.coffee-backdrop :focus-visible {
+    outline: 2px solid rgba(0, 210, 255, 0.6);
+    outline-offset: 2px;
+}
+
+/* 文章页导航字号更小，入口跟随导航基线 */
+.head-nav .coffee-entry {
+    font-size: 11px;
+    letter-spacing: 0.16em;
+}
+
+@media (max-width: 900px) {
+    /* 平板宽度下首页导航间距过大，收紧后再放入口，避免顶出视口 */
+    .glass-nav > div:last-of-type > a + a {
+        margin-left: 16px !important;
+    }
+}
+
+@media (max-width: 640px) {
+    .coffee-entry {
+        padding: 5px 8px;
+        font-size: 10px;
+        letter-spacing: 0.08em;
+    }
+
+    /* 首页导航在窄屏接近满宽，收紧链接间距，避免新增入口把导航顶出视口 */
+    .glass-nav > div:last-of-type > a + a {
+        margin-left: 8px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .glass-nav > div:first-child {
+        font-size: 20px;
+        letter-spacing: 0.06em;
+    }
+
+    .glass-nav > div:last-of-type > a + a {
+        margin-left: 6px !important;
+    }
+
+    /* 图标化入口：仅保留咖啡杯，文案进 aria-label */
+    .coffee-entry {
+        justify-content: center;
+        width: 28px;
+        height: 28px;
+        padding: 0;
+    }
+
+    .coffee-entry-label {
+        display: none;
+    }
+}
+
+@media (max-width: 360px) {
+    .glass-nav > div:first-child {
+        font-size: 18px;
+        letter-spacing: 0.04em;
+    }
+
+    .glass-nav > div:last-of-type > a + a {
+        margin-left: 4px !important;
+    }
+}
+
+/* ---------------- 弹窗骨架 ---------------- */
+
+.coffee-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.74);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 280ms ease, visibility 280ms ease;
+}
+
+.coffee-backdrop.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+body.coffee-lock {
+    overflow: hidden;
+}
+
+.coffee-modal {
+    position: relative;
+    width: min(392px, 100%);
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+    padding: 22px 22px 20px;
+    background: #0a0f11;
+    border: 1px solid rgba(0, 210, 255, 0.26);
+    border-radius: 10px;
+    box-shadow:
+        0 24px 80px rgba(0, 0, 0, 0.6),
+        0 0 44px rgba(0, 210, 255, 0.08);
+    transform: translateY(12px) scale(0.985);
+    transition: transform 280ms ease;
+}
+
+.coffee-backdrop.show .coffee-modal {
+    transform: translateY(0) scale(1);
+}
+
+.coffee-modal::-webkit-scrollbar {
+    width: 3px;
+}
+
+.coffee-modal::-webkit-scrollbar-thumb {
+    background: rgba(0, 210, 255, 0.24);
+    border-radius: 2px;
+}
+
+.coffee-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.coffee-title {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.coffee-sub {
+    margin-top: 8px;
+    font-size: 12.5px;
+    line-height: 1.75;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.coffee-close {
+    appearance: none;
+    flex-shrink: 0;
+    cursor: pointer;
+    padding: 4px;
+    margin: -4px -4px 0 0;
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 18px;
+    line-height: 1;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.coffee-close:hover {
+    color: rgba(255, 255, 255, 0.9);
+    transform: rotate(90deg);
+}
+
+/* ---------------- 支付方式切换 ---------------- */
+
+.coffee-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    margin-top: 18px;
+    padding: 4px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+}
+
+.coffee-tab {
+    appearance: none;
+    cursor: pointer;
+    padding: 8px 4px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    line-height: 1.2;
+    white-space: nowrap;
+    transition: color 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+}
+
+.coffee-tab:hover {
+    color: rgba(255, 255, 255, 0.85);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.coffee-tab[aria-selected='true'] {
+    color: #9be9ff;
+    border-color: rgba(0, 210, 255, 0.45);
+    background: rgba(0, 210, 255, 0.14);
+}
+
+/* ---------------- 面板 ---------------- */
+
+.coffee-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 252px;
+    margin-top: 16px;
+}
+
+.coffee-panel[hidden] {
+    display: none;
+}
+
+.coffee-qr-card {
+    padding: 9px;
+    background: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+.coffee-qr-card img {
+    display: block;
+    width: 188px;
+    height: 188px;
+    object-fit: contain;
+}
+
+.coffee-qr-hint {
+    margin-top: 14px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+}
+
+/* ---------------- Stripe 美元支付 ---------------- */
+
+.coffee-stripe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.coffee-stripe-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    width: 100%;
+    max-width: 276px;
+    padding: 13px 15px;
+    background: rgba(99, 91, 255, 0.16);
+    border: 1px solid rgba(99, 91, 255, 0.45);
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.22s ease, border-color 0.22s ease, transform 0.22s ease;
+}
+
+.coffee-stripe-btn:hover {
+    background: rgba(99, 91, 255, 0.26);
+    border-color: rgba(99, 91, 255, 0.7);
+    transform: translateY(-1px);
+}
+
+.coffee-stripe-main {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.coffee-stripe-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #635bff;
+    flex-shrink: 0;
+}
+
+.coffee-stripe-mark svg {
+    width: 14px;
+    height: 14px;
+}
+
+.coffee-stripe-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.coffee-stripe-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #d9d4ff;
+}
+
+.coffee-stripe-desc {
+    font-size: 11px;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.coffee-stripe-tag {
+    flex-shrink: 0;
+    padding: 3px 7px;
+    border-radius: 4px;
+    background: #635bff;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.coffee-stripe-hint {
+    margin-top: 14px;
+    font-size: 11px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.42);
+    text-align: center;
+}
+
+.coffee-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 16px;
+}
+
+.coffee-cards span {
+    padding: 3px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+}
+
+/* ---------------- 底部致谢 ---------------- */
+
+.coffee-thanks {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    font-size: 11.5px;
+    letter-spacing: 0.04em;
+    color: rgba(255, 255, 255, 0.4);
+    text-align: center;
+}
+
+/* ---------------- 响应式与偏好 ---------------- */
+
+@media (max-width: 420px) {
+    .coffee-backdrop {
+        padding: 14px;
+    }
+
+    .coffee-modal {
+        padding: 18px 16px 16px;
+    }
+
+    .coffee-panel {
+        min-height: 240px;
+    }
+
+    .coffee-qr-card img {
+        width: 168px;
+        height: 168px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .coffee-backdrop,
+    .coffee-modal,
+    .coffee-entry,
+    .coffee-close,
+    .coffee-tab,
+    .coffee-stripe-btn {
+        transition: none;
+    }
+}

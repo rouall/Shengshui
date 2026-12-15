@@ -146,6 +146,7 @@ const OG_LOCALE = {
     ja: 'ja_JP'
 };
 
+// hubNote 为内部编辑准则文案：仅约束选题与写作，刻意不在页面渲染，读者不可见
 const UI = {
     zh: {
         home: '首页',
@@ -960,8 +961,6 @@ function renderHub(lang) {
                 <h1>${esc(ui.hubTitle)}</h1>
                 <p class="hub-intro">${esc(ui.hubIntro)}</p>
             </header>
-
-            <div class="hub-note">${ui.hubNote}</div>
 
             <p class="hub-about"><a href="${ui.aboutPath}">${esc(ui.editorialPolicy)}${ui.aboutPath === '/en/about.html' && lang.code !== 'en' ? ' (EN)' : ''}</a></p>
 

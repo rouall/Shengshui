@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shengshui.com/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/journal.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/en/journal.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -60,7 +60,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/es/journal.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/de/journal.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -163,6 +163,108 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sparkling-water.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/sparkling-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sparkling-water.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/bottled-water-hot-car.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-659580c024d7.avif</image:loc>
+      <image:title>清水从瓶口落下、在空中形成水柱的特写</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/bottled-water-hot-car.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-659580c024d7.avif</image:loc>
+      <image:title>A thin column of clear water falling through the air</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/es/journal/bottled-water-hot-car.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-659580c024d7.avif</image:loc>
+      <image:title>Un chorro fino de agua clara cayendo en el aire</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/fr/journal/bottled-water-hot-car.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-659580c024d7.avif</image:loc>
+      <image:title>Un fin filet d’eau claire qui tombe dans l’air</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/de/journal/bottled-water-hot-car.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-659580c024d7.avif</image:loc>
+      <image:title>Ein schmaler Strahl klaren Wassers fällt durch die Luft</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/ja/journal/bottled-water-hot-car.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/bottled-water-hot-car.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/bottled-water-hot-car.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-659580c024d7.avif</image:loc>
+      <image:title>空中を落ちる透明な水の筋のクローズアップ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/chlorine-disinfection-byproducts.html</loc>

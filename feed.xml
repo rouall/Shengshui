@@ -5,8 +5,16 @@
     <link>https://shengshui.com/journal.html</link>
     <description>SHENGSHUI 水知识专栏：用国家标准、水质指标与食品科学解释一瓶水。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>夏天车里的瓶装水还能喝吗？PET、锑迁移与塑化剂的真实数据</title>
+      <link>https://shengshui.com/journal/bottled-water-hot-car.html</link>
+      <guid isPermaLink="true">https://shengshui.com/journal/bottled-water-hot-car.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>包装与储存</category>
+      <description>车内 50–70℃ 暴晒一周，检测结果是没有塑化剂、密封状态下菌落合格；锑会上升，但短期通常低于限值。真正该避开的不是“晒过一次”，而是长期高温囤水、密封失效和开盖后久放。</description>
+    </item>
     <item>
       <title>自来水里的余氯与消毒副产物：烧开、静置、活性炭各能去掉什么</title>
       <link>https://shengshui.com/journal/chlorine-disinfection-byproducts.html</link>

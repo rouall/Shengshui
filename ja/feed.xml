@@ -5,8 +5,16 @@
     <link>https://shengshui.com/ja/journal.html</link>
     <description>SHENGSHUI Water Journal：基準・水質・食品科学で一本の水を説明します。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>夏の車内に置いたペットボトルの水は飲めるのか？</title>
+      <link>https://shengshui.com/ja/journal/bottled-water-hot-car.html</link>
+      <guid isPermaLink="true">https://shengshui.com/ja/journal/bottled-water-hot-car.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>容器と保管</category>
+      <description>密閉した車内で 50〜70℃・1週間という条件では、フタル酸エステルは検出されず、密閉状態なら細菌数も基準内でした。アンチモンは上昇しますが短期なら通常 5 µg/L を下回ります。本当に避けるべきは、長期の高温保管、キャップのシール劣化、開封後に高温の車内へ置き忘れることです。</description>
+    </item>
     <item>
       <title>水道水の残留塩素と消毒副生成物：煮沸・放置・活性炭の効果</title>
       <link>https://shengshui.com/ja/journal/chlorine-disinfection-byproducts.html</link>

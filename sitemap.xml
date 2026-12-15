@@ -10,13 +10,13 @@
   </url>
   <url>
     <loc>https://shengshui.com/products.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://shengshui.com/about.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/about.html"/>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/en/about.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/about.html"/>

@@ -23,7 +23,7 @@ const { shareBar } = require('./share');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://shengshui.com';
 // 手工页面（首页、选水指南）不随文章发布变化，改动时手动更新此日期
-const STATIC_LASTMOD = '2026-12-09';
+const STATIC_LASTMOD = '2026-12-15';
 
 // 某个语种下最近一篇内容的日期，用于生成中心页与首页的 lastmod
 function latestDateFor(langCode) {
@@ -962,7 +962,7 @@ function renderHub(lang) {
                 <p class="hub-intro">${esc(ui.hubIntro)}</p>
             </header>
 
-            <p class="hub-about"><a href="${ui.aboutPath}">${esc(ui.editorialPolicy)}${ui.aboutPath === '/en/about.html' && lang.code !== 'en' ? ' (EN)' : ''}</a></p>
+            <p class="hub-about"><a href="${ui.aboutPath}">${esc(ui.about)}${ui.aboutPath === '/en/about.html' && lang.code !== 'en' ? ' (EN)' : ''}</a></p>
 
             <section class="guide-entry" aria-label="${esc(ui.products)}">
                 <div class="guide-entry-text">

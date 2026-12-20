@@ -5,8 +5,16 @@
     <link>https://shengshui.com/journal.html</link>
     <description>SHENGSHUI 水知识专栏：用国家标准、水质指标与食品科学解释一瓶水。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>热水器和花洒里的军团菌：每天洗澡的水，风险藏在哪一段</title>
+      <link>https://shengshui.com/journal/legionella-hot-water-showers.html</link>
+      <guid isPermaLink="true">https://shengshui.com/journal/legionella-hot-water-showers.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>热水与淋浴</category>
+      <description>军团菌住在 25–45℃ 的温水和生物膜里，通过淋浴水雾吸入感染，不人传人。本文用 WHO、CDC、ECDC 数据与热水器实验，讲清温度分区、储水式与即热式的差别、花洒软管里的生物膜、公共浴池和集中空调的限值，以及家庭能照做的控温、放水与除垢清单。</description>
+    </item>
     <item>
       <title>夏天车里的瓶装水还能喝吗？PET、锑迁移与塑化剂的真实数据</title>
       <link>https://shengshui.com/journal/bottled-water-hot-car.html</link>

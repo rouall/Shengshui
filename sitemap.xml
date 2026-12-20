@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shengshui.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/journal.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/en/journal.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -60,7 +60,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/es/journal.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/de/journal.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -163,6 +163,108 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sparkling-water.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/sparkling-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sparkling-water.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/legionella-hot-water-showers.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>一道弧形水柱在空中飞溅，水滴四散</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/legionella-hot-water-showers.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>An arc of clear water splashing through the air, breaking into droplets</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/es/journal/legionella-hot-water-showers.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>Un arco de agua clara salpicando en el aire y rompiéndose en gotas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/fr/journal/legionella-hot-water-showers.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>Un arc d’eau claire qui éclabousse dans l’air et se brise en gouttelettes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/de/journal/legionella-hot-water-showers.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>Ein Bogen klaren Wassers spritzt durch die Luft und zerfällt in Tropfen</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/ja/journal/legionella-hot-water-showers.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/legionella-hot-water-showers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/legionella-hot-water-showers.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1657549918210-5390583fb598.avif</image:loc>
+      <image:title>空中を弧を描いて飛び、水滴に分かれる透明な水</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/bottled-water-hot-car.html</loc>

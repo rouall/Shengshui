@@ -5,8 +5,16 @@
     <link>https://shengshui.com/ja/journal.html</link>
     <description>SHENGSHUI Water Journal：基準・水質・食品科学で一本の水を説明します。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>給湯器とシャワーヘッドのレジオネラ：毎日のシャワーで、リスクはどこにあるのか</title>
+      <link>https://shengshui.com/ja/journal/legionella-hot-water-showers.html</link>
+      <guid isPermaLink="true">https://shengshui.com/ja/journal/legionella-hot-water-showers.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>給湯とシャワー</category>
+      <description>レジオネラは 25〜45℃ の温水とバイオフィルムの中で増え、シャワーの湯けむりとともに肺へ届きます。人から人へはうつりません。WHO・CDC・ECDC の資料と給湯器の実験から、温度帯の分かれ目、貯湯式と瞬間式の違い、シャワーホースのバイオフィルム、公共浴場や中央空調の基準、家庭で実行できる温度管理・水抜き・除垢の手順を整理します。</description>
+    </item>
     <item>
       <title>夏の車内に置いたペットボトルの水は飲めるのか？</title>
       <link>https://shengshui.com/ja/journal/bottled-water-hot-car.html</link>

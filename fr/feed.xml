@@ -5,8 +5,16 @@
     <link>https://shengshui.com/fr/journal.html</link>
     <description>Water Journal de SHENGSHUI : l’eau expliquée avec les normes, la qualité et la science des aliments.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Légionelles dans les chauffe-eau et les douches : où se cache le risque</title>
+      <link>https://shengshui.com/fr/journal/legionella-hot-water-showers.html</link>
+      <guid isPermaLink="true">https://shengshui.com/fr/journal/legionella-hot-water-showers.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Eau chaude et douches</category>
+      <description>Les légionelles se développent dans l’eau tiède et les biofilms entre 25 et 45 °C, atteignent les poumons avec l’aérosol de la douche et ne se transmettent pas d’une personne à l’autre. À partir de l’OMS, des CDC, de l’ECDC et d’essais récents sur les chauffe-eau, cet article décrit les plages de température, les ballons face aux chauffe-eau instantanés, les biofilms des flexibles et ce que l’on peut faire chez soi.</description>
+    </item>
     <item>
       <title>Peut-on boire une eau en bouteille laissée dans une voiture au soleil ?</title>
       <link>https://shengshui.com/fr/journal/bottled-water-hot-car.html</link>

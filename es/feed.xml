@@ -5,8 +5,16 @@
     <link>https://shengshui.com/es/journal.html</link>
     <description>Water Journal de SHENGSHUI: el agua explicada con normas, calidad y ciencia de los alimentos.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/es/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Legionela en calentadores y duchas: dónde se esconde el riesgo</title>
+      <link>https://shengshui.com/es/journal/legionella-hot-water-showers.html</link>
+      <guid isPermaLink="true">https://shengshui.com/es/journal/legionella-hot-water-showers.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Agua caliente y duchas</category>
+      <description>La legionela crece en agua templada y biopelículas a 25–45 °C, llega a los pulmones con el vapor de la ducha y no se transmite entre personas. Con datos de la OMS, los CDC y el ECDC y experimentos recientes en calentadores, este artículo repasa las franjas de temperatura, los sistemas de acumulación frente a los instantáneos, las biopelículas de mangueras y duchas y las medidas posibles en casa.</description>
+    </item>
     <item>
       <title>¿Se puede beber el agua embotellada que quedó en un coche al sol?</title>
       <link>https://shengshui.com/es/journal/bottled-water-hot-car.html</link>

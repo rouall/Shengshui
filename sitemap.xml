@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shengshui.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/journal.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/en/journal.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -60,7 +60,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/es/journal.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/de/journal.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -163,6 +163,108 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sparkling-water.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/sparkling-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sparkling-water.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/pfas-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1588847249519-06a31e3428dd.avif</image:loc>
+      <image:title>蓝色水面特写，细密水波在光线下起伏</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/pfas-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1588847249519-06a31e3428dd.avif</image:loc>
+      <image:title>A close view of a blue water surface, fine ripples rolling in the light</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/es/journal/pfas-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1588847249519-06a31e3428dd.avif</image:loc>
+      <image:title>Primer plano de una superficie de agua azul, con ondas finas bajo la luz</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/fr/journal/pfas-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1588847249519-06a31e3428dd.avif</image:loc>
+      <image:title>Gros plan d’une surface d’eau bleue, de fines ondulations dans la lumière</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/de/journal/pfas-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1588847249519-06a31e3428dd.avif</image:loc>
+      <image:title>Nahaufnahme einer blauen Wasseroberfläche mit feinen Wellen im Licht</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/ja/journal/pfas-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/pfas-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/pfas-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/water/photo-1588847249519-06a31e3428dd.avif</image:loc>
+      <image:title>青い水面のクローズアップ。細かな波が光の下で揺れる</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/legionella-hot-water-showers.html</loc>

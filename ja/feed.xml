@@ -5,8 +5,16 @@
     <link>https://shengshui.com/ja/journal.html</link>
     <description>SHENGSHUI Water Journal：基準・水質・食品科学で一本の水を説明します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>飲料水の PFAS：4 ng/L の基準、発生源、家庭用浄水でどこまで除けるか</title>
+      <link>https://shengshui.com/ja/journal/pfas-drinking-water.html</link>
+      <guid isPermaLink="true">https://shengshui.com/ja/journal/pfas-drinking-water.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>新規汚染物質</category>
+      <description>PFAS は数千種以上のフッ素系有機化合物の総称で、C–F 結合のため環境中や体内に長く残ります。本稿は米国 EPA・EU・WHO・日本・中国 GB 5749-2022 の基準を比較し、発生源、健康影響の証拠、瓶詰水と水道水の違い、活性炭・逆浸透・イオン交換でどこまで除去できるかを整理します。</description>
+    </item>
     <item>
       <title>給湯器とシャワーヘッドのレジオネラ：毎日のシャワーで、リスクはどこにあるのか</title>
       <link>https://shengshui.com/ja/journal/legionella-hot-water-showers.html</link>

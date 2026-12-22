@@ -5,8 +5,16 @@
     <link>https://shengshui.com/en/journal.html</link>
     <description>SHENGSHUI Water Journal: explaining a bottle of water through standards, water quality and food science.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PFAS in Drinking Water: Limits, Sources and Filters</title>
+      <link>https://shengshui.com/en/journal/pfas-drinking-water.html</link>
+      <guid isPermaLink="true">https://shengshui.com/en/journal/pfas-drinking-water.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Emerging contaminants</category>
+      <description>PFAS is a family of thousands of fluorinated chemicals whose C–F bonds keep them in the environment and the body for years. This article compares limits from the US EPA, the EU, WHO, Japan and China’s GB 5749-2022, then sorts out sources, health evidence, bottled water and what carbon, reverse osmosis and ion exchange can actually remove.</description>
+    </item>
     <item>
       <title>Legionella in Hot Water and Showers: Where Risk Hides</title>
       <link>https://shengshui.com/en/journal/legionella-hot-water-showers.html</link>

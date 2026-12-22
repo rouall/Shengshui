@@ -52,6 +52,7 @@
 - [自来水里的余氯与消毒副产物：烧开、静置、活性炭各能去掉什么](https://shengshui.com/journal/chlorine-disinfection-byproducts.html): 解释余氯的必要性、三卤甲烷与卤乙酸的生成条件与三条暴露途径，逐项核对煮沸/静置/活性炭/反渗透的实际效果，并比较五种消毒方式的取舍。
 - [夏天车里的瓶装水还能喝吗？PET、锑迁移与塑化剂的真实数据](https://shengshui.com/journal/bottled-water-hot-car.html): 车内 50–70℃ 暴晒一周的检测与迁移数据，区分 PET、锑与塑化剂，给出存放与开盖后的处理边界。
 - [热水器和花洒里的军团菌：每天洗澡的水，风险藏在哪一段](https://shengshui.com/journal/legionella-hot-water-showers.html): 用 WHO、CDC、ECDC 数据与热水器实验，解释 25–45℃ 温区、储水式与即热式差异、花洒软管生物膜、公共浴池与集中空调限值，以及家庭控温、放水、除垢与清洗清单。
+- [饮用水里的 PFAS：4 ng/L 的限值、来源与家用净水能去除多少](https://shengshui.com/journal/pfas-drinking-water.html): 对照 EPA、欧盟、WHO、中国 GB 5749-2022 与日本标准，拆解 PFAS 的来源、健康证据、瓶装水差异与活性炭、反渗透、离子交换的实际去除能力。
 
 ## Water Journal (English)
 
@@ -82,6 +83,7 @@
 - [Chlorine and Disinfection By-products in Tap Water](https://shengshui.com/en/journal/chlorine-disinfection-byproducts.html)
 - [Is Bottled Water Left in a Hot Car Safe to Drink?](https://shengshui.com/en/journal/bottled-water-hot-car.html)
 - [Legionella in Hot Water and Showers: Where Risk Hides](https://shengshui.com/en/journal/legionella-hot-water-showers.html)
+- [PFAS in Drinking Water: Limits, Sources and Filters](https://shengshui.com/en/journal/pfas-drinking-water.html)
 
 ## Water Journal (Español)
 
@@ -109,6 +111,7 @@
 - [Cloro y subproductos de desinfección en el agua del grifo](https://shengshui.com/es/journal/chlorine-disinfection-byproducts.html)
 - [¿Se puede beber el agua embotellada que quedó en un coche al sol?](https://shengshui.com/es/journal/bottled-water-hot-car.html)
 - [Legionela en calentadores y duchas: dónde se esconde el riesgo](https://shengshui.com/es/journal/legionella-hot-water-showers.html)
+- [PFAS en el agua potable: límites, fuentes y filtros domésticos](https://shengshui.com/es/journal/pfas-drinking-water.html)
 
 ## Water Journal (Français)
 
@@ -136,6 +139,7 @@
 - [Chlore et sous-produits de désinfection dans l’eau du robinet](https://shengshui.com/fr/journal/chlorine-disinfection-byproducts.html)
 - [Peut-on boire une eau en bouteille laissée dans une voiture au soleil ?](https://shengshui.com/fr/journal/bottled-water-hot-car.html)
 - [Légionelles dans les chauffe-eau et les douches : où se cache le risque](https://shengshui.com/fr/journal/legionella-hot-water-showers.html)
+- [PFAS dans l’eau potable : limites, sources et filtres domestiques](https://shengshui.com/fr/journal/pfas-drinking-water.html)
 
 ## Water Journal (Deutsch)
 
@@ -163,6 +167,7 @@
 - [Chlor und Desinfektionsnebenprodukte im Leitungswasser](https://shengshui.com/de/journal/chlorine-disinfection-byproducts.html)
 - [Kann man Wasser trinken, das im heißen Auto stand?](https://shengshui.com/de/journal/bottled-water-hot-car.html)
 - [Legionellen in Warmwasserbereitern und Duschen: Wo das Risiko steckt](https://shengshui.com/de/journal/legionella-hot-water-showers.html)
+- [PFAS im Trinkwasser: Grenzwerte, Quellen und Haushaltsfilter](https://shengshui.com/de/journal/pfas-drinking-water.html)
 
 ## Water Journal (日本語)
 
@@ -190,11 +195,12 @@
 - [水道水の残留塩素と消毒副生成物：煮沸・放置・活性炭の効果](https://shengshui.com/ja/journal/chlorine-disinfection-byproducts.html)
 - [夏の車内に置いたペットボトルの水は飲めるのか？](https://shengshui.com/ja/journal/bottled-water-hot-car.html)
 - [給湯器とシャワーヘッドのレジオネラ：毎日のシャワーで、リスクはどこにあるのか](https://shengshui.com/ja/journal/legionella-hot-water-showers.html)
+- [飲料水の PFAS：4 ng/L の基準、発生源、家庭用浄水でどこまで除けるか](https://shengshui.com/ja/journal/pfas-drinking-water.html)
 
 ## 语言说明
 
 - 前三篇文章目前提供中文与英文版本；西、法、德、日版本会按批次补齐。
-- 新增二十三篇（含水源、工艺、健康与管道议题）已提供中文、英文、西班牙文、法文、德文、日文版本。
+- 新增二十四篇（含水源、工艺、健康与管道议题）已提供中文、英文、西班牙文、法文、德文、日文版本。
 
 ## 商务信息（与内容立场无关）
 

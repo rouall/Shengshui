@@ -5,8 +5,16 @@
     <link>https://shengshui.com/de/journal.html</link>
     <description>SHENGSHUI Water Journal: Wasser erklärt mit Normen, Wasserqualität und Lebensmittelwissenschaft.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/de/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PFAS im Trinkwasser: Grenzwerte, Quellen und Haushaltsfilter</title>
+      <link>https://shengshui.com/de/journal/pfas-drinking-water.html</link>
+      <guid isPermaLink="true">https://shengshui.com/de/journal/pfas-drinking-water.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Neue Schadstoffe</category>
+      <description>PFAS ist eine Familie tausender fluorierter Chemikalien, deren C–F-Bindungen sie jahrelang in Umwelt und Körper halten. Dieser Artikel vergleicht Grenzwerte der US-EPA, der EU, der WHO, Japans und der chinesischen Norm GB 5749-2022 und ordnet Quellen, Gesundheitsevidenz, Flaschenwasser sowie die tatsächliche Wirkung von Aktivkohle, Umkehrosmose und Ionenaustausch ein.</description>
+    </item>
     <item>
       <title>Legionellen in Warmwasserbereitern und Duschen: Wo das Risiko steckt</title>
       <link>https://shengshui.com/de/journal/legionella-hot-water-showers.html</link>

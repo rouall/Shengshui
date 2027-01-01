@@ -5,8 +5,24 @@
     <link>https://shengshui.com/ja/journal.html</link>
     <description>SHENGSHUI Water Journal：基準・水質・食品科学で一本の水を説明します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>水道水フッ化物とフッ素症：1.0 mg/L の基準をめぐる利益と用量</title>
+      <link>https://shengshui.com/ja/journal/fluoride-water-fluoridation.html</link>
+      <guid isPermaLink="true">https://shengshui.com/ja/journal/fluoride-water-fluoridation.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>水と口腔の健康</category>
+      <description>フッ化物はフッ素化キャンペーンが発明したものではなく、地下水・茶・魚介類・歯磨き粉に天然に含まれます。GB 5749-2022、GB 8537-2018、WHO、EU、米国の基準と、Cochrane 2024 レビュー、NTP 2024 モノグラフ、EFSA 2025 評価をもとに、1.0 mg/L と 1.5 mg/L の違い、斑状歯（フッ素症）の用量曲線、フッ素化によるむし歯予防の実際の効果、神経発達をめぐる議論の証拠の境界、中国の高フッ素地域・磚茶・子ども用歯磨き粉による実際の曝露、家庭での除去方法を整理します。</description>
+    </item>
+    <item>
+      <title>飲料水の硝酸塩：農地由来、乳児リスク、そして煮沸が逆効果になる理由</title>
+      <link>https://shengshui.com/ja/journal/nitrate-drinking-water.html</link>
+      <guid isPermaLink="true">https://shengshui.com/ja/journal/nitrate-drinking-water.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>飲料水の安全性</category>
+      <description>硝酸塩そのものは無色無臭で、害の多くは体内で亜硝酸塩へ変換された後に生じます。GB 5749-2022、GB 2762-2025、WHO、EPA、EU の基準をもとに、N 換算と NO₃⁻ 換算の違い、小規模給水の 20 mg/L 特例、生後 6 か月未満の乳児のメトヘモグロビン血症、IARC 2A の条件付き分類、そして除去できる家庭用処理を整理します。</description>
+    </item>
     <item>
       <title>瓶詰水の臭素酸：オゾン消毒、0.01 mg/L の基準と「発がん」の境界</title>
       <link>https://shengshui.com/ja/journal/bromate-bottled-water.html</link>

@@ -5,8 +5,24 @@
     <link>https://shengshui.com/fr/journal.html</link>
     <description>Water Journal de SHENGSHUI : l’eau expliquée avec les normes, la qualité et la science des aliments.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fluoration de l’eau et fluorose : bénéfices et dose</title>
+      <link>https://shengshui.com/fr/journal/fluoride-water-fluoridation.html</link>
+      <guid isPermaLink="true">https://shengshui.com/fr/journal/fluoride-water-fluoridation.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Eau et santé bucco-dentaire</category>
+      <description>Le fluorure n’est pas une invention des campagnes de fluoration : il existe naturellement dans les eaux souterraines, le thé, les produits de la mer et le dentifrice. À partir des normes GB 5749-2022, GB 8537-2018, OMS, UE et États-Unis, de la revue Cochrane 2024, de la monographie NTP 2024 et de l’évaluation EFSA 2025, cet article explique la différence entre 1,0 et 1,5 mg/L, la courbe dose-réponse de la fluorose dentaire, le bénéfice réel de la fluoration contre les caries, les limites des preuves sur le développement neurologique, et l’exposition pratique en Chine (zones à fort fluorure, thé en brique, dentifrices pour enfants) ainsi que les méthodes domestiques d’élimination.</description>
+    </item>
+    <item>
+      <title>Nitrates dans l’eau potable : origine agricole, risque chez le nourrisson et limites de l’ébullition</title>
+      <link>https://shengshui.com/fr/journal/nitrate-drinking-water.html</link>
+      <guid isPermaLink="true">https://shengshui.com/fr/journal/nitrate-drinking-water.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Sécurité de l’eau</category>
+      <description>Le nitrate est incolore et inodore ; les effets nocifs proviennent surtout de sa conversion en nitrite dans l’organisme. À partir de la norme chinoise GB 5749-2022, de la GB 2762-2025, de l’OMS, de l’EPA et de l’UE, cet article explique la conversion N/NO₃⁻, la dérogation à 20 mg/L des petits réseaux, la méthémoglobinémie du nourrisson, la classification 2A du CIRC et les traitements réellement efficaces.</description>
+    </item>
     <item>
       <title>Bromates dans l’eau en bouteille : ozone, limites et risque</title>
       <link>https://shengshui.com/fr/journal/bromate-bottled-water.html</link>

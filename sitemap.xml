@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shengshui.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/journal.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/en/journal.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -60,7 +60,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/es/journal.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/fr/journal.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/de/journal.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>https://shengshui.com/ja/journal.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal.html"/>
@@ -163,6 +163,210 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/sparkling-water.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/sparkling-water.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/sparkling-water.html"/>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/fluoride-water-fluoridation.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1600539507015-b01a9f4284c2.avif</image:loc>
+      <image:title>绿色叶片上凝结的水珠特写</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/fluoride-water-fluoridation.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1600539507015-b01a9f4284c2.avif</image:loc>
+      <image:title>Close-up of water droplets on a green leaf</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/es/journal/fluoride-water-fluoridation.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1600539507015-b01a9f4284c2.avif</image:loc>
+      <image:title>Primer plano de gotas de agua sobre una hoja verde</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/fr/journal/fluoride-water-fluoridation.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1600539507015-b01a9f4284c2.avif</image:loc>
+      <image:title>Gros plan de gouttes d’eau sur une feuille verte</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/de/journal/fluoride-water-fluoridation.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1600539507015-b01a9f4284c2.avif</image:loc>
+      <image:title>Nahaufnahme von Wassertropfen auf einem grünen Blatt</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/ja/journal/fluoride-water-fluoridation.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/fluoride-water-fluoridation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/fluoride-water-fluoridation.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1600539507015-b01a9f4284c2.avif</image:loc>
+      <image:title>緑の葉に結露した水滴の接写</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/journal/nitrate-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1603663716376-95642cc5db05.avif</image:loc>
+      <image:title>绿色植物叶片上的露珠特写</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/en/journal/nitrate-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1603663716376-95642cc5db05.avif</image:loc>
+      <image:title>Close-up of water droplets on green plant leaves</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/es/journal/nitrate-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1603663716376-95642cc5db05.avif</image:loc>
+      <image:title>Primer plano de gotas de agua sobre hojas verdes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/fr/journal/nitrate-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1603663716376-95642cc5db05.avif</image:loc>
+      <image:title>Gros plan de gouttes d’eau sur des feuilles vertes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/de/journal/nitrate-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1603663716376-95642cc5db05.avif</image:loc>
+      <image:title>Nahaufnahme von Wassertropfen auf grünen Pflanzenblättern</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shengshui.com/ja/journal/nitrate-drinking-water.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shengshui.com/en/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shengshui.com/es/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://shengshui.com/fr/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shengshui.com/de/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://shengshui.com/ja/journal/nitrate-drinking-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shengshui.com/journal/nitrate-drinking-water.html"/>
+    <image:image>
+      <image:loc>https://shengshui.com/resource/images/dew/photo-1603663716376-95642cc5db05.avif</image:loc>
+      <image:title>緑の葉に残る水滴のクローズアップ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://shengshui.com/journal/bromate-bottled-water.html</loc>

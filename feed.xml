@@ -5,8 +5,24 @@
     <link>https://shengshui.com/journal.html</link>
     <description>SHENGSHUI 水知识专栏：用国家标准、水质指标与食品科学解释一瓶水。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>饮用水加氟与氟斑牙：1.0 mg/L 限值背后的收益与剂量</title>
+      <link>https://shengshui.com/journal/fluoride-water-fluoridation.html</link>
+      <guid isPermaLink="true">https://shengshui.com/journal/fluoride-water-fluoridation.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>饮水与口腔健康</category>
+      <description>氟不是加氟运动发明的，它天然存在于地下水、茶、海产品和牙膏里。本文对照 GB 5749-2022、GB 8537-2018、WHO、欧盟与美国标准，用 Cochrane 2024 综述、NTP 2024 专著和 EFSA 2025 评估，讲清 1.0 mg/L 与 1.5 mg/L 的区别、氟斑牙的剂量曲线、加氟防龋到底有多少收益、神经发育争议的证据边界，以及中国高氟区、砖茶与儿童牙膏的实际暴露和家用除氟方法。</description>
+    </item>
+    <item>
+      <title>饮用水中的硝酸盐：农田来源、婴儿风险与煮沸为何帮倒忙</title>
+      <link>https://shengshui.com/journal/nitrate-drinking-water.html</link>
+      <guid isPermaLink="true">https://shengshui.com/journal/nitrate-drinking-water.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>饮水安全</category>
+      <description>硝酸盐本身无色无味，危害主要来自它在体内转化的亚硝酸盐。本文用 GB 5749-2022、GB 2762-2025、WHO、EPA 与欧盟标准，讲清以 N 计与以 NO₃⁻ 计的换算、小水厂 20 mg/L 放宽条款、6 个月内婴儿的高铁血红蛋白血症、IARC 2A 类的条件限定，以及家用去除和冲奶粉怎么选水。</description>
+    </item>
     <item>
       <title>瓶装水里的溴酸盐：臭氧消毒、0.01 mg/L 限值与“致癌”说法的边界</title>
       <link>https://shengshui.com/journal/bromate-bottled-water.html</link>

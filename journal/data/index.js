@@ -5,6 +5,8 @@
 const languages = require('./languages');
 const legacy = require('./legacy');
 const articles = [
+    require('./fluoride-water-fluoridation'),
+    require('./nitrate-drinking-water'),
     require('./bromate-bottled-water'),
     require('./pfas-drinking-water'),
     require('./legionella-hot-water-showers'),

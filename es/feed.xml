@@ -5,8 +5,24 @@
     <link>https://shengshui.com/es/journal.html</link>
     <description>Water Journal de SHENGSHUI: el agua explicada con normas, calidad y ciencia de los alimentos.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/es/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fluoración del agua y fluorosis: beneficios y dosis</title>
+      <link>https://shengshui.com/es/journal/fluoride-water-fluoridation.html</link>
+      <guid isPermaLink="true">https://shengshui.com/es/journal/fluoride-water-fluoridation.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Agua y salud bucal</category>
+      <description>El flúor no lo inventaron las campañas de fluoración: existe de forma natural en aguas subterráneas, té, mariscos y pasta de dientes. Con las normas GB 5749-2022, GB 8537-2018, OMS, UE y EE. UU., la revisión Cochrane 2024, la monografía NTP 2024 y la evaluación EFSA 2025, este artículo explica la diferencia entre 1,0 y 1,5 mg/L, la curva de dosis de la fluorosis dental, cuánto previene realmente la caries la fluoración, los límites de la evidencia en el debate neuroconductual y la exposición práctica en zonas de alto flúor, té en ladrillo y dentífricos infantiles en China, además de los métodos domésticos de eliminación.</description>
+    </item>
+    <item>
+      <title>Nitratos en el agua potable: origen agrícola, riesgo infantil y por qué hervir no sirve</title>
+      <link>https://shengshui.com/es/journal/nitrate-drinking-water.html</link>
+      <guid isPermaLink="true">https://shengshui.com/es/journal/nitrate-drinking-water.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Seguridad del agua</category>
+      <description>El nitrato es incoloro e inodoro; el daño procede sobre todo de su conversión a nitrito en el organismo. Con la norma china GB 5749-2022, la GB 2762-2025, la OMS, la EPA y la UE, este artículo explica la conversión entre N y NO₃⁻, la excepción de 20 mg/L para pequeñas instalaciones, la metahemoglobinemia del lactante, la clasificación 2A de la CIRC y qué sistemas eliminan realmente los nitratos.</description>
+    </item>
     <item>
       <title>Bromato en el agua embotellada: ozono, límites y riesgo</title>
       <link>https://shengshui.com/es/journal/bromate-bottled-water.html</link>

@@ -54,6 +54,8 @@
 - [热水器和花洒里的军团菌：每天洗澡的水，风险藏在哪一段](https://shengshui.com/journal/legionella-hot-water-showers.html): 用 WHO、CDC、ECDC 数据与热水器实验，解释 25–45℃ 温区、储水式与即热式差异、花洒软管生物膜、公共浴池与集中空调限值，以及家庭控温、放水、除垢与清洗清单。
 - [饮用水里的 PFAS：4 ng/L 的限值、来源与家用净水能去除多少](https://shengshui.com/journal/pfas-drinking-water.html): 对照 EPA、欧盟、WHO、中国 GB 5749-2022 与日本标准，拆解 PFAS 的来源、健康证据、瓶装水差异与活性炭、反渗透、离子交换的实际去除能力。
 - [瓶装水里的溴酸盐：臭氧消毒、0.01 mg/L 限值与“致癌”说法的边界](https://shengshui.com/journal/bromate-bottled-water.html): 对照 GB 8537-2018、GB 19298-2014、GB 5749-2022、欧盟、美国与 WHO 的限值，解释溴酸盐的生成机理、致癌证据边界、工艺控制与消费者判断方法。
+- [饮用水加氟与氟斑牙：1.0 mg/L 限值背后的收益与剂量](https://shengshui.com/journal/fluoride-water-fluoridation.html): 对照中国、WHO、欧盟与美国标准，用 Cochrane 2024、NTP 2024 与 EFSA 2025 拆解氟斑牙剂量曲线、防龋收益的低确定性、神经发育争议，以及高氟区、砖茶、儿童牙膏与家用除氟的实操。
+- [饮用水中的硝酸盐：农田来源、婴儿风险与煮沸为何帮倒忙](https://shengshui.com/journal/nitrate-drinking-water.html): 用 GB 5749-2022、GB 2762-2025、WHO、EPA 与欧盟标准讲清以 N 计换算、小水厂 20 mg/L 放宽、婴儿高铁血红蛋白血症、IARC 2A 类条件与家用去除技术。
 
 ## Water Journal (English)
 
@@ -86,6 +88,8 @@
 - [Legionella in Hot Water and Showers: Where Risk Hides](https://shengshui.com/en/journal/legionella-hot-water-showers.html)
 - [PFAS in Drinking Water: Limits, Sources and Filters](https://shengshui.com/en/journal/pfas-drinking-water.html)
 - [Bromate in Bottled Water: Ozone, Limits and Risk](https://shengshui.com/en/journal/bromate-bottled-water.html)
+- [Water Fluoridation and Fluorosis: Benefits and Dose](https://shengshui.com/en/journal/fluoride-water-fluoridation.html)
+- [Nitrate in Drinking Water: Sources and Infant Risk](https://shengshui.com/en/journal/nitrate-drinking-water.html)
 
 ## Water Journal (Español)
 
@@ -115,6 +119,8 @@
 - [Legionela en calentadores y duchas: dónde se esconde el riesgo](https://shengshui.com/es/journal/legionella-hot-water-showers.html)
 - [PFAS en el agua potable: límites, fuentes y filtros domésticos](https://shengshui.com/es/journal/pfas-drinking-water.html)
 - [Bromato en el agua embotellada: ozono, límites y riesgo](https://shengshui.com/es/journal/bromate-bottled-water.html)
+- [Fluoración del agua y fluorosis: beneficios y dosis](https://shengshui.com/es/journal/fluoride-water-fluoridation.html)
+- [Nitratos en el agua potable: origen agrícola, riesgo infantil y por qué hervir no sirve](https://shengshui.com/es/journal/nitrate-drinking-water.html)
 
 ## Water Journal (Français)
 
@@ -144,6 +150,8 @@
 - [Légionelles dans les chauffe-eau et les douches : où se cache le risque](https://shengshui.com/fr/journal/legionella-hot-water-showers.html)
 - [PFAS dans l’eau potable : limites, sources et filtres domestiques](https://shengshui.com/fr/journal/pfas-drinking-water.html)
 - [Bromates dans l’eau en bouteille : ozone, limites et risque](https://shengshui.com/fr/journal/bromate-bottled-water.html)
+- [Fluoration de l’eau et fluorose : bénéfices et dose](https://shengshui.com/fr/journal/fluoride-water-fluoridation.html)
+- [Nitrates dans l’eau potable : origine agricole, risque chez le nourrisson et limites de l’ébullition](https://shengshui.com/fr/journal/nitrate-drinking-water.html)
 
 ## Water Journal (Deutsch)
 
@@ -173,6 +181,8 @@
 - [Legionellen in Warmwasserbereitern und Duschen: Wo das Risiko steckt](https://shengshui.com/de/journal/legionella-hot-water-showers.html)
 - [PFAS im Trinkwasser: Grenzwerte, Quellen und Haushaltsfilter](https://shengshui.com/de/journal/pfas-drinking-water.html)
 - [Bromat in Flaschenwasser: Ozon, Grenzwerte und Risiko](https://shengshui.com/de/journal/bromate-bottled-water.html)
+- [Trinkwasserfluoridierung und Fluorose: Nutzen und Dosis](https://shengshui.com/de/journal/fluoride-water-fluoridation.html)
+- [Nitrat im Trinkwasser: landwirtschaftliche Quellen, Säuglingsrisiko und warum Kochen nicht hilft](https://shengshui.com/de/journal/nitrate-drinking-water.html)
 
 ## Water Journal (日本語)
 
@@ -202,11 +212,13 @@
 - [給湯器とシャワーヘッドのレジオネラ：毎日のシャワーで、リスクはどこにあるのか](https://shengshui.com/ja/journal/legionella-hot-water-showers.html)
 - [飲料水の PFAS：4 ng/L の基準、発生源、家庭用浄水でどこまで除けるか](https://shengshui.com/ja/journal/pfas-drinking-water.html)
 - [瓶詰水の臭素酸：オゾン消毒、0.01 mg/L の基準と「発がん」の境界](https://shengshui.com/ja/journal/bromate-bottled-water.html)
+- [水道水フッ化物とフッ素症：1.0 mg/L の基準をめぐる利益と用量](https://shengshui.com/ja/journal/fluoride-water-fluoridation.html)
+- [飲料水の硝酸塩：農地由来、乳児リスク、そして煮沸が逆効果になる理由](https://shengshui.com/ja/journal/nitrate-drinking-water.html)
 
 ## 语言说明
 
 - 前三篇文章目前提供中文与英文版本；西、法、德、日版本会按批次补齐。
-- 新增二十五篇（含水源、工艺、健康与管道议题）已提供中文、英文、西班牙文、法文、德文、日文版本。
+- 新增二十七篇（含水源、工艺、健康与管道议题）已提供中文、英文、西班牙文、法文、德文、日文版本。
 
 ## 商务信息（与内容立场无关）
 

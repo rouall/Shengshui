@@ -5,8 +5,24 @@
     <link>https://shengshui.com/de/journal.html</link>
     <description>SHENGSHUI Water Journal: Wasser erklärt mit Normen, Wasserqualität und Lebensmittelwissenschaft.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://shengshui.com/de/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Trinkwasserfluoridierung und Fluorose: Nutzen und Dosis</title>
+      <link>https://shengshui.com/de/journal/fluoride-water-fluoridation.html</link>
+      <guid isPermaLink="true">https://shengshui.com/de/journal/fluoride-water-fluoridation.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Wasser &amp; Mundgesundheit</category>
+      <description>Fluorid wurde nicht von Fluoridierungskampagnen erfunden: Es kommt natürlich in Grundwasser, Tee, Meeresfrüchten und Zahnpasta vor. Anhand von GB 5749-2022, GB 8537-2018, WHO, EU und USA, der Cochrane-Übersicht 2024, der NTP-Monographie 2024 und der EFSA-Bewertung 2025 erklärt dieser Artikel den Unterschied zwischen 1,0 und 1,5 mg/L, die Dosiskurve der Dentalfluorose, den tatsächlichen Kariesnutzen der Fluoridierung, die Evidenzgrenzen der Neuroentwicklungsdebatte sowie die praktische Exposition in China (Hochfluoridgebiete, Ziegeltee, Kinderzahnpasta) und Methoden zur Entfernung im Haushalt.</description>
+    </item>
+    <item>
+      <title>Nitrat im Trinkwasser: landwirtschaftliche Quellen, Säuglingsrisiko und warum Kochen nicht hilft</title>
+      <link>https://shengshui.com/de/journal/nitrate-drinking-water.html</link>
+      <guid isPermaLink="true">https://shengshui.com/de/journal/nitrate-drinking-water.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Wassersicherheit</category>
+      <description>Nitrat ist farb- und geruchlos; die schädlichen Wirkungen entstehen vor allem durch die Umwandlung in Nitrit im Körper. Anhand von GB 5749-2022, GB 2762-2025, WHO, EPA und EU-Vorgaben erklärt dieser Artikel die Umrechnung zwischen N und NO₃⁻, die 20-mg/L-Ausnahme für kleine Anlagen, Methämoglobinämie bei Säuglingen, die bedingte IARC-2A-Einstufung und wirksame Entfernungstechniken.</description>
+    </item>
     <item>
       <title>Bromat in Flaschenwasser: Ozon, Grenzwerte und Risiko</title>
       <link>https://shengshui.com/de/journal/bromate-bottled-water.html</link>
